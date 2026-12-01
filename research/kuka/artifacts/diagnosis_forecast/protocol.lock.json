@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "project_title": "Edge AI Based Robotic Actuator Fault Diagnosis and Degradation Prediction",
+  "scope": "Diagnosis of supported experimental states plus forecasting a derived condition indicator as a degradation proxy.",
+  "evaluation_status": "Development extension after the earlier pilot was inspected; not new independent or blind test evidence.",
+  "signal_rate_hz": 100,
+  "diagnostic_states": {
+    "0": "HEALTHY_REFERENCE_PHASE",
+    "1": "POST_CRASH_PHASE"
+  },
+  "unsupported_diagnoses": [
+    "bearing wear",
+    "imbalance",
+    "misalignment",
+    "oil leaking",
+    "oil partially drained",
+    "oil fully drained"
+  ],
+  "diagnostic_alpha": 0.1,
+  "diagnostic_rule": "Reuse the frozen binary forest; average class scores over six motions; class-specific calibration sets using the original healthy/event calibration partitions. Empty or multiple candidate sets are explicit unknown/ambiguous outputs. No exchangeability or calibrated probability guarantee is assumed.",
+  "condition_index": "Maximum across six motions of fixed 0.5/0.3/0.2 vibration/current/temperature fusion of robust feature deviations; range 0 to 50, not physical wear or health percent.",
+  "indicator_reference": "Only original healthy-training records in October 2022, all before 20 October 2022; the same reference is used for both forecast folds.",
+  "history_records": 5,
+  "maximum_gap_minutes": 180,
+  "forecast_horizon_minutes": 150,
+  "target_tolerance_minutes": 20,
+  "forecast_features": [
+    "last_index",
+    "history_mean",
+    "slope_times_horizon",
+    "history_std",
+    "last_gap_over_horizon",
+    "last_vibration_score",
+    "last_current_score",
+    "last_temperature_score"
+  ],
+  "forecast_models": [
+    "persistence",
+    "past_linear_trend",
+    "train_mean",
+    "ridge"
+  ],
+  "ridge_alpha": 10.0,
+  "minimum_training_examples": 20,
+  "minimum_calibration_examples": 3,
+  "prediction_intervals": "Not provided; sparse dependent calibration data do not establish reliable future coverage.",
+  "folds": [
+    {
+      "name": "early_healthy",
+      "train_end": "2022-10-19T23:59:59",
+      "calibration_end": "2022-10-22T23:59:59",
+      "test_end": "2022-10-25T23:59:59"
+    },
+    {
+      "name": "later_post_crash",
+      "train_end": "2023-06-27T23:59:59",
+      "calibration_end": "2023-06-29T23:59:59",
+      "test_end": "2023-10-31T23:59:59"
+    }
+  ],
+  "purging": "History, origin and target must all belong to the same partition; all consecutive history gaps must be at most 180 minutes. Inputs use only history up to the origin. The target is the closest future recording within 150 +/- 20 minutes, and its actual time is not an input.",
+  "physical_rul_status": "UNVALIDATED_NO_FAILURE_TARGET",
+  "deployment": "Recorded-feature replay only. Raw DSP, physical diagnosis, hardware timing and energy require separate validation."
+}

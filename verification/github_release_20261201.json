@@ -1,0 +1,38 @@
+{
+  "prepared_date": "2026-12-01",
+  "visibility_requested": "private",
+  "model_retrained": false,
+  "source_policy": "Preserve main Wokwi/Python implementation; package newer physical firmware as an isolated target.",
+  "tests": {
+    "command": "python -B -m pytest -q tests hardware/live_motor/tests -p no:cacheprovider",
+    "passed": 358,
+    "failed": 0,
+    "elapsed_seconds": 98.30,
+    "environment": "macOS ARM64, Python 3.12.4, numpy 2.5.2, scipy 1.18.1, scikit-learn 1.9.0"
+  },
+  "firmware": {
+    "wokwi": {
+      "command": "pio run",
+      "result": "passed",
+      "ram_bytes": 22328,
+      "flash_bytes": 347737
+    },
+    "live_motor": {
+      "command": "pio run --project-dir hardware/live_motor -e esp32dev",
+      "result": "passed",
+      "ram_bytes": 22700,
+      "flash_bytes": 325645,
+      "notes": "Upstream OneWire emitted two preprocessor warnings; compilation succeeded."
+    },
+    "platform": "espressif32 7.1.3",
+    "physical_board_flashed": false
+  },
+  "repository_checks": [
+    "Python syntax and local Markdown links",
+    "Known credential patterns with values omitted",
+    "GitHub single-file size threshold",
+    "Model, dataset and exported-header hashes",
+    "Exact Git-index versus worktree bytes for packaged files"
+  ],
+  "limits": "Local checks and compile evidence do not establish hosted Actions success, real-hardware diagnostic accuracy, physical RUL or comprehensive secret-scanner coverage."
+}

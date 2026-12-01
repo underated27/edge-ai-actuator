@@ -1,0 +1,109 @@
+{
+  "seed": 20261011,
+  "runs": 16,
+  "cycles": 1600,
+  "scope": "Additional same-simulator runs; not real-hardware accuracy or an external dataset.",
+  "reference_policy": "Explicit complete zero-severity first window per simulated run.",
+  "labels": [
+    "healthy",
+    "bearing_wear",
+    "imbalance",
+    "misalignment"
+  ],
+  "original": {
+    "model_sha256": "1552f899c7bf08d16d018b0f9ed12511b435947d419bbf3adaffd3e5397fd543",
+    "accuracy": 0.85375,
+    "confusion_matrix": [
+      [
+        332,
+        58,
+        4,
+        6
+      ],
+      [
+        22,
+        371,
+        0,
+        7
+      ],
+      [
+        26,
+        0,
+        327,
+        47
+      ],
+      [
+        35,
+        15,
+        14,
+        336
+      ]
+    ],
+    "per_run_accuracy": {
+      "fresh_bearing_wear_0": 0.93,
+      "fresh_bearing_wear_1": 0.93,
+      "fresh_bearing_wear_2": 0.92,
+      "fresh_bearing_wear_3": 0.93,
+      "fresh_healthy_0": 1.0,
+      "fresh_healthy_1": 0.93,
+      "fresh_healthy_2": 0.43,
+      "fresh_healthy_3": 0.96,
+      "fresh_imbalance_0": 0.76,
+      "fresh_imbalance_1": 0.9,
+      "fresh_imbalance_2": 0.87,
+      "fresh_imbalance_3": 0.74,
+      "fresh_misalignment_0": 0.82,
+      "fresh_misalignment_1": 0.91,
+      "fresh_misalignment_2": 0.85,
+      "fresh_misalignment_3": 0.78
+    }
+  },
+  "commissioned": {
+    "model_sha256": "03c761c12cd3f459c95904c8663337056e562c4451a90c5c7aa8780b504aff9b",
+    "accuracy": 0.916875,
+    "confusion_matrix": [
+      [
+        354,
+        0,
+        0,
+        46
+      ],
+      [
+        4,
+        394,
+        0,
+        2
+      ],
+      [
+        6,
+        2,
+        341,
+        51
+      ],
+      [
+        5,
+        11,
+        6,
+        378
+      ]
+    ],
+    "per_run_accuracy": {
+      "fresh_bearing_wear_0": 1.0,
+      "fresh_bearing_wear_1": 1.0,
+      "fresh_bearing_wear_2": 0.97,
+      "fresh_bearing_wear_3": 0.97,
+      "fresh_healthy_0": 1.0,
+      "fresh_healthy_1": 1.0,
+      "fresh_healthy_2": 0.54,
+      "fresh_healthy_3": 1.0,
+      "fresh_imbalance_0": 0.77,
+      "fresh_imbalance_1": 0.91,
+      "fresh_imbalance_2": 0.93,
+      "fresh_imbalance_3": 0.8,
+      "fresh_misalignment_0": 0.96,
+      "fresh_misalignment_1": 0.91,
+      "fresh_misalignment_2": 0.96,
+      "fresh_misalignment_3": 0.95
+    }
+  }
+}

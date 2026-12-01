@@ -1,0 +1,5 @@
+actual\predicted,healthy,bearing_wear,imbalance,misalignment
+healthy,197,2,1,0
+bearing_wear,3,197,0,0
+imbalance,2,1,180,17
+misalignment,2,1,4,193

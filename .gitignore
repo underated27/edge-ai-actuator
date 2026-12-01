@@ -1,0 +1,49 @@
+# Rebuildable environments and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+**/.pio/
+**/.pio-system/
+**/build/
+**/feature_cache/
+**/.download-cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+
+# Secrets, local settings and measured operator logs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+data/motor5v/measured/
+
+# Large publisher recordings / caches: download from credited sources
+Datasets/
+datasets_external/
+*.mat
+*.zip
+*.tar.gz
+*.elf
+*.bin
+*.map
+*.log
+tmp/
+.tools/
+dist/
+
+# The curated synthetic examples, model artifacts, derived research evidence,
+# generated C++ headers and final documentation ARE intentionally versioned.

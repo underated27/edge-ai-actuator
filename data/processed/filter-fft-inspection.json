@@ -1,0 +1,294 @@
+{
+  "source_manifest": "data/raw/smoke/manifest.json",
+  "effective_config": {
+    "simulation": {
+      "seed": 42,
+      "runs_per_condition": 2,
+      "cycles_per_run": 12,
+      "sample_rate_hz": 1000,
+      "window_seconds": 1.0,
+      "cycle_interval_seconds": 60.0,
+      "severity_exponent": 1.0
+    },
+    "signals": {
+      "shaft_frequency_hz": 30.0,
+      "shaft_variation_hz": 2.0,
+      "load_range": [
+        0.8,
+        1.2
+      ],
+      "ambient_c_range": [
+        22.0,
+        30.0
+      ],
+      "baseline_scale_range": [
+        0.85,
+        1.15
+      ],
+      "noise_scale_range": [
+        0.8,
+        1.3
+      ],
+      "vibration_fundamental": 0.12,
+      "vibration_second_harmonic": 0.02,
+      "vibration_noise_std": 0.035,
+      "current_baseline_a": 1.2,
+      "current_ripple_a": 0.08,
+      "current_noise_std_a": 0.04,
+      "temperature_noise_std_c": 0.15,
+      "temperature_rise_c": 8.0,
+      "thermal_time_constant_seconds": 240.0,
+      "bearing_highpass_hz": 180.0,
+      "bearing_resonance_hz": 320.0,
+      "impact_decay_seconds": 0.008,
+      "impact_rate_hz": 20.0
+    },
+    "faults": {
+      "healthy": {
+        "fundamental_gain": 0.0,
+        "harmonic_gain": 0.0,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.0,
+        "temperature_gain_c": 0.0
+      },
+      "bearing_wear": {
+        "fundamental_gain": 0.04,
+        "harmonic_gain": 0.02,
+        "broadband_gain": 0.22,
+        "impact_gain": 0.7,
+        "current_gain_a": 0.35,
+        "temperature_gain_c": 13.0
+      },
+      "imbalance": {
+        "fundamental_gain": 0.45,
+        "harmonic_gain": 0.03,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.24,
+        "temperature_gain_c": 7.0
+      },
+      "misalignment": {
+        "fundamental_gain": 0.13,
+        "harmonic_gain": 0.38,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.4,
+        "temperature_gain_c": 10.0
+      }
+    },
+    "corruption": {
+      "noise_probability": 0.0,
+      "noise_multiplier": 8.0,
+      "dropout_probability": 0.0
+    },
+    "fusion": {
+      "base_weights": {
+        "vibration": 0.5,
+        "current": 0.3,
+        "temperature": 0.2
+      }
+    },
+    "risk": {
+      "low_health_min": 70.0,
+      "medium_health_min": 40.0
+    },
+    "rul": {
+      "history_samples": 15,
+      "failure_health": 20.0
+    },
+    "model": {
+      "n_estimators": 30,
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "random_state": 42
+    },
+    "processing": {
+      "vibration_filter": {
+        "order": 2,
+        "lowcut_hz": 5.0,
+        "highcut_hz": 450.0
+      },
+      "fft": {
+        "window": "hann",
+        "remove_mean": true
+      }
+    }
+  },
+  "versions": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "sos": [
+    [
+      0.7829138266577246,
+      1.5658276533154492,
+      0.7829138266577246,
+      1.0,
+      1.5606692151259522,
+      0.6413947090055062
+    ],
+    [
+      1.0,
+      -2.0,
+      1.0,
+      1.0,
+      -1.9555745483893658,
+      0.9565447879427469
+    ]
+  ],
+  "runs": [
+    {
+      "run_id": "healthy_000",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -0.24857814460619493,
+        0.2799479630292498
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.008397436026948094,
+        "2x": 0.00026689829853605894,
+        "high": 0.0007364898630659585
+      }
+    },
+    {
+      "run_id": "healthy_001",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -0.2940120845725304,
+        0.28101999908175546
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.007651559676039996,
+        "2x": 0.0002657487117590876,
+        "high": 0.0009298796350940272
+      }
+    },
+    {
+      "run_id": "bearing_wear_000",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -1.1451738814945835,
+        1.1280046424009678
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.013031998170692838,
+        "2x": 0.0008352407079227337,
+        "high": 0.02962411170702191
+      }
+    },
+    {
+      "run_id": "bearing_wear_001",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -1.175121253638704,
+        1.2784075264662391
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.014045276759131156,
+        "2x": 0.0008570297427272517,
+        "high": 0.05568120982662006
+      }
+    },
+    {
+      "run_id": "imbalance_000",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -0.654244881771141,
+        0.6616435324369629
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.12337159642264502,
+        "2x": 0.0010760067090281097,
+        "high": 0.0006341503606735196
+      }
+    },
+    {
+      "run_id": "imbalance_001",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -0.9524845364393175,
+        0.9463098142382604
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.22503861117643265,
+        "2x": 0.0018132409724870983,
+        "high": 0.0006506792798598637
+      }
+    },
+    {
+      "run_id": "misalignment_000",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -0.65862462574494,
+        0.8811147185848421
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.03128363113189941,
+        "2x": 0.07431222342427206,
+        "high": 0.000589738866293781
+      }
+    },
+    {
+      "run_id": "misalignment_001",
+      "filtered_shape": [
+        12,
+        1000
+      ],
+      "fft_bins": 501,
+      "bin_width_hz": 1.0,
+      "all_finite": true,
+      "filtered_range": [
+        -0.7741876864267928,
+        0.9516995169091064
+      ],
+      "late_window_diagnostic_band_power": {
+        "1x": 0.042492580269493284,
+        "2x": 0.10014302085218492,
+        "high": 0.0005931089956028356
+      }
+    }
+  ]
+}

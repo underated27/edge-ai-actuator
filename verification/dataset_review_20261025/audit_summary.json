@@ -1,0 +1,55 @@
+{
+  "files_found": 371,
+  "files_loaded": 371,
+  "failed": [],
+  "total_bytes": 19702267657,
+  "folders": {
+    "June 2023": {
+      "files": 47,
+      "bytes": 4014175363,
+      "first_timestamp": "2023-06-01T01:33:24",
+      "last_timestamp": "2023-06-30T21:43:13",
+      "rates": [
+        {
+          "Acc": 25600.000000000015,
+          "Curr": 1000.0152590218968,
+          "RTD": 1.0
+        }
+      ]
+    },
+    "October 2022": {
+      "files": 228,
+      "bytes": 7491979035,
+      "first_timestamp": "2022-10-13T16:43:28",
+      "last_timestamp": "2022-10-25T13:37:17",
+      "rates": [
+        {
+          "Acc": 10240.000000000002,
+          "Curr": 1000.0152590218968,
+          "RTD": 1.0
+        }
+      ]
+    },
+    "October 2023": {
+      "files": 96,
+      "bytes": 8196113259,
+      "first_timestamp": "2023-10-01T02:02:33",
+      "last_timestamp": "2023-10-31T23:15:00",
+      "rates": [
+        {
+          "Acc": 25600.000000000015,
+          "Curr": 1000.0152590218968,
+          "RTD": 1.0
+        }
+      ]
+    }
+  },
+  "non_mat_files": [
+    ".DS_Store"
+  ],
+  "duplicate_sha256_groups": [],
+  "records_with_issues": [],
+  "conditions_checked": 2226,
+  "label_policy": "No labels inferred from date, month, joint number, temperature or filenames.",
+  "seconds": 73.68772520899984
+}

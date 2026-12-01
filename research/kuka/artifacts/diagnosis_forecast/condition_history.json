@@ -1,0 +1,3952 @@
+[
+  {
+    "record_id": "F_13_Oct_2022_16_43_28",
+    "timestamp": "2022-10-13T16:43:28",
+    "condition_index": 3.0845441013774018,
+    "sensor_scores": {
+      "vibration": 0.8914531338135457,
+      "current": 1.4648946061739103,
+      "temperature": 6.82938876105371
+    }
+  },
+  {
+    "record_id": "F_13_Oct_2022_18_00_10",
+    "timestamp": "2022-10-13T18:00:10",
+    "condition_index": 1.3406563821192798,
+    "sensor_scores": {
+      "vibration": 0.5775197203351955,
+      "current": 0.8505030393339053,
+      "temperature": 1.76365155784348
+    }
+  },
+  {
+    "record_id": "F_13_Oct_2022_19_14_08",
+    "timestamp": "2022-10-13T19:14:08",
+    "condition_index": 1.0138111939123744,
+    "sensor_scores": {
+      "vibration": 0.4838989394599222,
+      "current": 0.7317901124370566,
+      "temperature": 1.092328807049128
+    }
+  },
+  {
+    "record_id": "F_13_Oct_2022_20_28_07",
+    "timestamp": "2022-10-13T20:28:07",
+    "condition_index": 0.795638918072582,
+    "sensor_scores": {
+      "vibration": 0.46151544331478034,
+      "current": 0.630701549192978,
+      "temperature": 0.723245803467144
+    }
+  },
+  {
+    "record_id": "F_13_Oct_2022_21_42_06",
+    "timestamp": "2022-10-13T21:42:06",
+    "condition_index": 0.6279738251549507,
+    "sensor_scores": {
+      "vibration": 0.5130673153547909,
+      "current": 0.5178488617170641,
+      "temperature": 0.4487056565695964
+    }
+  },
+  {
+    "record_id": "F_13_Oct_2022_22_56_04",
+    "timestamp": "2022-10-13T22:56:04",
+    "condition_index": 0.6121443938908393,
+    "sensor_scores": {
+      "vibration": 0.4661500942184252,
+      "current": 0.6101931383434726,
+      "temperature": 0.36878733327788654
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_00_10_02",
+    "timestamp": "2022-10-14T00:10:02",
+    "condition_index": 0.538772394464691,
+    "sensor_scores": {
+      "vibration": 0.3784452867406099,
+      "current": 0.562119722319634,
+      "temperature": 0.38164806627165926
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_01_24_01",
+    "timestamp": "2022-10-14T01:24:01",
+    "condition_index": 0.5000826944880532,
+    "sensor_scores": {
+      "vibration": 0.3430265864074999,
+      "current": 0.34499904132845777,
+      "temperature": 0.32222568173834815
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_02_37_59",
+    "timestamp": "2022-10-14T02:37:59",
+    "condition_index": 0.572787601757041,
+    "sensor_scores": {
+      "vibration": 0.38897997627350583,
+      "current": 0.5439853493727197,
+      "temperature": 0.37631004020442793
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_03_51_58",
+    "timestamp": "2022-10-14T03:51:58",
+    "condition_index": 0.5710229413831327,
+    "sensor_scores": {
+      "vibration": 0.4418004137178965,
+      "current": 0.4795589593624161,
+      "temperature": 0.31189134627365434
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_05_05_57",
+    "timestamp": "2022-10-14T05:05:57",
+    "condition_index": 0.5153607949287361,
+    "sensor_scores": {
+      "vibration": 0.3838730964979969,
+      "current": 0.46217958522664443,
+      "temperature": 0.36586500426627205
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_06_19_55",
+    "timestamp": "2022-10-14T06:19:55",
+    "condition_index": 0.5650852251641223,
+    "sensor_scores": {
+      "vibration": 0.379289506532257,
+      "current": 0.4622334031987448,
+      "temperature": 0.3709289501683217
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_07_33_54",
+    "timestamp": "2022-10-14T07:33:54",
+    "condition_index": 0.5030235582895994,
+    "sensor_scores": {
+      "vibration": 0.33521043392927696,
+      "current": 0.46255770053385975,
+      "temperature": 0.34137343579822027
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_08_47_52",
+    "timestamp": "2022-10-14T08:47:52",
+    "condition_index": 0.6363808913508658,
+    "sensor_scores": {
+      "vibration": 0.37707473489548504,
+      "current": 0.5983386038678203,
+      "temperature": 0.32168219480024945
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_10_01_51",
+    "timestamp": "2022-10-14T10:01:51",
+    "condition_index": 0.5817956220503824,
+    "sensor_scores": {
+      "vibration": 0.4926541171106924,
+      "current": 0.5290225663617579,
+      "temperature": 0.239451503386394
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_11_15_49",
+    "timestamp": "2022-10-14T11:15:49",
+    "condition_index": 0.42485380015895075,
+    "sensor_scores": {
+      "vibration": 0.3541925155372548,
+      "current": 0.41245124490455604,
+      "temperature": 0.1997976992250496
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_12_29_48",
+    "timestamp": "2022-10-14T12:29:48",
+    "condition_index": 0.40590033766053174,
+    "sensor_scores": {
+      "vibration": 0.33014469429486215,
+      "current": 0.4718841038190264,
+      "temperature": 0.2728154797448978
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_13_43_46",
+    "timestamp": "2022-10-14T13:43:46",
+    "condition_index": 0.3923298371861212,
+    "sensor_scores": {
+      "vibration": 0.30856668251030256,
+      "current": 0.46015377840062727,
+      "temperature": 0.28076376691254085
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_14_57_45",
+    "timestamp": "2022-10-14T14:57:45",
+    "condition_index": 0.6910228644141108,
+    "sensor_scores": {
+      "vibration": 0.700390110201274,
+      "current": 0.41671708711347644,
+      "temperature": 0.29231109303603753
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_16_11_44",
+    "timestamp": "2022-10-14T16:11:44",
+    "condition_index": 0.4847450345621577,
+    "sensor_scores": {
+      "vibration": 0.42108333472291043,
+      "current": 0.5299752426796331,
+      "temperature": 0.341578431714074
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_17_25_42",
+    "timestamp": "2022-10-14T17:25:42",
+    "condition_index": 0.4797449160845614,
+    "sensor_scores": {
+      "vibration": 0.3526603560906507,
+      "current": 0.43982376302000253,
+      "temperature": 0.3142390667876735
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_18_39_40",
+    "timestamp": "2022-10-14T18:39:40",
+    "condition_index": 0.3597807526079722,
+    "sensor_scores": {
+      "vibration": 0.26026579628162444,
+      "current": 0.3771638104972697,
+      "temperature": 0.30333313052248806
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_19_53_39",
+    "timestamp": "2022-10-14T19:53:39",
+    "condition_index": 0.41414530424923524,
+    "sensor_scores": {
+      "vibration": 0.33406261725720277,
+      "current": 0.4922911371461971,
+      "temperature": 0.2923474870220209
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_21_07_37",
+    "timestamp": "2022-10-14T21:07:37",
+    "condition_index": 0.46982146784208206,
+    "sensor_scores": {
+      "vibration": 0.3849458399920051,
+      "current": 0.3275061134387906,
+      "temperature": 0.2848801265262397
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_22_21_36",
+    "timestamp": "2022-10-14T22:21:36",
+    "condition_index": 0.47757120778085027,
+    "sensor_scores": {
+      "vibration": 0.3980641403406344,
+      "current": 0.4107336926481158,
+      "temperature": 0.2525483184676187
+    }
+  },
+  {
+    "record_id": "F_14_Oct_2022_23_35_35",
+    "timestamp": "2022-10-14T23:35:35",
+    "condition_index": 0.41698723285246525,
+    "sensor_scores": {
+      "vibration": 0.3551469562229809,
+      "current": 0.4421920976225693,
+      "temperature": 0.27469353785686934
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_00_49_33",
+    "timestamp": "2022-10-15T00:49:33",
+    "condition_index": 0.404351670184449,
+    "sensor_scores": {
+      "vibration": 0.27887622295053577,
+      "current": 0.367915699576173,
+      "temperature": 0.24191201244414104
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_02_03_32",
+    "timestamp": "2022-10-15T02:03:32",
+    "condition_index": 0.47352009275851287,
+    "sensor_scores": {
+      "vibration": 0.31660919215711,
+      "current": 0.5099248225688265,
+      "temperature": 0.11771966813354888
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_03_17_30",
+    "timestamp": "2022-10-15T03:17:30",
+    "condition_index": 0.4208773909861673,
+    "sensor_scores": {
+      "vibration": 0.36071225903878085,
+      "current": 0.2928426391799059,
+      "temperature": 0.18951092813015116
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_04_31_29",
+    "timestamp": "2022-10-15T04:31:29",
+    "condition_index": 0.45154345612074875,
+    "sensor_scores": {
+      "vibration": 0.3808101076028824,
+      "current": 0.34711431296532425,
+      "temperature": 0.16761179724393638
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_05_45_27",
+    "timestamp": "2022-10-15T05:45:27",
+    "condition_index": 0.41721269917761683,
+    "sensor_scores": {
+      "vibration": 0.34016300830276114,
+      "current": 0.3920007515326532,
+      "temperature": 0.1132167261240689
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_06_59_26",
+    "timestamp": "2022-10-15T06:59:26",
+    "condition_index": 0.4485559952385823,
+    "sensor_scores": {
+      "vibration": 0.2785792092226696,
+      "current": 0.4059495399178856,
+      "temperature": 0.13690961243602506
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_08_13_24",
+    "timestamp": "2022-10-15T08:13:24",
+    "condition_index": 0.47633070563599944,
+    "sensor_scores": {
+      "vibration": 0.29069051663355516,
+      "current": 0.374153065010173,
+      "temperature": 0.16255861346429762
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_09_27_23",
+    "timestamp": "2022-10-15T09:27:23",
+    "condition_index": 0.6623949095669607,
+    "sensor_scores": {
+      "vibration": 0.5346159503259036,
+      "current": 0.546412214405042,
+      "temperature": 0.1718040005271629
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_10_41_22",
+    "timestamp": "2022-10-15T10:41:22",
+    "condition_index": 0.39895077466147244,
+    "sensor_scores": {
+      "vibration": 0.29821731583491173,
+      "current": 0.4335739245397945,
+      "temperature": 0.16958781925888886
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_11_55_20",
+    "timestamp": "2022-10-15T11:55:20",
+    "condition_index": 0.3862315853600719,
+    "sensor_scores": {
+      "vibration": 0.24238393116410117,
+      "current": 0.3672546911636374,
+      "temperature": 0.12213936979897894
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_13_09_18",
+    "timestamp": "2022-10-15T13:09:18",
+    "condition_index": 0.39241097503278666,
+    "sensor_scores": {
+      "vibration": 0.27373390038329687,
+      "current": 0.4746266050252495,
+      "temperature": 0.07097713701409489
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_14_23_17",
+    "timestamp": "2022-10-15T14:23:17",
+    "condition_index": 0.34831102913552914,
+    "sensor_scores": {
+      "vibration": 0.300254308737622,
+      "current": 0.39344620941377667,
+      "temperature": 0.07115072401774347
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_15_37_16",
+    "timestamp": "2022-10-15T15:37:16",
+    "condition_index": 0.463442508982542,
+    "sensor_scores": {
+      "vibration": 0.5167548723832637,
+      "current": 0.30775086485024744,
+      "temperature": 0.08330307550576198
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_16_51_14",
+    "timestamp": "2022-10-15T16:51:14",
+    "condition_index": 0.31022666030784435,
+    "sensor_scores": {
+      "vibration": 0.28715235520832266,
+      "current": 0.31953664938644094,
+      "temperature": 0.041921763572233435
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_18_05_13",
+    "timestamp": "2022-10-15T18:05:13",
+    "condition_index": 0.33879596099805837,
+    "sensor_scores": {
+      "vibration": 0.2279736196983302,
+      "current": 0.39219908502361706,
+      "temperature": 0.056836145198846465
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_19_19_11",
+    "timestamp": "2022-10-15T19:19:11",
+    "condition_index": 0.3554169226083373,
+    "sensor_scores": {
+      "vibration": 0.2579600876690152,
+      "current": 0.4448523672221656,
+      "temperature": 0.06654389765459286
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_20_33_10",
+    "timestamp": "2022-10-15T20:33:10",
+    "condition_index": 0.5397308888460453,
+    "sensor_scores": {
+      "vibration": 0.3730722729386293,
+      "current": 0.33199048956135635,
+      "temperature": 0.13065013287203986
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_21_47_08",
+    "timestamp": "2022-10-15T21:47:08",
+    "condition_index": 0.38245111937650805,
+    "sensor_scores": {
+      "vibration": 0.3458672660464481,
+      "current": 0.3068346384848705,
+      "temperature": 0.17040100538256675
+    }
+  },
+  {
+    "record_id": "F_15_Oct_2022_23_01_07",
+    "timestamp": "2022-10-15T23:01:07",
+    "condition_index": 0.33869511241482164,
+    "sensor_scores": {
+      "vibration": 0.2738809675580817,
+      "current": 0.3603855170297184,
+      "temperature": 0.14035010164115116
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_00_15_05",
+    "timestamp": "2022-10-16T00:15:05",
+    "condition_index": 0.3827782229795186,
+    "sensor_scores": {
+      "vibration": 0.2539132908007451,
+      "current": 0.363555044967999,
+      "temperature": 0.14982288853212541
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_01_29_04",
+    "timestamp": "2022-10-16T01:29:04",
+    "condition_index": 0.42048549255768647,
+    "sensor_scores": {
+      "vibration": 0.31082282431560376,
+      "current": 0.414703026924458,
+      "temperature": 0.2133127455725756
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_02_43_03",
+    "timestamp": "2022-10-16T02:43:03",
+    "condition_index": 0.5522038386321394,
+    "sensor_scores": {
+      "vibration": 0.5358363220390004,
+      "current": 0.3669720871347946,
+      "temperature": 0.21516568714864315
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_03_57_01",
+    "timestamp": "2022-10-16T03:57:01",
+    "condition_index": 0.404840101641286,
+    "sensor_scores": {
+      "vibration": 0.3079348202179429,
+      "current": 0.42502251558559195,
+      "temperature": 0.207168172425671
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_05_11_00",
+    "timestamp": "2022-10-16T05:11:00",
+    "condition_index": 0.31602219317571656,
+    "sensor_scores": {
+      "vibration": 0.26201637899988234,
+      "current": 0.26322244057702976,
+      "temperature": 0.24606282108777378
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_06_24_58",
+    "timestamp": "2022-10-16T06:24:58",
+    "condition_index": 0.4778162427484927,
+    "sensor_scores": {
+      "vibration": 0.3189988791771217,
+      "current": 0.3519705388835863,
+      "temperature": 0.25355309555420064
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_07_38_57",
+    "timestamp": "2022-10-16T07:38:57",
+    "condition_index": 0.5049318624838419,
+    "sensor_scores": {
+      "vibration": 0.4692374290295969,
+      "current": 0.4331769711833473,
+      "temperature": 0.23744734624694683
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_08_52_55",
+    "timestamp": "2022-10-16T08:52:55",
+    "condition_index": 0.5054342075002823,
+    "sensor_scores": {
+      "vibration": 0.3697025484840186,
+      "current": 0.39138653637708837,
+      "temperature": 0.24592191612767741
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_10_06_54",
+    "timestamp": "2022-10-16T10:06:54",
+    "condition_index": 0.4303675338191837,
+    "sensor_scores": {
+      "vibration": 0.2652669487933246,
+      "current": 0.3848237694428201,
+      "temperature": 0.2681303764721289
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_11_20_52",
+    "timestamp": "2022-10-16T11:20:52",
+    "condition_index": 0.35538988063842225,
+    "sensor_scores": {
+      "vibration": 0.2990460940294814,
+      "current": 0.3915105475777089,
+      "temperature": 0.2033626132020587
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_12_34_51",
+    "timestamp": "2022-10-16T12:34:51",
+    "condition_index": 0.6314727391238701,
+    "sensor_scores": {
+      "vibration": 0.4675480045299813,
+      "current": 0.4571584113079792,
+      "temperature": 0.1922512808069268
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_13_48_50",
+    "timestamp": "2022-10-16T13:48:50",
+    "condition_index": 0.3803381481460083,
+    "sensor_scores": {
+      "vibration": 0.30948850350415874,
+      "current": 0.4507401482616278,
+      "temperature": 0.18457044717870077
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_15_02_48",
+    "timestamp": "2022-10-16T15:02:48",
+    "condition_index": 0.3443835794843858,
+    "sensor_scores": {
+      "vibration": 0.3007751831046745,
+      "current": 0.3729227111304036,
+      "temperature": 0.16548018960335664
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_16_16_46",
+    "timestamp": "2022-10-16T16:16:46",
+    "condition_index": 0.3238229176193253,
+    "sensor_scores": {
+      "vibration": 0.2933772256469233,
+      "current": 0.3124257603715093,
+      "temperature": 0.1945192062257173
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_17_30_45",
+    "timestamp": "2022-10-16T17:30:45",
+    "condition_index": 0.48694310807643676,
+    "sensor_scores": {
+      "vibration": 0.4811705912642652,
+      "current": 0.2812833992674396,
+      "temperature": 0.18733339763910084
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_18_44_44",
+    "timestamp": "2022-10-16T18:44:44",
+    "condition_index": 0.2905013260053782,
+    "sensor_scores": {
+      "vibration": 0.30339887972554413,
+      "current": 0.2987743562893739,
+      "temperature": 0.16462001857777353
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_19_58_42",
+    "timestamp": "2022-10-16T19:58:42",
+    "condition_index": 0.38808395371982773,
+    "sensor_scores": {
+      "vibration": 0.22431829167141562,
+      "current": 0.36631131167953085,
+      "temperature": 0.1560764550842664
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_21_12_41",
+    "timestamp": "2022-10-16T21:12:41",
+    "condition_index": 0.3015090885436038,
+    "sensor_scores": {
+      "vibration": 0.25384420870613555,
+      "current": 0.2909259544457961,
+      "temperature": 0.19664120202959925
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_22_26_39",
+    "timestamp": "2022-10-16T22:26:39",
+    "condition_index": 0.46539787866719995,
+    "sensor_scores": {
+      "vibration": 0.36425757184645535,
+      "current": 0.47927014146078145,
+      "temperature": 0.18454237828878448
+    }
+  },
+  {
+    "record_id": "F_16_Oct_2022_23_40_38",
+    "timestamp": "2022-10-16T23:40:38",
+    "condition_index": 0.370931398227753,
+    "sensor_scores": {
+      "vibration": 0.2910626356153537,
+      "current": 0.4821646762721052,
+      "temperature": 0.18153252484287097
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_00_54_36",
+    "timestamp": "2022-10-17T00:54:36",
+    "condition_index": 0.327914892623504,
+    "sensor_scores": {
+      "vibration": 0.21098513868512728,
+      "current": 0.3980002287661088,
+      "temperature": 0.18280123898228975
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_02_08_35",
+    "timestamp": "2022-10-17T02:08:35",
+    "condition_index": 0.3391825701160214,
+    "sensor_scores": {
+      "vibration": 0.2820751941193715,
+      "current": 0.29359800057374424,
+      "temperature": 0.19833729149768276
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_03_22_33",
+    "timestamp": "2022-10-17T03:22:33",
+    "condition_index": 0.6033555177923422,
+    "sensor_scores": {
+      "vibration": 0.3935921501727644,
+      "current": 0.38081479212610203,
+      "temperature": 0.1932717535765006
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_04_36_32",
+    "timestamp": "2022-10-17T04:36:32",
+    "condition_index": 0.4612986922715845,
+    "sensor_scores": {
+      "vibration": 0.3114016566371091,
+      "current": 0.3826436851057085,
+      "temperature": 0.17038834334880196
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_05_50_31",
+    "timestamp": "2022-10-17T05:50:31",
+    "condition_index": 0.3249669958318516,
+    "sensor_scores": {
+      "vibration": 0.23527032587528077,
+      "current": 0.36853201363927274,
+      "temperature": 0.19815140564518882
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_07_04_29",
+    "timestamp": "2022-10-17T07:04:29",
+    "condition_index": 0.3921703432977708,
+    "sensor_scores": {
+      "vibration": 0.23486337320499184,
+      "current": 0.43574443123312817,
+      "temperature": 0.1807881394798969
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_08_18_28",
+    "timestamp": "2022-10-17T08:18:28",
+    "condition_index": 0.4926436772148709,
+    "sensor_scores": {
+      "vibration": 0.3564198134889709,
+      "current": 0.46951292406035217,
+      "temperature": 0.1281688266992442
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_09_32_26",
+    "timestamp": "2022-10-17T09:32:26",
+    "condition_index": 0.3771148162506542,
+    "sensor_scores": {
+      "vibration": 0.3616030246992356,
+      "current": 0.3494932050185062,
+      "temperature": 0.14151186439672203
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_10_46_25",
+    "timestamp": "2022-10-17T10:46:25",
+    "condition_index": 0.33643787197543934,
+    "sensor_scores": {
+      "vibration": 0.2539212379451101,
+      "current": 0.43801917558864306,
+      "temperature": 0.057955266010012114
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_12_00_23",
+    "timestamp": "2022-10-17T12:00:23",
+    "condition_index": 0.3745017495844665,
+    "sensor_scores": {
+      "vibration": 0.25106156983744937,
+      "current": 0.41450015180231525,
+      "temperature": 0.17406661092376333
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_13_14_22",
+    "timestamp": "2022-10-17T13:14:22",
+    "condition_index": 0.3513938573039542,
+    "sensor_scores": {
+      "vibration": 0.29371976282231965,
+      "current": 0.277934588514937,
+      "temperature": 0.2710373800881685
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_14_28_21",
+    "timestamp": "2022-10-17T14:28:21",
+    "condition_index": 1.1554194486635412,
+    "sensor_scores": {
+      "vibration": 0.7043967004294625,
+      "current": 0.5576536460642972,
+      "temperature": 0.31333001830958457
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_15_42_19",
+    "timestamp": "2022-10-17T15:42:19",
+    "condition_index": 0.4432379461268534,
+    "sensor_scores": {
+      "vibration": 0.3302604110144273,
+      "current": 0.40510509465319916,
+      "temperature": 0.3865805886920235
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_16_56_18",
+    "timestamp": "2022-10-17T16:56:18",
+    "condition_index": 0.46690901968230714,
+    "sensor_scores": {
+      "vibration": 0.2900985022028141,
+      "current": 0.3689499529618758,
+      "temperature": 0.4039985873745764
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_18_10_16",
+    "timestamp": "2022-10-17T18:10:16",
+    "condition_index": 0.3890412224307869,
+    "sensor_scores": {
+      "vibration": 0.27267213004455554,
+      "current": 0.363348490885317,
+      "temperature": 0.3351245986233933
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_19_24_14",
+    "timestamp": "2022-10-17T19:24:14",
+    "condition_index": 0.38945580652808764,
+    "sensor_scores": {
+      "vibration": 0.2897552896668248,
+      "current": 0.34933823023821436,
+      "temperature": 0.28649390407411196
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_20_38_13",
+    "timestamp": "2022-10-17T20:38:13",
+    "condition_index": 0.522089497218736,
+    "sensor_scores": {
+      "vibration": 0.5153157869858387,
+      "current": 0.31327971363612017,
+      "temperature": 0.21648943902105944
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_21_52_12",
+    "timestamp": "2022-10-17T21:52:12",
+    "condition_index": 0.4546814731424484,
+    "sensor_scores": {
+      "vibration": 0.382434265006832,
+      "current": 0.3521143453583557,
+      "temperature": 0.1774485733855247
+    }
+  },
+  {
+    "record_id": "F_17_Oct_2022_23_06_10",
+    "timestamp": "2022-10-17T23:06:10",
+    "condition_index": 0.38179711434882846,
+    "sensor_scores": {
+      "vibration": 0.2322475285127843,
+      "current": 0.3385674673679033,
+      "temperature": 0.1319566168004825
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_00_20_09",
+    "timestamp": "2022-10-18T00:20:09",
+    "condition_index": 0.36640088525024495,
+    "sensor_scores": {
+      "vibration": 0.25137056350185444,
+      "current": 0.42441833099783555,
+      "temperature": 0.15872002553005785
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_01_34_07",
+    "timestamp": "2022-10-18T01:34:07",
+    "condition_index": 0.3696674724783453,
+    "sensor_scores": {
+      "vibration": 0.31039713620340753,
+      "current": 0.3934637760001604,
+      "temperature": 0.08705127773601007
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_02_48_06",
+    "timestamp": "2022-10-18T02:48:06",
+    "condition_index": 0.5413935207322649,
+    "sensor_scores": {
+      "vibration": 0.4962019129894864,
+      "current": 0.3735142497785398,
+      "temperature": 0.0754318656705361
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_04_02_04",
+    "timestamp": "2022-10-18T04:02:04",
+    "condition_index": 0.35586854629780657,
+    "sensor_scores": {
+      "vibration": 0.3173831405565289,
+      "current": 0.4441732760772414,
+      "temperature": 0.07466225651356682
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_05_16_03",
+    "timestamp": "2022-10-18T05:16:03",
+    "condition_index": 0.3852086392534356,
+    "sensor_scores": {
+      "vibration": 0.2537829314253126,
+      "current": 0.3506368774660819,
+      "temperature": 0.09704949417200899
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_06_30_01",
+    "timestamp": "2022-10-18T06:30:01",
+    "condition_index": 0.37350666584575,
+    "sensor_scores": {
+      "vibration": 0.27361784802871636,
+      "current": 0.4265246855706102,
+      "temperature": 0.12973136598193682
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_07_44_00",
+    "timestamp": "2022-10-18T07:44:00",
+    "condition_index": 0.4975751165832687,
+    "sensor_scores": {
+      "vibration": 0.5162515134897502,
+      "current": 0.36504898043519174,
+      "temperature": 0.16549717874568073
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_08_57_59",
+    "timestamp": "2022-10-18T08:57:59",
+    "condition_index": 0.4058141731783393,
+    "sensor_scores": {
+      "vibration": 0.3098866926703376,
+      "current": 0.35050722220152625,
+      "temperature": 0.16786422565962333
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_10_11_57",
+    "timestamp": "2022-10-18T10:11:57",
+    "condition_index": 0.3890993828288205,
+    "sensor_scores": {
+      "vibration": 0.25357011955971515,
+      "current": 0.437693876358616,
+      "temperature": 0.12798844810224275
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_11_25_56",
+    "timestamp": "2022-10-18T11:25:56",
+    "condition_index": 0.4784057305350444,
+    "sensor_scores": {
+      "vibration": 0.2552364384504517,
+      "current": 0.43171869567149934,
+      "temperature": 0.19804283015164836
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_12_39_54",
+    "timestamp": "2022-10-18T12:39:54",
+    "condition_index": 0.4269951813218177,
+    "sensor_scores": {
+      "vibration": 0.32755113892931387,
+      "current": 0.4154566156369884,
+      "temperature": 0.30644740809000814
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_13_53_53",
+    "timestamp": "2022-10-18T13:53:53",
+    "condition_index": 0.51245750365064,
+    "sensor_scores": {
+      "vibration": 0.4450543967466946,
+      "current": 0.3512286569570168,
+      "temperature": 0.3741029917099325
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_15_07_51",
+    "timestamp": "2022-10-18T15:07:51",
+    "condition_index": 0.42861836122991465,
+    "sensor_scores": {
+      "vibration": 0.3725854456378155,
+      "current": 0.33569290856931194,
+      "temperature": 0.44835944709655057
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_16_21_50",
+    "timestamp": "2022-10-18T16:21:50",
+    "condition_index": 0.47072283480784344,
+    "sensor_scores": {
+      "vibration": 0.2677531093341353,
+      "current": 0.4448126231573921,
+      "temperature": 0.48573297281433364
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_17_35_48",
+    "timestamp": "2022-10-18T17:35:48",
+    "condition_index": 0.3680895926394534,
+    "sensor_scores": {
+      "vibration": 0.2465484241332637,
+      "current": 0.3802720917126152,
+      "temperature": 0.47790556109715315
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_18_49_47",
+    "timestamp": "2022-10-18T18:49:47",
+    "condition_index": 0.47357505884893136,
+    "sensor_scores": {
+      "vibration": 0.3169424120199799,
+      "current": 0.43021901346764757,
+      "temperature": 0.4275679364018767
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_20_03_46",
+    "timestamp": "2022-10-18T20:03:46",
+    "condition_index": 0.49423378747397295,
+    "sensor_scores": {
+      "vibration": 0.4491146869439446,
+      "current": 0.31493611225660734,
+      "temperature": 0.35556636314994394
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_21_17_44",
+    "timestamp": "2022-10-18T21:17:44",
+    "condition_index": 0.37368557183070406,
+    "sensor_scores": {
+      "vibration": 0.3021449698058542,
+      "current": 0.3449224424965862,
+      "temperature": 0.25893795672871817
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_22_31_42",
+    "timestamp": "2022-10-18T22:31:42",
+    "condition_index": 0.35643362103428344,
+    "sensor_scores": {
+      "vibration": 0.23854149622398513,
+      "current": 0.34584445918748735,
+      "temperature": 0.20420123221752995
+    }
+  },
+  {
+    "record_id": "F_18_Oct_2022_23_45_41",
+    "timestamp": "2022-10-18T23:45:41",
+    "condition_index": 0.26989546503768,
+    "sensor_scores": {
+      "vibration": 0.26807473018562306,
+      "current": 0.2250875413657014,
+      "temperature": 0.18584298135378405
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_00_59_39",
+    "timestamp": "2022-10-19T00:59:39",
+    "condition_index": 0.41661653995198916,
+    "sensor_scores": {
+      "vibration": 0.39216015093407036,
+      "current": 0.3035584549253307,
+      "temperature": 0.12175581094066766
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_02_13_38",
+    "timestamp": "2022-10-19T02:13:38",
+    "condition_index": 0.3774589678614878,
+    "sensor_scores": {
+      "vibration": 0.3613316054360521,
+      "current": 0.35930401935117073,
+      "temperature": 0.11727234442604802
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_03_27_37",
+    "timestamp": "2022-10-19T03:27:37",
+    "condition_index": 0.395497312938772,
+    "sensor_scores": {
+      "vibration": 0.279999334026587,
+      "current": 0.449558196012491,
+      "temperature": 0.1308735360990514
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_04_41_35",
+    "timestamp": "2022-10-19T04:41:35",
+    "condition_index": 0.3726709392067,
+    "sensor_scores": {
+      "vibration": 0.23090152296450905,
+      "current": 0.4639388121894615,
+      "temperature": 0.09002518513436485
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_09_37_30",
+    "timestamp": "2022-10-19T09:37:30",
+    "condition_index": 0.41733801062260134,
+    "sensor_scores": {
+      "vibration": 0.32364384039531263,
+      "current": 0.3587817696734105,
+      "temperature": 0.1590900314055902
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_10_51_29",
+    "timestamp": "2022-10-19T10:51:29",
+    "condition_index": 0.3071512990161036,
+    "sensor_scores": {
+      "vibration": 0.30447849867175275,
+      "current": 0.35510531890510677,
+      "temperature": 0.11177978922715337
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_12_05_28",
+    "timestamp": "2022-10-19T12:05:28",
+    "condition_index": 0.33800654732480634,
+    "sensor_scores": {
+      "vibration": 0.3023452348437326,
+      "current": 0.3180009794179787,
+      "temperature": 0.2229022734146541
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_13_19_26",
+    "timestamp": "2022-10-19T13:19:26",
+    "condition_index": 0.39644061558691246,
+    "sensor_scores": {
+      "vibration": 0.258124544897488,
+      "current": 0.25060287875242765,
+      "temperature": 0.2477706620244384
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_14_33_25",
+    "timestamp": "2022-10-19T14:33:25",
+    "condition_index": 0.44522941278519435,
+    "sensor_scores": {
+      "vibration": 0.31224911565001356,
+      "current": 0.33382841663020063,
+      "temperature": 0.2508239476548495
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_15_47_23",
+    "timestamp": "2022-10-19T15:47:23",
+    "condition_index": 0.38310653160385744,
+    "sensor_scores": {
+      "vibration": 0.28256141437543614,
+      "current": 0.2862745217702259,
+      "temperature": 0.2928175314658239
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_17_01_22",
+    "timestamp": "2022-10-19T17:01:22",
+    "condition_index": 0.34573716345089944,
+    "sensor_scores": {
+      "vibration": 0.27026383699944817,
+      "current": 0.22195871223521216,
+      "temperature": 0.31483596093855865
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_18_15_20",
+    "timestamp": "2022-10-19T18:15:20",
+    "condition_index": 0.36118337472574313,
+    "sensor_scores": {
+      "vibration": 0.29750238253576683,
+      "current": 0.24806245087759435,
+      "temperature": 0.31951479952936396
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_19_29_19",
+    "timestamp": "2022-10-19T19:29:19",
+    "condition_index": 0.41079270093875697,
+    "sensor_scores": {
+      "vibration": 0.33610879377043723,
+      "current": 0.4067153256039568,
+      "temperature": 0.2734065806378043
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_20_43_17",
+    "timestamp": "2022-10-19T20:43:17",
+    "condition_index": 0.35317587137533785,
+    "sensor_scores": {
+      "vibration": 0.26320139843247564,
+      "current": 0.39027332272219306,
+      "temperature": 0.22857538357968776
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_21_57_16",
+    "timestamp": "2022-10-19T21:57:16",
+    "condition_index": 0.38444527307864207,
+    "sensor_scores": {
+      "vibration": 0.2721678881907322,
+      "current": 0.4040739316006227,
+      "temperature": 0.17036270832122416
+    }
+  },
+  {
+    "record_id": "F_19_Oct_2022_23_11_14",
+    "timestamp": "2022-10-19T23:11:14",
+    "condition_index": 0.3588873314171455,
+    "sensor_scores": {
+      "vibration": 0.2936028919074913,
+      "current": 0.3811227635656263,
+      "temperature": 0.13961097873955616
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_00_25_13",
+    "timestamp": "2022-10-20T00:25:13",
+    "condition_index": 0.39632343627145866,
+    "sensor_scores": {
+      "vibration": 0.3251202877120139,
+      "current": 0.3017020212364862,
+      "temperature": 0.12327939321256065
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_01_39_11",
+    "timestamp": "2022-10-20T01:39:11",
+    "condition_index": 0.2969640572409188,
+    "sensor_scores": {
+      "vibration": 0.2812519495846498,
+      "current": 0.2869388935625838,
+      "temperature": 0.11741825547304778
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_02_53_10",
+    "timestamp": "2022-10-20T02:53:10",
+    "condition_index": 0.3956596918534637,
+    "sensor_scores": {
+      "vibration": 0.32807880967372,
+      "current": 0.36336753138991357,
+      "temperature": 0.10048759312034224
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_04_07_09",
+    "timestamp": "2022-10-20T04:07:09",
+    "condition_index": 0.39982320369413876,
+    "sensor_scores": {
+      "vibration": 0.3148532558913511,
+      "current": 0.4197160290939476,
+      "temperature": 0.07766116550907536
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_05_21_07",
+    "timestamp": "2022-10-20T05:21:07",
+    "condition_index": 0.3917655377416877,
+    "sensor_scores": {
+      "vibration": 0.3205036141231772,
+      "current": 0.41814805312712644,
+      "temperature": 0.07777197626575098
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_06_35_06",
+    "timestamp": "2022-10-20T06:35:06",
+    "condition_index": 0.35779703027816173,
+    "sensor_scores": {
+      "vibration": 0.3522473760267925,
+      "current": 0.30207555264910224,
+      "temperature": 0.0572792033528535
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_07_49_04",
+    "timestamp": "2022-10-20T07:49:04",
+    "condition_index": 0.4580152387856354,
+    "sensor_scores": {
+      "vibration": 0.3619057887633708,
+      "current": 0.45370184920606,
+      "temperature": 0.06842051044957449
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_09_03_03",
+    "timestamp": "2022-10-20T09:03:03",
+    "condition_index": 0.4017508831326359,
+    "sensor_scores": {
+      "vibration": 0.4348153146868216,
+      "current": 0.3284503310938745,
+      "temperature": 0.09305803366142214
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_10_17_02",
+    "timestamp": "2022-10-20T10:17:02",
+    "condition_index": 0.6021002611224547,
+    "sensor_scores": {
+      "vibration": 0.5256718139659632,
+      "current": 0.4883019016833116,
+      "temperature": 0.16348019123710664
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_11_31_00",
+    "timestamp": "2022-10-20T11:31:00",
+    "condition_index": 0.4557137248349478,
+    "sensor_scores": {
+      "vibration": 0.46185473241807307,
+      "current": 0.28364529310199715,
+      "temperature": 0.19163794519495012
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_14_01_36",
+    "timestamp": "2022-10-20T14:01:36",
+    "condition_index": 0.5785993685705915,
+    "sensor_scores": {
+      "vibration": 0.42604404158923853,
+      "current": 0.43626246842052296,
+      "temperature": 0.30039280927554546
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_15_15_35",
+    "timestamp": "2022-10-20T15:15:35",
+    "condition_index": 0.42198542112826143,
+    "sensor_scores": {
+      "vibration": 0.3951221910332116,
+      "current": 0.38048925737982425,
+      "temperature": 0.26148892375381977
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_16_29_33",
+    "timestamp": "2022-10-20T16:29:33",
+    "condition_index": 0.393925821372627,
+    "sensor_scores": {
+      "vibration": 0.3248346106734347,
+      "current": 0.49483683643868354,
+      "temperature": 0.2483612701713022
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_17_43_32",
+    "timestamp": "2022-10-20T17:43:32",
+    "condition_index": 0.4320020545831711,
+    "sensor_scores": {
+      "vibration": 0.4092585239018911,
+      "current": 0.3495455241035092,
+      "temperature": 0.25849832210376167
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_18_57_30",
+    "timestamp": "2022-10-20T18:57:30",
+    "condition_index": 0.5223237337276365,
+    "sensor_scores": {
+      "vibration": 0.4134680239065854,
+      "current": 0.38729638460575416,
+      "temperature": 0.2557379851047923
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_20_11_29",
+    "timestamp": "2022-10-20T20:11:29",
+    "condition_index": 0.4869155020188926,
+    "sensor_scores": {
+      "vibration": 0.4471129075312668,
+      "current": 0.3419912653364177,
+      "temperature": 0.22222074208379541
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_21_25_27",
+    "timestamp": "2022-10-20T21:25:27",
+    "condition_index": 0.44938498934092824,
+    "sensor_scores": {
+      "vibration": 0.3780841393202418,
+      "current": 0.47577793545427527,
+      "temperature": 0.18736571829690474
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_22_39_26",
+    "timestamp": "2022-10-20T22:39:26",
+    "condition_index": 0.4769274029575213,
+    "sensor_scores": {
+      "vibration": 0.41849504404481647,
+      "current": 0.3829321976007017,
+      "temperature": 0.1834832088414626
+    }
+  },
+  {
+    "record_id": "F_20_Oct_2022_23_53_24",
+    "timestamp": "2022-10-20T23:53:24",
+    "condition_index": 0.5300136904918114,
+    "sensor_scores": {
+      "vibration": 0.4043796339797508,
+      "current": 0.37139379508257003,
+      "temperature": 0.14058894567726657
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_01_07_23",
+    "timestamp": "2022-10-21T01:07:23",
+    "condition_index": 0.41193640771026413,
+    "sensor_scores": {
+      "vibration": 0.3371521581178361,
+      "current": 0.4098114311190478,
+      "temperature": 0.18716155729026396
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_02_21_21",
+    "timestamp": "2022-10-21T02:21:21",
+    "condition_index": 0.3449259426412247,
+    "sensor_scores": {
+      "vibration": 0.3541124694595342,
+      "current": 0.2636415857842613,
+      "temperature": 0.1291672357446556
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_03_35_20",
+    "timestamp": "2022-10-21T03:35:20",
+    "condition_index": 0.4047439722648872,
+    "sensor_scores": {
+      "vibration": 0.3323937731201514,
+      "current": 0.4544241155660204,
+      "temperature": 0.08420414224275084
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_04_49_18",
+    "timestamp": "2022-10-21T04:49:18",
+    "condition_index": 0.48956239220252556,
+    "sensor_scores": {
+      "vibration": 0.362527172044167,
+      "current": 0.41586851986638357,
+      "temperature": 0.1328992256503609
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_06_03_17",
+    "timestamp": "2022-10-21T06:03:17",
+    "condition_index": 0.3727717462242775,
+    "sensor_scores": {
+      "vibration": 0.3103132884634094,
+      "current": 0.40522495671277475,
+      "temperature": 0.04633385969918331
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_07_17_16",
+    "timestamp": "2022-10-21T07:17:16",
+    "condition_index": 0.3226643027441576,
+    "sensor_scores": {
+      "vibration": 0.287674954634493,
+      "current": 0.2883421174505954,
+      "temperature": 0.06875511317718123
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_08_31_14",
+    "timestamp": "2022-10-21T08:31:14",
+    "condition_index": 0.36018639167974076,
+    "sensor_scores": {
+      "vibration": 0.3158186356111994,
+      "current": 0.3650060344376896,
+      "temperature": 0.05972141677555665
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_09_45_13",
+    "timestamp": "2022-10-21T09:45:13",
+    "condition_index": 0.3808050029190375,
+    "sensor_scores": {
+      "vibration": 0.3521801495948891,
+      "current": 0.33076008278257124,
+      "temperature": 0.11305446331175571
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_10_59_11",
+    "timestamp": "2022-10-21T10:59:11",
+    "condition_index": 0.4040961637778984,
+    "sensor_scores": {
+      "vibration": 0.31354736252063,
+      "current": 0.34313001657852654,
+      "temperature": 0.15795760035487608
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_12_13_10",
+    "timestamp": "2022-10-21T12:13:10",
+    "condition_index": 0.3478881158343615,
+    "sensor_scores": {
+      "vibration": 0.250608380848856,
+      "current": 0.3072180933097606,
+      "temperature": 0.1882254356877973
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_13_27_08",
+    "timestamp": "2022-10-21T13:27:08",
+    "condition_index": 0.3993269340098254,
+    "sensor_scores": {
+      "vibration": 0.31410747842073217,
+      "current": 0.3501573005136955,
+      "temperature": 0.19120416150515798
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_14_41_07",
+    "timestamp": "2022-10-21T14:41:07",
+    "condition_index": 0.36569454680962177,
+    "sensor_scores": {
+      "vibration": 0.30404646482621,
+      "current": 0.3551049874945011,
+      "temperature": 0.2954031363112593
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_15_55_05",
+    "timestamp": "2022-10-21T15:55:05",
+    "condition_index": 0.3604201117123527,
+    "sensor_scores": {
+      "vibration": 0.27279830622304563,
+      "current": 0.3761880997938473,
+      "temperature": 0.2672678371137763
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_17_09_04",
+    "timestamp": "2022-10-21T17:09:04",
+    "condition_index": 0.39481125036102016,
+    "sensor_scores": {
+      "vibration": 0.2916346293854621,
+      "current": 0.36895954762143934,
+      "temperature": 0.2604837115168557
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_18_23_02",
+    "timestamp": "2022-10-21T18:23:02",
+    "condition_index": 0.38660885367789644,
+    "sensor_scores": {
+      "vibration": 0.2699872631383577,
+      "current": 0.3919827603823361,
+      "temperature": 0.24947734079758166
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_19_37_01",
+    "timestamp": "2022-10-21T19:37:01",
+    "condition_index": 0.4217341361133046,
+    "sensor_scores": {
+      "vibration": 0.23763796822938654,
+      "current": 0.4892107504268413,
+      "temperature": 0.21311510760867577
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_20_50_59",
+    "timestamp": "2022-10-21T20:50:59",
+    "condition_index": 0.35021006055673604,
+    "sensor_scores": {
+      "vibration": 0.31542129603716534,
+      "current": 0.2695046068999732,
+      "temperature": 0.1910965967720978
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_22_04_58",
+    "timestamp": "2022-10-21T22:04:58",
+    "condition_index": 0.4278551884904923,
+    "sensor_scores": {
+      "vibration": 0.2750045213916716,
+      "current": 0.4095665635368551,
+      "temperature": 0.19252891008407888
+    }
+  },
+  {
+    "record_id": "F_21_Oct_2022_23_18_57",
+    "timestamp": "2022-10-21T23:18:57",
+    "condition_index": 0.32636632935933274,
+    "sensor_scores": {
+      "vibration": 0.2550727951735958,
+      "current": 0.2936592217571453,
+      "temperature": 0.15590868604879418
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_00_32_55",
+    "timestamp": "2022-10-22T00:32:55",
+    "condition_index": 0.2985565680291001,
+    "sensor_scores": {
+      "vibration": 0.26835784902008797,
+      "current": 0.32412216496615676,
+      "temperature": 0.1539669704813559
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_01_46_54",
+    "timestamp": "2022-10-22T01:46:54",
+    "condition_index": 0.44517788190645263,
+    "sensor_scores": {
+      "vibration": 0.33227406247305036,
+      "current": 0.47361279671378603,
+      "temperature": 0.13667835738013637
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_03_00_52",
+    "timestamp": "2022-10-22T03:00:52",
+    "condition_index": 0.38010100161758503,
+    "sensor_scores": {
+      "vibration": 0.2663514894534853,
+      "current": 0.3581494148819339,
+      "temperature": 0.1229478525134887
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_04_14_51",
+    "timestamp": "2022-10-22T04:14:51",
+    "condition_index": 0.37551398424641796,
+    "sensor_scores": {
+      "vibration": 0.30533147657579157,
+      "current": 0.39343594990502856,
+      "temperature": 0.15502113840438164
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_05_28_49",
+    "timestamp": "2022-10-22T05:28:49",
+    "condition_index": 0.4164775025639222,
+    "sensor_scores": {
+      "vibration": 0.3235425848622766,
+      "current": 0.2712142737699839,
+      "temperature": 0.11263273037196335
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_06_42_48",
+    "timestamp": "2022-10-22T06:42:48",
+    "condition_index": 0.46323656648330347,
+    "sensor_scores": {
+      "vibration": 0.27429288817558944,
+      "current": 0.4128276989049308,
+      "temperature": 0.10512703693475134
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_07_56_46",
+    "timestamp": "2022-10-22T07:56:46",
+    "condition_index": 0.31784268199320176,
+    "sensor_scores": {
+      "vibration": 0.2747361301877425,
+      "current": 0.33892896696585373,
+      "temperature": 0.12495313093970124
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_09_10_45",
+    "timestamp": "2022-10-22T09:10:45",
+    "condition_index": 0.4243577430082307,
+    "sensor_scores": {
+      "vibration": 0.3889966120804647,
+      "current": 0.38793985357901134,
+      "temperature": 0.06887865365171204
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_10_24_43",
+    "timestamp": "2022-10-22T10:24:43",
+    "condition_index": 0.45190688796065626,
+    "sensor_scores": {
+      "vibration": 0.4253399748848436,
+      "current": 0.2651648564597553,
+      "temperature": 0.07582472226083374
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_11_38_42",
+    "timestamp": "2022-10-22T11:38:42",
+    "condition_index": 0.489173696753462,
+    "sensor_scores": {
+      "vibration": 0.38490703523780834,
+      "current": 0.48939884069071865,
+      "temperature": 0.12066101086975352
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_12_52_40",
+    "timestamp": "2022-10-22T12:52:40",
+    "condition_index": 0.46901097650756546,
+    "sensor_scores": {
+      "vibration": 0.42053634809828716,
+      "current": 0.30009659829081375,
+      "temperature": 0.15761354681201287
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_14_06_39",
+    "timestamp": "2022-10-22T14:06:39",
+    "condition_index": 0.4108659021779532,
+    "sensor_scores": {
+      "vibration": 0.3929843295168441,
+      "current": 0.30697050425999634,
+      "temperature": 0.19825314009909714
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_15_20_37",
+    "timestamp": "2022-10-22T15:20:37",
+    "condition_index": 0.5340797328884844,
+    "sensor_scores": {
+      "vibration": 0.4207895522150624,
+      "current": 0.45977158684091685,
+      "temperature": 0.1999282673808254
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_16_34_36",
+    "timestamp": "2022-10-22T16:34:36",
+    "condition_index": 0.5729238832382544,
+    "sensor_scores": {
+      "vibration": 0.41132746295818334,
+      "current": 0.43502210999949215,
+      "temperature": 0.2149885880242057
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_17_48_35",
+    "timestamp": "2022-10-22T17:48:35",
+    "condition_index": 0.621691481604846,
+    "sensor_scores": {
+      "vibration": 0.5895357271596358,
+      "current": 0.33822443508113503,
+      "temperature": 0.1929733462891355
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_19_02_34",
+    "timestamp": "2022-10-22T19:02:34",
+    "condition_index": 0.5723795327706805,
+    "sensor_scores": {
+      "vibration": 0.5340696412343787,
+      "current": 0.473559431189675,
+      "temperature": 0.14818786800506498
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_20_16_32",
+    "timestamp": "2022-10-22T20:16:32",
+    "condition_index": 0.5202123364763251,
+    "sensor_scores": {
+      "vibration": 0.5808771050887813,
+      "current": 0.33382769878348784,
+      "temperature": 0.1254748481876369
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_21_30_31",
+    "timestamp": "2022-10-22T21:30:31",
+    "condition_index": 0.4695521195003323,
+    "sensor_scores": {
+      "vibration": 0.47549629914934916,
+      "current": 0.3625715562302934,
+      "temperature": 0.10676584922065681
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_22_44_29",
+    "timestamp": "2022-10-22T22:44:29",
+    "condition_index": 0.46235478389088264,
+    "sensor_scores": {
+      "vibration": 0.42160186415115336,
+      "current": 0.4749617104560095,
+      "temperature": 0.10195839766717313
+    }
+  },
+  {
+    "record_id": "F_22_Oct_2022_23_58_28",
+    "timestamp": "2022-10-22T23:58:28",
+    "condition_index": 0.4838509462423321,
+    "sensor_scores": {
+      "vibration": 0.4721658731413087,
+      "current": 0.3709942124919408,
+      "temperature": 0.07658035873013704
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_01_12_26",
+    "timestamp": "2022-10-23T01:12:26",
+    "condition_index": 0.5160244928538273,
+    "sensor_scores": {
+      "vibration": 0.4933456947682295,
+      "current": 0.5050580956470229,
+      "temperature": 0.07959911885465121
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_02_26_25",
+    "timestamp": "2022-10-23T02:26:25",
+    "condition_index": 0.4255888015397758,
+    "sensor_scores": {
+      "vibration": 0.42830380066800217,
+      "current": 0.3600172491976367,
+      "temperature": 0.07901543428508777
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_03_40_23",
+    "timestamp": "2022-10-23T03:40:23",
+    "condition_index": 0.37928108109025876,
+    "sensor_scores": {
+      "vibration": 0.4032922751618219,
+      "current": 0.26734362265172074,
+      "temperature": 0.06823127137348454
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_04_54_22",
+    "timestamp": "2022-10-23T04:54:22",
+    "condition_index": 0.3982471005426706,
+    "sensor_scores": {
+      "vibration": 0.37511569771701603,
+      "current": 0.352903804840311,
+      "temperature": 0.07031221220473234
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_06_08_20",
+    "timestamp": "2022-10-23T06:08:20",
+    "condition_index": 0.44601905502856837,
+    "sensor_scores": {
+      "vibration": 0.32949771917303844,
+      "current": 0.43218925394665586,
+      "temperature": 0.08723579333561704
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_07_22_19",
+    "timestamp": "2022-10-23T07:22:19",
+    "condition_index": 0.3747749532517496,
+    "sensor_scores": {
+      "vibration": 0.32055275343107187,
+      "current": 0.48965294006619714,
+      "temperature": 0.06797479233588788
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_08_36_18",
+    "timestamp": "2022-10-23T08:36:18",
+    "condition_index": 0.3142064868739101,
+    "sensor_scores": {
+      "vibration": 0.32195331553378936,
+      "current": 0.3448598960006748,
+      "temperature": 0.07212959006697178
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_09_50_16",
+    "timestamp": "2022-10-23T09:50:16",
+    "condition_index": 0.36145754181310596,
+    "sensor_scores": {
+      "vibration": 0.3516228915176102,
+      "current": 0.31418753622834444,
+      "temperature": 0.048491689934663594
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_11_04_15",
+    "timestamp": "2022-10-23T11:04:15",
+    "condition_index": 0.3614255839310509,
+    "sensor_scores": {
+      "vibration": 0.3559706823036652,
+      "current": 0.3525645032921278,
+      "temperature": 0.04972521933515841
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_12_18_13",
+    "timestamp": "2022-10-23T12:18:13",
+    "condition_index": 0.41464463999642315,
+    "sensor_scores": {
+      "vibration": 0.33211224880615337,
+      "current": 0.4258376528407563,
+      "temperature": 0.06572486075268681
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_13_32_12",
+    "timestamp": "2022-10-23T13:32:12",
+    "condition_index": 0.4343961669596739,
+    "sensor_scores": {
+      "vibration": 0.32404663053187766,
+      "current": 0.43759439881684187,
+      "temperature": 0.05173300969174397
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_14_46_10",
+    "timestamp": "2022-10-23T14:46:10",
+    "condition_index": 0.4843217305515857,
+    "sensor_scores": {
+      "vibration": 0.3092558583128807,
+      "current": 0.4951862314130649,
+      "temperature": 0.08069301921554632
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_16_00_09",
+    "timestamp": "2022-10-23T16:00:09",
+    "condition_index": 0.3859700549394419,
+    "sensor_scores": {
+      "vibration": 0.31340592712405096,
+      "current": 0.4317799767475752,
+      "temperature": 0.053613964551682096
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_17_14_07",
+    "timestamp": "2022-10-23T17:14:07",
+    "condition_index": 0.4595228826878058,
+    "sensor_scores": {
+      "vibration": 0.3538497368349138,
+      "current": 0.2973432974734968,
+      "temperature": 0.04899896884856831
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_18_28_06",
+    "timestamp": "2022-10-23T18:28:06",
+    "condition_index": 0.45286258841337745,
+    "sensor_scores": {
+      "vibration": 0.3501947820677013,
+      "current": 0.3613061355311363,
+      "temperature": 0.06357380980483975
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_19_42_04",
+    "timestamp": "2022-10-23T19:42:04",
+    "condition_index": 0.42794021170025054,
+    "sensor_scores": {
+      "vibration": 0.3739215617767737,
+      "current": 0.4425168143194634,
+      "temperature": 0.041818651443704925
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_20_56_03",
+    "timestamp": "2022-10-23T20:56:03",
+    "condition_index": 0.3772448909541562,
+    "sensor_scores": {
+      "vibration": 0.3747254811551329,
+      "current": 0.4025850391810397,
+      "temperature": 0.09724187892308077
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_22_10_01",
+    "timestamp": "2022-10-23T22:10:01",
+    "condition_index": 0.49630729873819285,
+    "sensor_scores": {
+      "vibration": 0.38139130063018234,
+      "current": 0.28961036179091754,
+      "temperature": 0.03831809079444078
+    }
+  },
+  {
+    "record_id": "F_23_Oct_2022_23_24_00",
+    "timestamp": "2022-10-23T23:24:00",
+    "condition_index": 0.42636254322193345,
+    "sensor_scores": {
+      "vibration": 0.3806366396204251,
+      "current": 0.37157020279286224,
+      "temperature": 0.05722863832780676
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_00_37_58",
+    "timestamp": "2022-10-24T00:37:58",
+    "condition_index": 0.4521888924468252,
+    "sensor_scores": {
+      "vibration": 0.42783738952447364,
+      "current": 0.5186654645575802,
+      "temperature": 0.05737620058840403
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_01_51_57",
+    "timestamp": "2022-10-24T01:51:57",
+    "condition_index": 0.46664571235122343,
+    "sensor_scores": {
+      "vibration": 0.4108419286889526,
+      "current": 0.3082555511160076,
+      "temperature": 0.07054034497934623
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_03_05_56",
+    "timestamp": "2022-10-24T03:05:56",
+    "condition_index": 0.45705087367780617,
+    "sensor_scores": {
+      "vibration": 0.46464799902660464,
+      "current": 0.38120756520736815,
+      "temperature": 0.061131404198557136
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_04_19_54",
+    "timestamp": "2022-10-24T04:19:54",
+    "condition_index": 0.49560810000516664,
+    "sensor_scores": {
+      "vibration": 0.4112379194789133,
+      "current": 0.4260567792357963,
+      "temperature": 0.07316206938207226
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_05_33_53",
+    "timestamp": "2022-10-24T05:33:53",
+    "condition_index": 0.5278598309112481,
+    "sensor_scores": {
+      "vibration": 0.5333152811184808,
+      "current": 0.4044257573357206,
+      "temperature": 0.11045838890756798
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_06_47_52",
+    "timestamp": "2022-10-24T06:47:52",
+    "condition_index": 0.5410727615219989,
+    "sensor_scores": {
+      "vibration": 0.5044672852794108,
+      "current": 0.4310458295258753,
+      "temperature": 0.09010700632503642
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_08_01_50",
+    "timestamp": "2022-10-24T08:01:50",
+    "condition_index": 0.512883607010041,
+    "sensor_scores": {
+      "vibration": 0.5605253933659026,
+      "current": 0.37864314055494636,
+      "temperature": 0.06099470840568826
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_09_15_49",
+    "timestamp": "2022-10-24T09:15:49",
+    "condition_index": 0.4930693465918617,
+    "sensor_scores": {
+      "vibration": 0.4629934227576838,
+      "current": 0.49950540759744655,
+      "temperature": 0.06158943923928287
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_10_29_47",
+    "timestamp": "2022-10-24T10:29:47",
+    "condition_index": 0.5255189263120869,
+    "sensor_scores": {
+      "vibration": 0.4190714043213835,
+      "current": 0.4124271841354783,
+      "temperature": 0.08359249959046357
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_11_43_46",
+    "timestamp": "2022-10-24T11:43:46",
+    "condition_index": 0.48602115329667556,
+    "sensor_scores": {
+      "vibration": 0.39882440763638605,
+      "current": 0.5602038088175844,
+      "temperature": 0.16381071998412983
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_12_57_44",
+    "timestamp": "2022-10-24T12:57:44",
+    "condition_index": 0.4785236134676134,
+    "sensor_scores": {
+      "vibration": 0.43332501771868115,
+      "current": 0.40918968655210736,
+      "temperature": 0.21471633515445754
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_14_11_43",
+    "timestamp": "2022-10-24T14:11:43",
+    "condition_index": 0.48029031143334805,
+    "sensor_scores": {
+      "vibration": 0.42234628583338946,
+      "current": 0.5168843267859577,
+      "temperature": 0.26201853542260717
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_15_25_41",
+    "timestamp": "2022-10-24T15:25:41",
+    "condition_index": 0.5388938215097826,
+    "sensor_scores": {
+      "vibration": 0.4712060392736303,
+      "current": 0.4411268812925151,
+      "temperature": 0.3447738766974871
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_16_39_40",
+    "timestamp": "2022-10-24T16:39:40",
+    "condition_index": 0.5201422909873532,
+    "sensor_scores": {
+      "vibration": 0.4337236775215225,
+      "current": 0.3168828542480163,
+      "temperature": 0.37631826734456775
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_17_53_39",
+    "timestamp": "2022-10-24T17:53:39",
+    "condition_index": 0.606285486575491,
+    "sensor_scores": {
+      "vibration": 0.4710033139833994,
+      "current": 0.5023044087876777,
+      "temperature": 0.3218046002774278
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_19_07_37",
+    "timestamp": "2022-10-24T19:07:37",
+    "condition_index": 0.5026435667665669,
+    "sensor_scores": {
+      "vibration": 0.44756942214863765,
+      "current": 0.5006822721552329,
+      "temperature": 0.31713368382643115
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_20_21_36",
+    "timestamp": "2022-10-24T20:21:36",
+    "condition_index": 0.516912582663348,
+    "sensor_scores": {
+      "vibration": 0.4576149086449459,
+      "current": 0.43285306680918056,
+      "temperature": 0.2571662227149966
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_21_35_34",
+    "timestamp": "2022-10-24T21:35:34",
+    "condition_index": 0.45960428237855677,
+    "sensor_scores": {
+      "vibration": 0.4354956000141543,
+      "current": 0.40364679444444046,
+      "temperature": 0.2218695678624215
+    }
+  },
+  {
+    "record_id": "F_24_Oct_2022_22_49_33",
+    "timestamp": "2022-10-24T22:49:33",
+    "condition_index": 0.4769746634964829,
+    "sensor_scores": {
+      "vibration": 0.4221349841565854,
+      "current": 0.3460737875444311,
+      "temperature": 0.19233803684000728
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_00_03_31",
+    "timestamp": "2022-10-25T00:03:31",
+    "condition_index": 0.4158558852296183,
+    "sensor_scores": {
+      "vibration": 0.3933301766287732,
+      "current": 0.36025449735793763,
+      "temperature": 0.16210015786781518
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_01_17_30",
+    "timestamp": "2022-10-25T01:17:30",
+    "condition_index": 0.38084914357782096,
+    "sensor_scores": {
+      "vibration": 0.34851089560536375,
+      "current": 0.3211111807146964,
+      "temperature": 0.14350624437895668
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_02_31_28",
+    "timestamp": "2022-10-25T02:31:28",
+    "condition_index": 0.46427732615953815,
+    "sensor_scores": {
+      "vibration": 0.46205129171573917,
+      "current": 0.3656640560455246,
+      "temperature": 0.10273865654998077
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_03_45_27",
+    "timestamp": "2022-10-25T03:45:27",
+    "condition_index": 0.493315431685309,
+    "sensor_scores": {
+      "vibration": 0.3688000315988255,
+      "current": 0.39519501247458405,
+      "temperature": 0.0882486177179848
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_04_59_25",
+    "timestamp": "2022-10-25T04:59:25",
+    "condition_index": 0.4059485679659451,
+    "sensor_scores": {
+      "vibration": 0.3495213118467395,
+      "current": 0.3498559170977815,
+      "temperature": 0.07708702309243086
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_06_13_24",
+    "timestamp": "2022-10-25T06:13:24",
+    "condition_index": 0.40877490330742994,
+    "sensor_scores": {
+      "vibration": 0.3310591334466971,
+      "current": 0.4714402076468538,
+      "temperature": 0.06297057544809041
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_07_27_22",
+    "timestamp": "2022-10-25T07:27:22",
+    "condition_index": 0.3487026801973915,
+    "sensor_scores": {
+      "vibration": 0.2805838872915641,
+      "current": 0.43016910141980325,
+      "temperature": 0.06273507858284592
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_08_41_21",
+    "timestamp": "2022-10-25T08:41:21",
+    "condition_index": 0.4551883649311578,
+    "sensor_scores": {
+      "vibration": 0.3923914332553558,
+      "current": 0.44365485586223447,
+      "temperature": 0.059127455872211576
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_09_55_19",
+    "timestamp": "2022-10-25T09:55:19",
+    "condition_index": 0.41986132300959983,
+    "sensor_scores": {
+      "vibration": 0.36054983925295936,
+      "current": 0.4020297537238351,
+      "temperature": 0.14541807173759627
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_11_09_20",
+    "timestamp": "2022-10-25T11:09:20",
+    "condition_index": 0.5108631809589195,
+    "sensor_scores": {
+      "vibration": 0.4057042609422761,
+      "current": 0.49272408647283644,
+      "temperature": 0.2285261025695242
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_12_23_18",
+    "timestamp": "2022-10-25T12:23:18",
+    "condition_index": 0.488719753621341,
+    "sensor_scores": {
+      "vibration": 0.34347523511719524,
+      "current": 0.4022438140291873,
+      "temperature": 0.28723603618332855
+    }
+  },
+  {
+    "record_id": "F_25_Oct_2022_13_37_17",
+    "timestamp": "2022-10-25T13:37:17",
+    "condition_index": 0.39927410220241694,
+    "sensor_scores": {
+      "vibration": 0.3002479146036525,
+      "current": 0.40015497889528656,
+      "temperature": 0.35337878659213445
+    }
+  },
+  {
+    "record_id": "F_01_Nov_2022_19_27_51",
+    "timestamp": "2022-11-01T19:27:51",
+    "condition_index": 0.6141834085828254,
+    "sensor_scores": {
+      "vibration": 0.4095089476764788,
+      "current": 0.45262378271036435,
+      "temperature": 0.31076095941059606
+    }
+  },
+  {
+    "record_id": "F_02_Nov_2022_12_43_31",
+    "timestamp": "2022-11-02T12:43:31",
+    "condition_index": 0.5862393134825618,
+    "sensor_scores": {
+      "vibration": 0.5836504225257438,
+      "current": 0.4784374083828958,
+      "temperature": 0.07055157935502156
+    }
+  },
+  {
+    "record_id": "F_04_Nov_2022_12_48_34",
+    "timestamp": "2022-11-04T12:48:34",
+    "condition_index": 0.5002738560776434,
+    "sensor_scores": {
+      "vibration": 0.3908143448248145,
+      "current": 0.40125212845089764,
+      "temperature": 0.08259624016037038
+    }
+  },
+  {
+    "record_id": "F_05_Nov_2022_12_14_07",
+    "timestamp": "2022-11-05T12:14:07",
+    "condition_index": 0.5912770488046591,
+    "sensor_scores": {
+      "vibration": 0.599763965437717,
+      "current": 0.5753099089585002,
+      "temperature": 0.2155399395747721
+    }
+  },
+  {
+    "record_id": "F_06_Nov_2022_12_53_38",
+    "timestamp": "2022-11-06T12:53:38",
+    "condition_index": 0.5679809972256205,
+    "sensor_scores": {
+      "vibration": 0.3939933083590439,
+      "current": 0.5214377194981502,
+      "temperature": 0.4232674017399654
+    }
+  },
+  {
+    "record_id": "F_07_Nov_2022_12_19_10",
+    "timestamp": "2022-11-07T12:19:10",
+    "condition_index": 0.4863615124919184,
+    "sensor_scores": {
+      "vibration": 0.3810934342334182,
+      "current": 0.47820470093539186,
+      "temperature": 0.26562612428394283
+    }
+  },
+  {
+    "record_id": "F_09_Nov_2022_12_24_14",
+    "timestamp": "2022-11-09T12:24:14",
+    "condition_index": 0.43252118475903817,
+    "sensor_scores": {
+      "vibration": 0.4401362976303183,
+      "current": 0.38863196396132804,
+      "temperature": 0.054936624502804586
+    }
+  },
+  {
+    "record_id": "F_10_Nov_2022_11_49_46",
+    "timestamp": "2022-11-10T11:49:46",
+    "condition_index": 0.4682858788864646,
+    "sensor_scores": {
+      "vibration": 0.38511348460221817,
+      "current": 0.4731495710861513,
+      "temperature": 0.09563696285538152
+    }
+  },
+  {
+    "record_id": "F_11_Nov_2022_12_29_17",
+    "timestamp": "2022-11-11T12:29:17",
+    "condition_index": 0.5162681700968126,
+    "sensor_scores": {
+      "vibration": 0.3833340320230685,
+      "current": 0.4700376367337851,
+      "temperature": 0.24777420974184838
+    }
+  },
+  {
+    "record_id": "F_12_Nov_2022_11_54_49",
+    "timestamp": "2022-11-12T11:54:49",
+    "condition_index": 0.5667002997304277,
+    "sensor_scores": {
+      "vibration": 0.3825054472457761,
+      "current": 0.51233589084957,
+      "temperature": 0.01438150770962232
+    }
+  },
+  {
+    "record_id": "F_14_Nov_2022_11_59_52",
+    "timestamp": "2022-11-14T11:59:52",
+    "condition_index": 0.47856953841358374,
+    "sensor_scores": {
+      "vibration": 0.45975144565945003,
+      "current": 0.3900309524045195,
+      "temperature": 0.22268148571875598
+    }
+  },
+  {
+    "record_id": "F_15_Nov_2022_12_39_23",
+    "timestamp": "2022-11-15T12:39:23",
+    "condition_index": 0.6786769819185723,
+    "sensor_scores": {
+      "vibration": 0.5423938932710527,
+      "current": 0.5305987152814566,
+      "temperature": 0.1557773873579422
+    }
+  },
+  {
+    "record_id": "F_16_Nov_2022_18_14_53",
+    "timestamp": "2022-11-16T18:14:53",
+    "condition_index": 0.6196290572527339,
+    "sensor_scores": {
+      "vibration": 0.6206225485454073,
+      "current": 0.44270665568201534,
+      "temperature": 0.2043530960033643
+    }
+  },
+  {
+    "record_id": "F_17_Nov_2022_12_44_31",
+    "timestamp": "2022-11-17T12:44:31",
+    "condition_index": 0.5687021902184914,
+    "sensor_scores": {
+      "vibration": 0.4281724506275191,
+      "current": 0.4507516025462015,
+      "temperature": 0.2417643285867576
+    }
+  },
+  {
+    "record_id": "F_19_Nov_2022_12_49_34",
+    "timestamp": "2022-11-19T12:49:34",
+    "condition_index": 0.6322676032245447,
+    "sensor_scores": {
+      "vibration": 0.4741490842911858,
+      "current": 0.5062467106870284,
+      "temperature": 0.44678175333046627
+    }
+  },
+  {
+    "record_id": "F_20_Nov_2022_12_15_07",
+    "timestamp": "2022-11-20T12:15:07",
+    "condition_index": 0.6967240372577875,
+    "sensor_scores": {
+      "vibration": 0.6065814518707139,
+      "current": 0.47898291797394643,
+      "temperature": 0.6268726458653342
+    }
+  },
+  {
+    "record_id": "F_21_Nov_2022_11_40_40",
+    "timestamp": "2022-11-21T11:40:40",
+    "condition_index": 0.975076477788811,
+    "sensor_scores": {
+      "vibration": 0.680725659121335,
+      "current": 0.642459642228484,
+      "temperature": 0.7613920196372499
+    }
+  },
+  {
+    "record_id": "F_22_Nov_2022_12_20_10",
+    "timestamp": "2022-11-22T12:20:10",
+    "condition_index": 0.5573901753911027,
+    "sensor_scores": {
+      "vibration": 0.39028190485359276,
+      "current": 0.5966061856978921,
+      "temperature": 0.5930673273599705
+    }
+  },
+  {
+    "record_id": "F_24_Nov_2022_12_25_14",
+    "timestamp": "2022-11-24T12:25:14",
+    "condition_index": 0.9051924693689597,
+    "sensor_scores": {
+      "vibration": 0.5070925359258499,
+      "current": 0.5570608809292846,
+      "temperature": 0.5216410650964644
+    }
+  },
+  {
+    "record_id": "F_25_Nov_2022_11_50_46",
+    "timestamp": "2022-11-25T11:50:46",
+    "condition_index": 0.4490606013906112,
+    "sensor_scores": {
+      "vibration": 0.39774265494752387,
+      "current": 0.4617300060030671,
+      "temperature": 0.40102183937601915
+    }
+  },
+  {
+    "record_id": "F_26_Nov_2022_12_30_17",
+    "timestamp": "2022-11-26T12:30:17",
+    "condition_index": 0.6952227067287929,
+    "sensor_scores": {
+      "vibration": 0.4618654337603815,
+      "current": 0.4497041013256728,
+      "temperature": 0.400525979616602
+    }
+  },
+  {
+    "record_id": "F_27_Nov_2022_11_55_50",
+    "timestamp": "2022-11-27T11:55:50",
+    "condition_index": 1.119802603247005,
+    "sensor_scores": {
+      "vibration": 0.8665519711724828,
+      "current": 0.5548236648020098,
+      "temperature": 0.3706227534954243
+    }
+  },
+  {
+    "record_id": "F_29_Nov_2022_12_00_53",
+    "timestamp": "2022-11-29T12:00:53",
+    "condition_index": 0.5551304952924192,
+    "sensor_scores": {
+      "vibration": 0.4809433106691654,
+      "current": 0.37825312606524925,
+      "temperature": 0.2906668192691489
+    }
+  },
+  {
+    "record_id": "F_30_Nov_2022_11_26_25",
+    "timestamp": "2022-11-30T11:26:25",
+    "condition_index": 0.5706767910013975,
+    "sensor_scores": {
+      "vibration": 0.5212739808467077,
+      "current": 0.539607601365109,
+      "temperature": 0.1945325878794948
+    }
+  },
+  {
+    "record_id": "F_01_Jun_2023_01_33_24",
+    "timestamp": "2023-06-01T01:33:24",
+    "condition_index": 2.8560807455285286,
+    "sensor_scores": {
+      "vibration": 1.3892255101653663,
+      "current": 1.0922538978590182,
+      "temperature": 6.040453776960203
+    }
+  },
+  {
+    "record_id": "F_01_Jun_2023_03_59_58",
+    "timestamp": "2023-06-01T03:59:58",
+    "condition_index": 2.7089021787724707,
+    "sensor_scores": {
+      "vibration": 1.3414928728767725,
+      "current": 1.0795926085853689,
+      "temperature": 6.072017591879228
+    }
+  },
+  {
+    "record_id": "F_01_Jun_2023_06_26_33",
+    "timestamp": "2023-06-01T06:26:33",
+    "condition_index": 2.829797851412539,
+    "sensor_scores": {
+      "vibration": 1.379081094247937,
+      "current": 1.2614653069659303,
+      "temperature": 6.1084438173119855
+    }
+  },
+  {
+    "record_id": "F_01_Jun_2023_08_53_07",
+    "timestamp": "2023-06-01T08:53:07",
+    "condition_index": 2.6684490805784717,
+    "sensor_scores": {
+      "vibration": 1.4084874322221517,
+      "current": 1.2885849049028537,
+      "temperature": 6.10016415250989
+    }
+  },
+  {
+    "record_id": "F_01_Jun_2023_11_19_41",
+    "timestamp": "2023-06-01T11:19:41",
+    "condition_index": 2.885599296291459,
+    "sensor_scores": {
+      "vibration": 1.40232952070057,
+      "current": 1.080248795611076,
+      "temperature": 6.011119854385844
+    }
+  },
+  {
+    "record_id": "F_26_Jun_2023_12_40_41",
+    "timestamp": "2023-06-26T12:40:41",
+    "condition_index": 2.860343687143775,
+    "sensor_scores": {
+      "vibration": 1.4105650478487866,
+      "current": 1.1763448875967533,
+      "temperature": 6.334779031427849
+    }
+  },
+  {
+    "record_id": "F_26_Jun_2023_15_07_15",
+    "timestamp": "2023-06-26T15:07:15",
+    "condition_index": 2.7935243449383984,
+    "sensor_scores": {
+      "vibration": 1.5317038945161554,
+      "current": 1.2404756591612376,
+      "temperature": 6.374257647777077
+    }
+  },
+  {
+    "record_id": "F_26_Jun_2023_17_33_49",
+    "timestamp": "2023-06-26T17:33:49",
+    "condition_index": 3.933919238434507,
+    "sensor_scores": {
+      "vibration": 2.2370719733422413,
+      "current": 1.1488270061389192,
+      "temperature": 6.346580178047429
+    }
+  },
+  {
+    "record_id": "F_26_Jun_2023_20_00_23",
+    "timestamp": "2023-06-26T20:00:23",
+    "condition_index": 2.700822311177075,
+    "sensor_scores": {
+      "vibration": 1.507901223871962,
+      "current": 1.2049349208399776,
+      "temperature": 6.403506607648224
+    }
+  },
+  {
+    "record_id": "F_26_Jun_2023_22_26_57",
+    "timestamp": "2023-06-26T22:26:57",
+    "condition_index": 2.7324822110303986,
+    "sensor_scores": {
+      "vibration": 1.5792400711585362,
+      "current": 1.1057238811816177,
+      "temperature": 6.30964661296253
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_00_53_32",
+    "timestamp": "2023-06-27T00:53:32",
+    "condition_index": 2.638763996579219,
+    "sensor_scores": {
+      "vibration": 1.5300963225780961,
+      "current": 1.1802844747091166,
+      "temperature": 6.235941114573223
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_03_20_06",
+    "timestamp": "2023-06-27T03:20:06",
+    "condition_index": 2.6717396143888985,
+    "sensor_scores": {
+      "vibration": 1.4130375083323485,
+      "current": 1.0969728281029212,
+      "temperature": 6.216782400462132
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_05_46_40",
+    "timestamp": "2023-06-27T05:46:40",
+    "condition_index": 2.7275119579264424,
+    "sensor_scores": {
+      "vibration": 1.3591786124530412,
+      "current": 1.322144146882845,
+      "temperature": 6.274234053847681
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_08_13_14",
+    "timestamp": "2023-06-27T08:13:14",
+    "condition_index": 2.5940163616779968,
+    "sensor_scores": {
+      "vibration": 1.3188819981317386,
+      "current": 1.2620489751152597,
+      "temperature": 6.289565850146714
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_10_39_49",
+    "timestamp": "2023-06-27T10:39:49",
+    "condition_index": 2.7909679271967764,
+    "sensor_scores": {
+      "vibration": 1.383924198399107,
+      "current": 1.2628994279574297,
+      "temperature": 6.30916540558513
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_13_06_23",
+    "timestamp": "2023-06-27T13:06:23",
+    "condition_index": 2.629052277124803,
+    "sensor_scores": {
+      "vibration": 1.3479979256954155,
+      "current": 1.2129113213517817,
+      "temperature": 6.331671217422787
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_15_32_57",
+    "timestamp": "2023-06-27T15:32:57",
+    "condition_index": 2.704089528825003,
+    "sensor_scores": {
+      "vibration": 1.3878726552057394,
+      "current": 1.291981346361316,
+      "temperature": 6.376826452907601
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_17_59_32",
+    "timestamp": "2023-06-27T17:59:32",
+    "condition_index": 2.6788618922733596,
+    "sensor_scores": {
+      "vibration": 1.369533057486409,
+      "current": 1.2996917955547491,
+      "temperature": 6.373256535129073
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_20_26_06",
+    "timestamp": "2023-06-27T20:26:06",
+    "condition_index": 2.706978180119153,
+    "sensor_scores": {
+      "vibration": 1.3811560227209707,
+      "current": 1.23089822978383,
+      "temperature": 6.385164861220115
+    }
+  },
+  {
+    "record_id": "F_27_Jun_2023_22_52_40",
+    "timestamp": "2023-06-27T22:52:40",
+    "condition_index": 2.761417625209453,
+    "sensor_scores": {
+      "vibration": 1.4201758398573787,
+      "current": 1.2107623574320154,
+      "temperature": 6.329098473690096
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_01_19_14",
+    "timestamp": "2023-06-28T01:19:14",
+    "condition_index": 2.8853055713438547,
+    "sensor_scores": {
+      "vibration": 1.68676744022857,
+      "current": 1.2043566350595443,
+      "temperature": 6.311303452647381
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_03_45_48",
+    "timestamp": "2023-06-28T03:45:48",
+    "condition_index": 2.763409041274466,
+    "sensor_scores": {
+      "vibration": 1.5246896297336148,
+      "current": 1.1815396738116368,
+      "temperature": 6.294923350651268
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_06_12_23",
+    "timestamp": "2023-06-28T06:12:23",
+    "condition_index": 2.7621401329370703,
+    "sensor_scores": {
+      "vibration": 1.6878014425767214,
+      "current": 1.315704682138245,
+      "temperature": 6.293178179763895
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_08_38_57",
+    "timestamp": "2023-06-28T08:38:57",
+    "condition_index": 2.8041173973750073,
+    "sensor_scores": {
+      "vibration": 1.463033218603239,
+      "current": 1.1493402584453878,
+      "temperature": 6.368703716492855
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_11_05_31",
+    "timestamp": "2023-06-28T11:05:31",
+    "condition_index": 2.8128169818831035,
+    "sensor_scores": {
+      "vibration": 1.5863542611135788,
+      "current": 1.266398426838567,
+      "temperature": 6.431892685463541
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_13_32_05",
+    "timestamp": "2023-06-28T13:32:05",
+    "condition_index": 2.8335277535619143,
+    "sensor_scores": {
+      "vibration": 1.4189195178030642,
+      "current": 1.312068785908212,
+      "temperature": 6.421496244956896
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_18_25_14",
+    "timestamp": "2023-06-28T18:25:14",
+    "condition_index": 2.7016706889642896,
+    "sensor_scores": {
+      "vibration": 1.5044228928082684,
+      "current": 1.1381415207804755,
+      "temperature": 6.324231956389132
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_20_51_48",
+    "timestamp": "2023-06-28T20:51:48",
+    "condition_index": 2.642045557325757,
+    "sensor_scores": {
+      "vibration": 1.4010194814313677,
+      "current": 1.1472974965657163,
+      "temperature": 6.3360657100333055
+    }
+  },
+  {
+    "record_id": "F_28_Jun_2023_23_18_22",
+    "timestamp": "2023-06-28T23:18:22",
+    "condition_index": 2.7471803827046943,
+    "sensor_scores": {
+      "vibration": 1.4487011314580318,
+      "current": 1.2074841469790965,
+      "temperature": 6.280180230365313
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_01_44_57",
+    "timestamp": "2023-06-29T01:44:57",
+    "condition_index": 2.680166464918313,
+    "sensor_scores": {
+      "vibration": 1.40401260910778,
+      "current": 1.2027559920973532,
+      "temperature": 6.268286078606656
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_04_11_31",
+    "timestamp": "2023-06-29T04:11:31",
+    "condition_index": 2.666869677459167,
+    "sensor_scores": {
+      "vibration": 1.4060151879276557,
+      "current": 1.220402241881403,
+      "temperature": 6.287828068575486
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_06_38_05",
+    "timestamp": "2023-06-29T06:38:05",
+    "condition_index": 2.6713771423207877,
+    "sensor_scores": {
+      "vibration": 1.3660988389346247,
+      "current": 1.2890212933368812,
+      "temperature": 6.360718436930248
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_09_04_40",
+    "timestamp": "2023-06-29T09:04:40",
+    "condition_index": 2.6980832458530735,
+    "sensor_scores": {
+      "vibration": 1.3262675407691704,
+      "current": 1.2516365703276262,
+      "temperature": 6.349124183020062
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_11_31_14",
+    "timestamp": "2023-06-29T11:31:14",
+    "condition_index": 2.7344237537231315,
+    "sensor_scores": {
+      "vibration": 1.4098396848866204,
+      "current": 1.205690605062265,
+      "temperature": 6.413128333908991
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_13_57_48",
+    "timestamp": "2023-06-29T13:57:48",
+    "condition_index": 2.8732159557014367,
+    "sensor_scores": {
+      "vibration": 1.398766930132763,
+      "current": 1.3370762468470845,
+      "temperature": 6.430447065201833
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_16_24_22",
+    "timestamp": "2023-06-29T16:24:22",
+    "condition_index": 2.7831586393825676,
+    "sensor_scores": {
+      "vibration": 1.7493426642025665,
+      "current": 1.1575492528087097,
+      "temperature": 6.462273232999659
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_18_50_56",
+    "timestamp": "2023-06-29T18:50:56",
+    "condition_index": 2.7799487967058534,
+    "sensor_scores": {
+      "vibration": 1.5016579583837906,
+      "current": 1.2454943599144028,
+      "temperature": 6.511210397500279
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_21_17_31",
+    "timestamp": "2023-06-29T21:17:31",
+    "condition_index": 2.7325832926166247,
+    "sensor_scores": {
+      "vibration": 1.6436847760631421,
+      "current": 1.2024193016987597,
+      "temperature": 6.532290296551564
+    }
+  },
+  {
+    "record_id": "F_29_Jun_2023_23_44_05",
+    "timestamp": "2023-06-29T23:44:05",
+    "condition_index": 2.7800085516414823,
+    "sensor_scores": {
+      "vibration": 1.5281477518196056,
+      "current": 1.1755132925778737,
+      "temperature": 6.484022858508632
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_02_10_39",
+    "timestamp": "2023-06-30T02:10:39",
+    "condition_index": 2.7502660227974403,
+    "sensor_scores": {
+      "vibration": 1.591707077081174,
+      "current": 1.2187402430649295,
+      "temperature": 6.5167653831130465
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_04_37_13",
+    "timestamp": "2023-06-30T04:37:13",
+    "condition_index": 2.783174404139699,
+    "sensor_scores": {
+      "vibration": 1.4282004900382066,
+      "current": 1.1707334155287767,
+      "temperature": 6.495510819142724
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_07_03_48",
+    "timestamp": "2023-06-30T07:03:48",
+    "condition_index": 2.725309551822265,
+    "sensor_scores": {
+      "vibration": 1.507255449465849,
+      "current": 1.3028573110402257,
+      "temperature": 6.532116629157677
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_09_30_22",
+    "timestamp": "2023-06-30T09:30:22",
+    "condition_index": 2.7882193354944707,
+    "sensor_scores": {
+      "vibration": 1.5247258857031893,
+      "current": 1.2390065880881183,
+      "temperature": 6.559401252470941
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_11_56_56",
+    "timestamp": "2023-06-30T11:56:56",
+    "condition_index": 2.683721043901607,
+    "sensor_scores": {
+      "vibration": 1.3868718977835417,
+      "current": 1.2980798370000095,
+      "temperature": 6.524514190060484
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_14_23_30",
+    "timestamp": "2023-06-30T14:23:30",
+    "condition_index": 2.764463928394415,
+    "sensor_scores": {
+      "vibration": 1.4555866995495192,
+      "current": 1.2734041534447293,
+      "temperature": 6.543116057444557
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_16_50_05",
+    "timestamp": "2023-06-30T16:50:05",
+    "condition_index": 2.7090094788907626,
+    "sensor_scores": {
+      "vibration": 1.350497882107855,
+      "current": 1.250846601872858,
+      "temperature": 6.592788557479437
+    }
+  },
+  {
+    "record_id": "F_30_Jun_2023_21_43_13",
+    "timestamp": "2023-06-30T21:43:13",
+    "condition_index": 2.859042555150414,
+    "sensor_scores": {
+      "vibration": 1.3679791738070717,
+      "current": 1.2116564739425524,
+      "temperature": 6.635820864251671
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_02_02_33",
+    "timestamp": "2023-10-01T02:02:33",
+    "condition_index": 3.009565818278963,
+    "sensor_scores": {
+      "vibration": 1.640743060145849,
+      "current": 1.2261759601566304,
+      "temperature": 6.7094394138899744
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_04_29_07",
+    "timestamp": "2023-10-01T04:29:07",
+    "condition_index": 3.110934556042299,
+    "sensor_scores": {
+      "vibration": 1.5987464837707408,
+      "current": 1.2884530527534725,
+      "temperature": 6.7812432873544575
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_06_55_42",
+    "timestamp": "2023-10-01T06:55:42",
+    "condition_index": 3.074583612440402,
+    "sensor_scores": {
+      "vibration": 1.8153800227309123,
+      "current": 1.423784112104629,
+      "temperature": 6.7880606196399045
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_09_22_15",
+    "timestamp": "2023-10-01T09:22:15",
+    "condition_index": 3.054090156637765,
+    "sensor_scores": {
+      "vibration": 1.7839793537065878,
+      "current": 1.3512341407526307,
+      "temperature": 6.8057737882843155
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_11_48_50",
+    "timestamp": "2023-10-01T11:48:50",
+    "condition_index": 3.2105460229869616,
+    "sensor_scores": {
+      "vibration": 1.8945216843429706,
+      "current": 1.3968512170438547,
+      "temperature": 6.767988441414502
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_14_15_24",
+    "timestamp": "2023-10-01T14:15:24",
+    "condition_index": 3.123444896112627,
+    "sensor_scores": {
+      "vibration": 1.730116937835664,
+      "current": 1.3231128754824824,
+      "temperature": 6.753629036100247
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_19_08_33",
+    "timestamp": "2023-10-01T19:08:33",
+    "condition_index": 2.9607544849749408,
+    "sensor_scores": {
+      "vibration": 1.8124968182312085,
+      "current": 1.3271981455946427,
+      "temperature": 6.71307208483687
+    }
+  },
+  {
+    "record_id": "F_01_Oct_2023_21_35_07",
+    "timestamp": "2023-10-01T21:35:07",
+    "condition_index": 3.129266068291429,
+    "sensor_scores": {
+      "vibration": 1.7115521687884685,
+      "current": 1.2770508460477465,
+      "temperature": 6.688840293520724
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_00_01_41",
+    "timestamp": "2023-10-02T00:01:41",
+    "condition_index": 3.1071188770583964,
+    "sensor_scores": {
+      "vibration": 1.7539007592015643,
+      "current": 1.2915142657569583,
+      "temperature": 6.708995868221077
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_02_28_15",
+    "timestamp": "2023-10-02T02:28:15",
+    "condition_index": 2.992558402109254,
+    "sensor_scores": {
+      "vibration": 1.710115479896677,
+      "current": 1.2082701102910944,
+      "temperature": 6.695264299750466
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_04_54_50",
+    "timestamp": "2023-10-02T04:54:50",
+    "condition_index": 2.973495587341535,
+    "sensor_scores": {
+      "vibration": 1.6055352172319373,
+      "current": 1.231086802631624,
+      "temperature": 6.71389388733292
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_07_21_24",
+    "timestamp": "2023-10-02T07:21:24",
+    "condition_index": 3.1146832247816394,
+    "sensor_scores": {
+      "vibration": 1.619771964034556,
+      "current": 1.2338324738158404,
+      "temperature": 6.780214751777122
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_09_47_58",
+    "timestamp": "2023-10-02T09:47:58",
+    "condition_index": 3.022019707362513,
+    "sensor_scores": {
+      "vibration": 1.5745217236534563,
+      "current": 1.363457196146417,
+      "temperature": 6.788640847512968
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_12_14_32",
+    "timestamp": "2023-10-02T12:14:32",
+    "condition_index": 3.070444048140901,
+    "sensor_scores": {
+      "vibration": 1.6157906455689242,
+      "current": 1.3011212520224908,
+      "temperature": 6.702015006312647
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_14_41_07",
+    "timestamp": "2023-10-02T14:41:07",
+    "condition_index": 3.01269304254146,
+    "sensor_scores": {
+      "vibration": 1.6347946739534185,
+      "current": 1.3875112026023606,
+      "temperature": 6.711104226444963
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_17_07_41",
+    "timestamp": "2023-10-02T17:07:41",
+    "condition_index": 2.957389890239549,
+    "sensor_scores": {
+      "vibration": 1.5153585025282164,
+      "current": 1.3244077341037237,
+      "temperature": 6.7140357491852
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_19_34_15",
+    "timestamp": "2023-10-02T19:34:15",
+    "condition_index": 2.952766020541637,
+    "sensor_scores": {
+      "vibration": 1.561786492760987,
+      "current": 1.2985353288270067,
+      "temperature": 6.667953381947066
+    }
+  },
+  {
+    "record_id": "F_02_Oct_2023_22_00_50",
+    "timestamp": "2023-10-02T22:00:50",
+    "condition_index": 2.982305938311441,
+    "sensor_scores": {
+      "vibration": 1.580020574551016,
+      "current": 1.2647045715586094,
+      "temperature": 6.647952029427992
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_00_27_24",
+    "timestamp": "2023-10-03T00:27:24",
+    "condition_index": 2.986450181177159,
+    "sensor_scores": {
+      "vibration": 1.594823560851075,
+      "current": 1.2008627443304896,
+      "temperature": 6.672806525016637
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_02_53_58",
+    "timestamp": "2023-10-03T02:53:58",
+    "condition_index": 3.034886528358221,
+    "sensor_scores": {
+      "vibration": 1.6162140144807389,
+      "current": 1.2054434534381133,
+      "temperature": 6.682872160946844
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_05_20_32",
+    "timestamp": "2023-10-03T05:20:32",
+    "condition_index": 3.0365807624049665,
+    "sensor_scores": {
+      "vibration": 1.6352041087630507,
+      "current": 1.30257271641523,
+      "temperature": 6.718512479877151
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_07_47_07",
+    "timestamp": "2023-10-03T07:47:07",
+    "condition_index": 3.2885048739588316,
+    "sensor_scores": {
+      "vibration": 1.7224577690821794,
+      "current": 1.3068538859472616,
+      "temperature": 6.738612439262643
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_10_13_40",
+    "timestamp": "2023-10-03T10:13:40",
+    "condition_index": 3.0476246707098245,
+    "sensor_scores": {
+      "vibration": 1.7705599713006805,
+      "current": 1.3866337430829045,
+      "temperature": 6.707195767142372
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_12_40_15",
+    "timestamp": "2023-10-03T12:40:15",
+    "condition_index": 3.0870324213613745,
+    "sensor_scores": {
+      "vibration": 1.876486742412233,
+      "current": 1.2881236811917753,
+      "temperature": 6.693095311893888
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_15_06_49",
+    "timestamp": "2023-10-03T15:06:49",
+    "condition_index": 2.9811768461253134,
+    "sensor_scores": {
+      "vibration": 1.8646477784342068,
+      "current": 1.2548176133341624,
+      "temperature": 6.6351155914742845
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_17_33_23",
+    "timestamp": "2023-10-03T17:33:23",
+    "condition_index": 2.9586330626929773,
+    "sensor_scores": {
+      "vibration": 1.9268621691011882,
+      "current": 1.2244324912988207,
+      "temperature": 6.607843531826312
+    }
+  },
+  {
+    "record_id": "F_03_Oct_2023_22_26_32",
+    "timestamp": "2023-10-03T22:26:32",
+    "condition_index": 2.9656640255820648,
+    "sensor_scores": {
+      "vibration": 1.820085912604904,
+      "current": 1.3081601734968629,
+      "temperature": 6.5425673781254154
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_00_53_06",
+    "timestamp": "2023-10-04T00:53:06",
+    "condition_index": 3.0568223814022417,
+    "sensor_scores": {
+      "vibration": 1.6730452317136058,
+      "current": 1.2653404609341588,
+      "temperature": 6.676987707280055
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_03_19_40",
+    "timestamp": "2023-10-04T03:19:40",
+    "condition_index": 2.9446936145425244,
+    "sensor_scores": {
+      "vibration": 1.8082340838726818,
+      "current": 1.315149964009309,
+      "temperature": 6.70271951062634
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_05_46_15",
+    "timestamp": "2023-10-04T05:46:15",
+    "condition_index": 3.0837005904905697,
+    "sensor_scores": {
+      "vibration": 1.6358867921216287,
+      "current": 1.2399129167844536,
+      "temperature": 6.777262196404878
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_08_12_49",
+    "timestamp": "2023-10-04T08:12:49",
+    "condition_index": 3.057463392081181,
+    "sensor_scores": {
+      "vibration": 1.6995291940653268,
+      "current": 1.3126742181766344,
+      "temperature": 6.811587034589633
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_10_39_23",
+    "timestamp": "2023-10-04T10:39:23",
+    "condition_index": 2.981233624937439,
+    "sensor_scores": {
+      "vibration": 1.635336617815124,
+      "current": 1.2190176755876234,
+      "temperature": 6.686244819152989
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_13_05_58",
+    "timestamp": "2023-10-04T13:05:58",
+    "condition_index": 2.936172679303118,
+    "sensor_scores": {
+      "vibration": 1.6799300598444598,
+      "current": 1.4072998663642826,
+      "temperature": 6.6472921379175105
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_15_32_32",
+    "timestamp": "2023-10-04T15:32:32",
+    "condition_index": 2.9687754310044387,
+    "sensor_scores": {
+      "vibration": 1.5933659592020157,
+      "current": 1.2667997645627311,
+      "temperature": 6.572105999453568
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_17_59_06",
+    "timestamp": "2023-10-04T17:59:06",
+    "condition_index": 2.923852700507953,
+    "sensor_scores": {
+      "vibration": 1.6109020868219799,
+      "current": 1.211280068087967,
+      "temperature": 6.590272159729214
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_20_25_40",
+    "timestamp": "2023-10-04T20:25:40",
+    "condition_index": 2.9288387320726503,
+    "sensor_scores": {
+      "vibration": 1.6145058246311919,
+      "current": 1.2908272994099546,
+      "temperature": 6.62156211485292
+    }
+  },
+  {
+    "record_id": "F_04_Oct_2023_22_52_15",
+    "timestamp": "2023-10-04T22:52:15",
+    "condition_index": 2.898428613315199,
+    "sensor_scores": {
+      "vibration": 1.5389728552996722,
+      "current": 1.2523507335007518,
+      "temperature": 6.6212207353553785
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_01_18_49",
+    "timestamp": "2023-10-05T01:18:49",
+    "condition_index": 2.989130600638318,
+    "sensor_scores": {
+      "vibration": 1.598481892641704,
+      "current": 1.3285496523470928,
+      "temperature": 6.654352524260555
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_03_45_23",
+    "timestamp": "2023-10-05T03:45:23",
+    "condition_index": 3.0064900704401145,
+    "sensor_scores": {
+      "vibration": 1.58298032927504,
+      "current": 1.1511114603865025,
+      "temperature": 6.687962003333333
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_06_11_58",
+    "timestamp": "2023-10-05T06:11:58",
+    "condition_index": 3.078226826739519,
+    "sensor_scores": {
+      "vibration": 1.5728044403875137,
+      "current": 1.2770189439538078,
+      "temperature": 6.724718434525944
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_08_38_32",
+    "timestamp": "2023-10-05T08:38:32",
+    "condition_index": 3.1495131806296257,
+    "sensor_scores": {
+      "vibration": 1.6044867662968352,
+      "current": 1.4320100078184135,
+      "temperature": 6.76659078373732
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_11_05_06",
+    "timestamp": "2023-10-05T11:05:06",
+    "condition_index": 3.2133702111931535,
+    "sensor_scores": {
+      "vibration": 1.6107919300624547,
+      "current": 1.3022515724296415,
+      "temperature": 6.734939840049049
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_13_31_40",
+    "timestamp": "2023-10-05T13:31:40",
+    "condition_index": 3.0108126389766445,
+    "sensor_scores": {
+      "vibration": 1.9536834527717195,
+      "current": 1.3257786324477818,
+      "temperature": 6.706426102067055
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_15_58_14",
+    "timestamp": "2023-10-05T15:58:14",
+    "condition_index": 3.056411596145952,
+    "sensor_scores": {
+      "vibration": 1.9611237313819914,
+      "current": 1.2295327922509414,
+      "temperature": 6.632633823064155
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_18_24_48",
+    "timestamp": "2023-10-05T18:24:48",
+    "condition_index": 3.0948294703253554,
+    "sensor_scores": {
+      "vibration": 1.7716013887338031,
+      "current": 1.362726558709612,
+      "temperature": 6.581435444467007
+    }
+  },
+  {
+    "record_id": "F_05_Oct_2023_20_51_23",
+    "timestamp": "2023-10-05T20:51:23",
+    "condition_index": 3.013992436491073,
+    "sensor_scores": {
+      "vibration": 1.860146665893481,
+      "current": 1.2177657022954775,
+      "temperature": 6.594958059230925
+    }
+  },
+  {
+    "record_id": "F_06_Oct_2023_01_44_31",
+    "timestamp": "2023-10-06T01:44:31",
+    "condition_index": 3.0951779638943444,
+    "sensor_scores": {
+      "vibration": 1.6518612637853163,
+      "current": 1.2640435162222041,
+      "temperature": 6.664015389082484
+    }
+  },
+  {
+    "record_id": "F_06_Oct_2023_04_11_06",
+    "timestamp": "2023-10-06T04:11:06",
+    "condition_index": 3.083958888181076,
+    "sensor_scores": {
+      "vibration": 1.6575050551575838,
+      "current": 1.2538425763377428,
+      "temperature": 6.708657631206425
+    }
+  },
+  {
+    "record_id": "F_06_Oct_2023_06_37_40",
+    "timestamp": "2023-10-06T06:37:40",
+    "condition_index": 3.047916217791088,
+    "sensor_scores": {
+      "vibration": 1.7108553748680384,
+      "current": 1.3270883883553963,
+      "temperature": 6.714257441948917
+    }
+  },
+  {
+    "record_id": "F_06_Oct_2023_09_04_14",
+    "timestamp": "2023-10-06T09:04:14",
+    "condition_index": 3.010056389580969,
+    "sensor_scores": {
+      "vibration": 1.6528516030462228,
+      "current": 1.35361911365921,
+      "temperature": 6.71699725975111
+    }
+  },
+  {
+    "record_id": "F_06_Oct_2023_11_30_48",
+    "timestamp": "2023-10-06T11:30:48",
+    "condition_index": 2.844048697174375,
+    "sensor_scores": {
+      "vibration": 1.7050506860162906,
+      "current": 1.2206921328117493,
+      "temperature": 6.7064274844915
+    }
+  },
+  {
+    "record_id": "F_06_Oct_2023_13_57_23",
+    "timestamp": "2023-10-06T13:57:23",
+    "condition_index": 3.022892213709208,
+    "sensor_scores": {
+      "vibration": 1.6440597065365248,
+      "current": 1.3421080218680643,
+      "temperature": 6.639294380025848
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_09_19_18",
+    "timestamp": "2023-10-27T09:19:18",
+    "condition_index": 2.9440862033528044,
+    "sensor_scores": {
+      "vibration": 1.568316690452405,
+      "current": 1.3900643112195465,
+      "temperature": 6.841400845500879
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_11_45_52",
+    "timestamp": "2023-10-27T11:45:52",
+    "condition_index": 3.021828880997588,
+    "sensor_scores": {
+      "vibration": 1.5858803782428261,
+      "current": 1.324815885913185,
+      "temperature": 6.938562304245779
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_14_12_27",
+    "timestamp": "2023-10-27T14:12:27",
+    "condition_index": 3.0142340098561555,
+    "sensor_scores": {
+      "vibration": 1.5247104133192855,
+      "current": 1.1939423719308386,
+      "temperature": 6.985491518461028
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_16_39_01",
+    "timestamp": "2023-10-27T16:39:01",
+    "condition_index": 2.9044628071762544,
+    "sensor_scores": {
+      "vibration": 1.5416873088080632,
+      "current": 1.2485754185086695,
+      "temperature": 6.919350396563575
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_19_05_35",
+    "timestamp": "2023-10-27T19:05:35",
+    "condition_index": 3.141736416194452,
+    "sensor_scores": {
+      "vibration": 1.6556720212291482,
+      "current": 1.3169626311045988,
+      "temperature": 6.783886943028439
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_21_32_10",
+    "timestamp": "2023-10-27T21:32:10",
+    "condition_index": 2.97334561447548,
+    "sensor_scores": {
+      "vibration": 1.5798875012300753,
+      "current": 1.1744320974746592,
+      "temperature": 6.7956705442654775
+    }
+  },
+  {
+    "record_id": "F_27_Oct_2023_23_58_44",
+    "timestamp": "2023-10-27T23:58:44",
+    "condition_index": 3.259680616686203,
+    "sensor_scores": {
+      "vibration": 1.686565327593704,
+      "current": 1.2612011423768135,
+      "temperature": 6.859693401279366
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_02_25_18",
+    "timestamp": "2023-10-28T02:25:18",
+    "condition_index": 2.9676680359340595,
+    "sensor_scores": {
+      "vibration": 1.5994674586607305,
+      "current": 1.309878259491432,
+      "temperature": 6.886655118433143
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_04_51_52",
+    "timestamp": "2023-10-28T04:51:52",
+    "condition_index": 3.1548176150036236,
+    "sensor_scores": {
+      "vibration": 1.5994123731755627,
+      "current": 1.2638619644594964,
+      "temperature": 6.898196978233448
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_07_18_27",
+    "timestamp": "2023-10-28T07:18:27",
+    "condition_index": 3.1482901944501327,
+    "sensor_scores": {
+      "vibration": 1.6701452061363427,
+      "current": 1.25787765730661,
+      "temperature": 6.887144701412583
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_09_45_01",
+    "timestamp": "2023-10-28T09:45:01",
+    "condition_index": 2.9519289858912563,
+    "sensor_scores": {
+      "vibration": 1.7687266195793547,
+      "current": 1.3581678848361225,
+      "temperature": 6.897788626355207
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_12_11_35",
+    "timestamp": "2023-10-28T12:11:35",
+    "condition_index": 3.1852947903529802,
+    "sensor_scores": {
+      "vibration": 1.6481073910157056,
+      "current": 1.2285145659224128,
+      "temperature": 6.930381618636897
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_14_38_09",
+    "timestamp": "2023-10-28T14:38:09",
+    "condition_index": 3.1582202665388506,
+    "sensor_scores": {
+      "vibration": 1.968929612605346,
+      "current": 1.20851916315178,
+      "temperature": 6.959521842267453
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_17_04_43",
+    "timestamp": "2023-10-28T17:04:43",
+    "condition_index": 3.1409835191851827,
+    "sensor_scores": {
+      "vibration": 1.7533974081173065,
+      "current": 1.3888443590765958,
+      "temperature": 6.8712925151855195
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_19_31_18",
+    "timestamp": "2023-10-28T19:31:18",
+    "condition_index": 3.1675365070720463,
+    "sensor_scores": {
+      "vibration": 1.8938934958697045,
+      "current": 1.2491655109096083,
+      "temperature": 6.872593903176008
+    }
+  },
+  {
+    "record_id": "F_28_Oct_2023_21_57_52",
+    "timestamp": "2023-10-28T21:57:52",
+    "condition_index": 3.2028057947199136,
+    "sensor_scores": {
+      "vibration": 1.9107352243332996,
+      "current": 1.2537444083499187,
+      "temperature": 6.851666618026926
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_00_24_26",
+    "timestamp": "2023-10-29T00:24:26",
+    "condition_index": 3.1867542146832317,
+    "sensor_scores": {
+      "vibration": 1.9647478235829923,
+      "current": 1.3015756216303933,
+      "temperature": 6.906063185803532
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_01_51_00",
+    "timestamp": "2023-10-29T01:51:00",
+    "condition_index": 3.0702114397979763,
+    "sensor_scores": {
+      "vibration": 1.8071460709692138,
+      "current": 1.2411638767231947,
+      "temperature": 6.900223841491276
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_04_17_35",
+    "timestamp": "2023-10-29T04:17:35",
+    "condition_index": 3.243009029842203,
+    "sensor_scores": {
+      "vibration": 1.8420675503654949,
+      "current": 1.2521942024559778,
+      "temperature": 6.903845382805131
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_07_44_09",
+    "timestamp": "2023-10-29T07:44:09",
+    "condition_index": 3.144241986776813,
+    "sensor_scores": {
+      "vibration": 1.8121422389390538,
+      "current": 1.411937151611803,
+      "temperature": 6.978023167765816
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_12_37_18",
+    "timestamp": "2023-10-29T12:37:18",
+    "condition_index": 3.3309167643425517,
+    "sensor_scores": {
+      "vibration": 1.800734912957919,
+      "current": 1.4080442074858073,
+      "temperature": 7.045735791756738
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_15_03_52",
+    "timestamp": "2023-10-29T15:03:52",
+    "condition_index": 3.267274163330867,
+    "sensor_scores": {
+      "vibration": 1.7867724896755435,
+      "current": 1.3145326513121047,
+      "temperature": 7.014277056954818
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_17_30_26",
+    "timestamp": "2023-10-29T17:30:26",
+    "condition_index": 3.13007345267238,
+    "sensor_scores": {
+      "vibration": 1.867668863124523,
+      "current": 1.3392315749955206,
+      "temperature": 6.989511069443702
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_19_57_00",
+    "timestamp": "2023-10-29T19:57:00",
+    "condition_index": 3.1514346920363057,
+    "sensor_scores": {
+      "vibration": 1.8009218816607178,
+      "current": 1.3407888712237677,
+      "temperature": 6.9555297623175285
+    }
+  },
+  {
+    "record_id": "F_29_Oct_2023_22_23_35",
+    "timestamp": "2023-10-29T22:23:35",
+    "condition_index": 3.1909343465918925,
+    "sensor_scores": {
+      "vibration": 1.7734795576674245,
+      "current": 1.3048445811393474,
+      "temperature": 6.982586446473939
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_00_50_09",
+    "timestamp": "2023-10-30T00:50:09",
+    "condition_index": 3.2323146869418813,
+    "sensor_scores": {
+      "vibration": 1.9094010242742767,
+      "current": 1.3967234948733827,
+      "temperature": 7.0205921294452045
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_03_16_43",
+    "timestamp": "2023-10-30T03:16:43",
+    "condition_index": 3.01080805092012,
+    "sensor_scores": {
+      "vibration": 1.7129679017007682,
+      "current": 1.3655705254490076,
+      "temperature": 7.030362024253755
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_05_43_17",
+    "timestamp": "2023-10-30T05:43:17",
+    "condition_index": 3.2098321616698025,
+    "sensor_scores": {
+      "vibration": 1.7437762159969623,
+      "current": 1.4010710647464748,
+      "temperature": 7.104768287243721
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_08_09_52",
+    "timestamp": "2023-10-30T08:09:52",
+    "condition_index": 3.308140323706069,
+    "sensor_scores": {
+      "vibration": 1.8078016982429952,
+      "current": 1.3503973898182224,
+      "temperature": 7.137145347691093
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_10_36_26",
+    "timestamp": "2023-10-30T10:36:26",
+    "condition_index": 3.1975060957038153,
+    "sensor_scores": {
+      "vibration": 1.8900564174637446,
+      "current": 1.3228268646160926,
+      "temperature": 7.189046228523693
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_13_03_00",
+    "timestamp": "2023-10-30T13:03:00",
+    "condition_index": 3.1017858488230092,
+    "sensor_scores": {
+      "vibration": 1.7155077942091383,
+      "current": 1.4541183389262053,
+      "temperature": 7.015084784593878
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_15_29_35",
+    "timestamp": "2023-10-30T15:29:35",
+    "condition_index": 3.221752740965332,
+    "sensor_scores": {
+      "vibration": 1.684349215852123,
+      "current": 1.3870442190787333,
+      "temperature": 6.842023413246603
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_17_56_09",
+    "timestamp": "2023-10-30T17:56:09",
+    "condition_index": 3.065532534096306,
+    "sensor_scores": {
+      "vibration": 1.8121294790328866,
+      "current": 1.381273843097248,
+      "temperature": 6.797029076556078
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_20_22_43",
+    "timestamp": "2023-10-30T20:22:43",
+    "condition_index": 3.1646483900811546,
+    "sensor_scores": {
+      "vibration": 1.7174950124726296,
+      "current": 1.1963874709542404,
+      "temperature": 6.751718172105947
+    }
+  },
+  {
+    "record_id": "F_30_Oct_2023_22_49_17",
+    "timestamp": "2023-10-30T22:49:17",
+    "condition_index": 3.0062498737587493,
+    "sensor_scores": {
+      "vibration": 1.698574522561593,
+      "current": 1.217893323048172,
+      "temperature": 6.7562310084708015
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_01_15_52",
+    "timestamp": "2023-10-31T01:15:52",
+    "condition_index": 3.182460674142801,
+    "sensor_scores": {
+      "vibration": 1.8052961082598793,
+      "current": 1.2503450520904031,
+      "temperature": 6.765780765023863
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_03_42_26",
+    "timestamp": "2023-10-31T03:42:26",
+    "condition_index": 3.1140720313126,
+    "sensor_scores": {
+      "vibration": 1.8117520314733448,
+      "current": 1.3217131933543715,
+      "temperature": 6.793810633089817
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_06_09_00",
+    "timestamp": "2023-10-31T06:09:00",
+    "condition_index": 3.1184707190314787,
+    "sensor_scores": {
+      "vibration": 1.6480991365755626,
+      "current": 1.2094972774169366,
+      "temperature": 6.873556470091526
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_08_35_35",
+    "timestamp": "2023-10-31T08:35:35",
+    "condition_index": 3.258567874982834,
+    "sensor_scores": {
+      "vibration": 1.7200669977027958,
+      "current": 1.3395877369270508,
+      "temperature": 6.871311399775723
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_11_02_09",
+    "timestamp": "2023-10-31T11:02:09",
+    "condition_index": 3.10906803458227,
+    "sensor_scores": {
+      "vibration": 1.780522879879716,
+      "current": 1.248686772744511,
+      "temperature": 6.798599608086441
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_15_55_17",
+    "timestamp": "2023-10-31T15:55:17",
+    "condition_index": 3.0748838804805674,
+    "sensor_scores": {
+      "vibration": 1.6883755169709147,
+      "current": 1.3758789549447599,
+      "temperature": 6.717231142198252
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_18_21_52",
+    "timestamp": "2023-10-31T18:21:52",
+    "condition_index": 2.890385039296924,
+    "sensor_scores": {
+      "vibration": 1.7753365124461544,
+      "current": 1.3750775876181371,
+      "temperature": 6.690677839294065
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_20_48_26",
+    "timestamp": "2023-10-31T20:48:26",
+    "condition_index": 3.036644709683162,
+    "sensor_scores": {
+      "vibration": 1.794139555005313,
+      "current": 1.2100371809844666,
+      "temperature": 6.602608638598414
+    }
+  },
+  {
+    "record_id": "F_31_Oct_2023_23_15_00",
+    "timestamp": "2023-10-31T23:15:00",
+    "condition_index": 3.1095511595179213,
+    "sensor_scores": {
+      "vibration": 1.7010230201602943,
+      "current": 1.3005248652859656,
+      "temperature": 6.581568440473647
+    }
+  }
+]

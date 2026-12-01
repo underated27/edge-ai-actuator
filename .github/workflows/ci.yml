@@ -1,0 +1,46 @@
+name: Project checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  python-and-cpp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install --upgrade pip
+      - run: python -m pip install -r requirements.txt
+      - name: Repository and artifact checks
+        run: python tools/verify_repository.py
+      - name: Python, firmware-host and research regression tests
+        run: python -m pytest -q
+  esp32-compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - directory: '.'
+            environment: esp32dev
+          - directory: hardware/live_motor
+            environment: esp32dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install platformio
+      - name: Compile firmware without uploading
+        run: pio run --project-dir '${{ matrix.directory }}' -e '${{ matrix.environment }}'

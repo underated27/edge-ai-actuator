@@ -1,0 +1,181 @@
+{
+  "source_doi": "10.15131/shef.data.27368490.v1",
+  "archive_url": "https://ndownloader.figshare.com/files/50106651",
+  "archive_size": 47559069799,
+  "archive_members": 562,
+  "selection": "One middle recording per calendar-spaced day; no outcome-based selection.",
+  "selected_days": 24,
+  "expected_mat_bytes": 2028409823,
+  "members": [
+    {
+      "member": "F_01_Nov_2022_19_27_51.mat",
+      "file": "F_01_Nov_2022_19_27_51.mat",
+      "size": 84507845,
+      "crc32": 4228798231,
+      "sha256": "ca16056b9cdecc79c66988f70fe91f8ad3dc95287b25424ae96d32ac42d3bf70"
+    },
+    {
+      "member": "F_02_Nov_2022_12_43_31.mat",
+      "file": "F_02_Nov_2022_12_43_31.mat",
+      "size": 84496887,
+      "crc32": 4002099050,
+      "sha256": "46abc9006dfc8b0952da2efd93e108ef3bd0155ab0c84be74d3879fbfc5fb914"
+    },
+    {
+      "member": "F_04_Nov_2022_12_48_34.mat",
+      "file": "F_04_Nov_2022_12_48_34.mat",
+      "size": 84473077,
+      "crc32": 3865866845,
+      "sha256": "0dae18010feb36b08fd7100bf437db8b7f74563856f7a4b091544f13f490642f"
+    },
+    {
+      "member": "F_05_Nov_2022_12_14_07.mat",
+      "file": "F_05_Nov_2022_12_14_07.mat",
+      "size": 84407365,
+      "crc32": 965685141,
+      "sha256": "d95a013c0becd6e3eddf45b016984af970502179ff2a7844e93279f03fd4411d"
+    },
+    {
+      "member": "F_06_Nov_2022_12_53_38.mat",
+      "file": "F_06_Nov_2022_12_53_38.mat",
+      "size": 84443511,
+      "crc32": 916189573,
+      "sha256": "e12fdd30e45a1801b6e3024788a20835b925aea9634110e3f6f7101b322bb514"
+    },
+    {
+      "member": "F_07_Nov_2022_12_19_10.mat",
+      "file": "F_07_Nov_2022_12_19_10.mat",
+      "size": 84442802,
+      "crc32": 2071742533,
+      "sha256": "5f53c858747e76c08b1d522aead77ae711e8df61365028734bd1abc4e989e185"
+    },
+    {
+      "member": "F_09_Nov_2022_12_24_14.mat",
+      "file": "F_09_Nov_2022_12_24_14.mat",
+      "size": 84473037,
+      "crc32": 654845033,
+      "sha256": "b8bb0d9870a6c8cbed7fe6fc13e52fccac9f182f65c361919a6cd9c259cf82ac"
+    },
+    {
+      "member": "F_10_Nov_2022_11_49_46.mat",
+      "file": "F_10_Nov_2022_11_49_46.mat",
+      "size": 84517834,
+      "crc32": 4225159301,
+      "sha256": "41b5b8ec57c7d32d593f57bc91cf999cf474b40647360d3d8384fa22ef57d38a"
+    },
+    {
+      "member": "F_11_Nov_2022_12_29_17.mat",
+      "file": "F_11_Nov_2022_12_29_17.mat",
+      "size": 84534591,
+      "crc32": 2381264543,
+      "sha256": "9c6d0c33c596c0dc68c684c934b6a72c55e0fffc731c1caa41be63d8b503df13"
+    },
+    {
+      "member": "F_12_Nov_2022_11_54_49.mat",
+      "file": "F_12_Nov_2022_11_54_49.mat",
+      "size": 84556163,
+      "crc32": 947205844,
+      "sha256": "3f57967032f80e5b05892813f8c2fdec862bfe2acb33d29fad2c06d73e017e39"
+    },
+    {
+      "member": "F_14_Nov_2022_11_59_52.mat",
+      "file": "F_14_Nov_2022_11_59_52.mat",
+      "size": 84514785,
+      "crc32": 1306837624,
+      "sha256": "6c7d27fc8a567eef31590e12bf8865dfa0e6a188d9ac539ba69de75925df0e7b"
+    },
+    {
+      "member": "F_15_Nov_2022_12_39_23.mat",
+      "file": "F_15_Nov_2022_12_39_23.mat",
+      "size": 84534287,
+      "crc32": 3843926077,
+      "sha256": "96f9af8a97048ba0c36ecd3c011d41a40b0f8f91b3bfa16018e248e9ed9f20c1"
+    },
+    {
+      "member": "F_16_Nov_2022_18_14_53.mat",
+      "file": "F_16_Nov_2022_18_14_53.mat",
+      "size": 84535232,
+      "crc32": 877296865,
+      "sha256": "91c7516c330b935608c1b9e2f9ae74c29f3f4a14ce6dbed7dbae1f2f7da06d30"
+    },
+    {
+      "member": "F_17_Nov_2022_12_44_31.mat",
+      "file": "F_17_Nov_2022_12_44_31.mat",
+      "size": 84566603,
+      "crc32": 1895125664,
+      "sha256": "af35f95687f348214f6ed4ccbc40dd90885c5085225177f2714f75a06b32ec6d"
+    },
+    {
+      "member": "F_19_Nov_2022_12_49_34.mat",
+      "file": "F_19_Nov_2022_12_49_34.mat",
+      "size": 84546637,
+      "crc32": 3785182476,
+      "sha256": "e7c2ae25e38716ded3f8cf79b87a113838c223a2b0c8fa067921cfbbcd6de4c7"
+    },
+    {
+      "member": "F_20_Nov_2022_12_15_07.mat",
+      "file": "F_20_Nov_2022_12_15_07.mat",
+      "size": 84511243,
+      "crc32": 2379916951,
+      "sha256": "79999f0290bfb2fc3d9aadba792b28aeed6db8b871650bb016b9526409667561"
+    },
+    {
+      "member": "F_21_Nov_2022_11_40_40.mat",
+      "file": "F_21_Nov_2022_11_40_40.mat",
+      "size": 84511846,
+      "crc32": 2880470285,
+      "sha256": "75733a2763059a27525c2ae52e4c04b1c449b1fdd983f2643134d09562940525"
+    },
+    {
+      "member": "F_22_Nov_2022_12_20_10.mat",
+      "file": "F_22_Nov_2022_12_20_10.mat",
+      "size": 84543190,
+      "crc32": 3576310818,
+      "sha256": "c5b2ad59c3195a9809a9d07cf900b2498833e7abaa8a448c0c2790f671185125"
+    },
+    {
+      "member": "F_24_Nov_2022_12_25_14.mat",
+      "file": "F_24_Nov_2022_12_25_14.mat",
+      "size": 84558401,
+      "crc32": 2365382179,
+      "sha256": "7853091b78f446e785b61829c1b9d43d5fa9eff0ad8a91177974e4ce2848780c"
+    },
+    {
+      "member": "F_25_Nov_2022_11_50_46.mat",
+      "file": "F_25_Nov_2022_11_50_46.mat",
+      "size": 84565294,
+      "crc32": 2889336123,
+      "sha256": "a60832a0fe2ed531ed8d5d76d1ab98bae2622669541e0ef0c0e668376eefe7e7"
+    },
+    {
+      "member": "F_26_Nov_2022_12_30_17.mat",
+      "file": "F_26_Nov_2022_12_30_17.mat",
+      "size": 84507051,
+      "crc32": 947769626,
+      "sha256": "1ac3e2cd5fca0cfdb4c1bec13eea08c513f97ac9788162aa0c5804893c51feeb"
+    },
+    {
+      "member": "F_27_Nov_2022_11_55_50.mat",
+      "file": "F_27_Nov_2022_11_55_50.mat",
+      "size": 84509359,
+      "crc32": 958526302,
+      "sha256": "5ceefac98427079e91b1f24654ba8ea1e2a1ced1257e3e0d57939d05ab705f7d"
+    },
+    {
+      "member": "F_29_Nov_2022_12_00_53.mat",
+      "file": "F_29_Nov_2022_12_00_53.mat",
+      "size": 84569725,
+      "crc32": 2874529994,
+      "sha256": "70e785941a67d1c8d855ba6d35a8ad3f1b3541107ff2b16f2ed47fae4458161a"
+    },
+    {
+      "member": "F_30_Nov_2022_11_26_25.mat",
+      "file": "F_30_Nov_2022_11_26_25.mat",
+      "size": 84583058,
+      "crc32": 1511284176,
+      "sha256": "7cae52271b425c8c90a061f30266fa9d3faabd0308f72708cc110b6bd69ceca4"
+    }
+  ],
+  "transfer_policy": "Bounded range reads with reusable chunk cache; resumed runs verify existing file CRCs.",
+  "status": "complete"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "data_origin": "synthetic",
+  "windows": 14400,
+  "runs": 120,
+  "raw_sample_instants": 1440000,
+  "feature_columns": [
+    "vibration_rms_m_s2",
+    "current_magnitude_a",
+    "temperature_c"
+  ],
+  "eligible_windows": {
+    "train": 8130,
+    "validation": 1647,
+    "test": 3236
+  },
+  "profile_overlap_between_splits": 0,
+  "raw_to_summary_max_vibration_error": 0.0,
+  "raw_to_summary_max_current_error": 0.0,
+  "labels": {
+    "stopped": 2880,
+    "normal_running": 3600,
+    "transition": 1027,
+    "increased_load": 2400,
+    "increased_vibration": 2400,
+    "warmer_operation": 2093
+  },
+  "physical_rul_targets": 0,
+  "measured_motor_trials": 0
+}

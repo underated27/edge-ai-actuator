@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "author": "Edge-AI Actuator project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-lcd2004", "id": "lcd", "top": -230, "left": 360, "attrs": { "pins": "i2c", "background": "blue", "color": "white" } },
+    { "type": "wokwi-led", "id": "green", "top": -35, "left": 255, "attrs": { "color": "green", "label": "LOW" } },
+    { "type": "wokwi-led", "id": "yellow", "top": 25, "left": 255, "attrs": { "color": "yellow", "label": "MEDIUM" } },
+    { "type": "wokwi-led", "id": "red", "top": 85, "left": 255, "attrs": { "color": "red", "label": "HIGH" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -25, "left": 180, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 35, "left": 180, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r3", "top": 95, "left": 180, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-potentiometer", "id": "vibration", "top": 190, "left": -150, "attrs": { "value": "0", "label": "VIBRATION" } },
+    { "type": "wokwi-potentiometer", "id": "current", "top": 190, "left": 10, "attrs": { "value": "329", "label": "CURRENT" } },
+    { "type": "wokwi-potentiometer", "id": "temperature", "top": 190, "left": 170, "attrs": { "value": "256", "label": "TEMPERATURE" } }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "esp:VIN", "lcd:VCC", "red", [] ],
+    [ "esp:GND.1", "lcd:GND", "black", [] ],
+    [ "esp:D21", "lcd:SDA", "green", [] ],
+    [ "esp:D22", "lcd:SCL", "blue", [] ],
+    [ "esp:3V3", "vibration:VCC", "red", [] ],
+    [ "esp:3V3", "current:VCC", "red", [] ],
+    [ "esp:3V3", "temperature:VCC", "red", [] ],
+    [ "esp:GND.2", "vibration:GND", "black", [] ],
+    [ "esp:GND.2", "current:GND", "black", [] ],
+    [ "esp:GND.2", "temperature:GND", "black", [] ],
+    [ "esp:D32", "vibration:SIG", "purple", [] ],
+    [ "esp:D33", "current:SIG", "orange", [] ],
+    [ "esp:D34", "temperature:SIG", "cyan", [] ],
+    [ "esp:D25", "r1:1", "green", [] ],
+    [ "r1:2", "green:A", "green", [] ],
+    [ "green:C", "esp:GND.1", "black", [] ],
+    [ "esp:D26", "r2:1", "yellow", [] ],
+    [ "r2:2", "yellow:A", "yellow", [] ],
+    [ "yellow:C", "esp:GND.1", "black", [] ],
+    [ "esp:D27", "r3:1", "red", [] ],
+    [ "r3:2", "red:A", "red", [] ],
+    [ "red:C", "esp:GND.1", "black", [] ]
+  ],
+  "serialMonitor": {
+    "display": "terminal",
+    "newline": "none",
+    "convertEol": true
+  },
+  "dependencies": {}
+}

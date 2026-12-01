@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you reference this project, cite its exact repository version and cite third-party datasets separately."
+title: "Edge-AI Based Robotic Actuator Fault Diagnosis and Degradation Prediction"
+type: software
+repository-code: "https://github.com/underated27/edge-ai-actuator"
+authors:
+  - name: "Edge-AI Actuator project contributors"
+abstract: "Educational multisensor condition monitoring, synthetic fault classification, ESP32 feature inference, live-sensor demonstrations and separate recorded-data research."
+keywords:
+  - embedded-systems
+  - esp32
+  - condition-monitoring
+  - random-forest
+  - sensor-fusion
+  - predictive-maintenance

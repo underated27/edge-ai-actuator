@@ -1,0 +1,741 @@
+{
+  "source_manifest": "data/raw/smoke/manifest.json",
+  "effective_config": {
+    "simulation": {
+      "seed": 42,
+      "runs_per_condition": 2,
+      "cycles_per_run": 12,
+      "sample_rate_hz": 1000,
+      "window_seconds": 1.0,
+      "cycle_interval_seconds": 60.0,
+      "severity_exponent": 1.0
+    },
+    "signals": {
+      "shaft_frequency_hz": 30.0,
+      "shaft_variation_hz": 2.0,
+      "load_range": [
+        0.8,
+        1.2
+      ],
+      "ambient_c_range": [
+        22.0,
+        30.0
+      ],
+      "baseline_scale_range": [
+        0.85,
+        1.15
+      ],
+      "noise_scale_range": [
+        0.8,
+        1.3
+      ],
+      "vibration_fundamental": 0.12,
+      "vibration_second_harmonic": 0.02,
+      "vibration_noise_std": 0.035,
+      "current_baseline_a": 1.2,
+      "current_ripple_a": 0.08,
+      "current_noise_std_a": 0.04,
+      "temperature_noise_std_c": 0.15,
+      "temperature_rise_c": 8.0,
+      "thermal_time_constant_seconds": 240.0,
+      "bearing_highpass_hz": 180.0,
+      "bearing_resonance_hz": 320.0,
+      "impact_decay_seconds": 0.008,
+      "impact_rate_hz": 20.0
+    },
+    "faults": {
+      "healthy": {
+        "fundamental_gain": 0.0,
+        "harmonic_gain": 0.0,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.0,
+        "temperature_gain_c": 0.0
+      },
+      "bearing_wear": {
+        "fundamental_gain": 0.04,
+        "harmonic_gain": 0.02,
+        "broadband_gain": 0.22,
+        "impact_gain": 0.7,
+        "current_gain_a": 0.35,
+        "temperature_gain_c": 13.0
+      },
+      "imbalance": {
+        "fundamental_gain": 0.45,
+        "harmonic_gain": 0.03,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.24,
+        "temperature_gain_c": 7.0
+      },
+      "misalignment": {
+        "fundamental_gain": 0.13,
+        "harmonic_gain": 0.38,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.4,
+        "temperature_gain_c": 10.0
+      }
+    },
+    "corruption": {
+      "noise_probability": 0.0,
+      "noise_multiplier": 8.0,
+      "dropout_probability": 0.0
+    },
+    "fusion": {
+      "base_weights": {
+        "vibration": 0.5,
+        "current": 0.3,
+        "temperature": 0.2
+      }
+    },
+    "risk": {
+      "low_health_min": 70.0,
+      "medium_health_min": 40.0
+    },
+    "rul": {
+      "history_samples": 15,
+      "failure_health": 20.0
+    },
+    "model": {
+      "n_estimators": 30,
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "random_state": 42
+    },
+    "processing": {
+      "vibration_filter": {
+        "order": 2,
+        "lowcut_hz": 5.0,
+        "highcut_hz": 450.0
+      },
+      "fft": {
+        "window": "hann",
+        "remove_mean": true
+      },
+      "features": {
+        "band_split_hz": 180.0,
+        "vibration_rms_floor": 1e-12
+      }
+    }
+  },
+  "feature_columns": [
+    "vib_rms",
+    "vib_peak",
+    "crest_factor",
+    "dominant_frequency",
+    "low_band_energy",
+    "high_band_energy",
+    "current_rms",
+    "current_mean",
+    "temperature",
+    "temperature_slope"
+  ],
+  "versions": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "runs": [
+    {
+      "run_id": "healthy_000",
+      "fault": "healthy",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.10163146114524728,
+        "vib_peak": 0.24887854828186431,
+        "crest_factor": 2.4488337122909005,
+        "dominant_frequency": 32.0,
+        "low_band_energy": 0.009499312375213686,
+        "high_band_energy": 0.0008132015759646054,
+        "current_rms": 1.2841443180279037,
+        "current_mean": 1.2820271790706839,
+        "temperature": 35.913134060096716,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.10079492357120708,
+        "vib_peak": 0.23850656852707863,
+        "crest_factor": 2.3662557604757195,
+        "dominant_frequency": 32.0,
+        "low_band_energy": 0.00896083227061444,
+        "high_band_energy": 0.0007820432068559393,
+        "current_rms": 1.284079370969899,
+        "current_mean": 1.281881959755639,
+        "temperature": 36.05076248771399,
+        "temperature_slope": -0.0004316043518501308
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.09881881882881471,
+          0.10181585105733461
+        ],
+        "vib_peak": [
+          0.21025387175094334,
+          0.2799479630292498
+        ],
+        "crest_factor": [
+          2.1276703591769217,
+          2.771614218180753
+        ],
+        "dominant_frequency": [
+          32.0,
+          32.0
+        ],
+        "low_band_energy": [
+          0.008796387786529894,
+          0.009499312375213686
+        ],
+        "high_band_energy": [
+          0.0006455858762316957,
+          0.0008772017386979741
+        ],
+        "current_rms": [
+          1.281942587642799,
+          1.2862269563161206
+        ],
+        "current_mean": [
+          1.2797756180247832,
+          1.2840506181620603
+        ],
+        "temperature": [
+          35.90192724653658,
+          36.19593082194154
+        ],
+        "temperature_slope": [
+          -0.004900059590082624,
+          0.004772048266341381
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "healthy_001",
+      "fault": "healthy",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.09725551156692042,
+        "vib_peak": 0.25270458968350895,
+        "crest_factor": 2.598357518377,
+        "dominant_frequency": 32.0,
+        "low_band_energy": 0.008570067127932608,
+        "high_band_energy": 0.0009518484971260435,
+        "current_rms": 1.105344846620645,
+        "current_mean": 1.1028824180045071,
+        "temperature": 29.790643512202692,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.09694565362352942,
+        "vib_peak": 0.2397962890680936,
+        "crest_factor": 2.4735125310444377,
+        "dominant_frequency": 32.0,
+        "low_band_energy": 0.008644987433102944,
+        "high_band_energy": 0.0008701075059553677,
+        "current_rms": 1.1039733299391354,
+        "current_mean": 1.1015859952343257,
+        "temperature": 29.40725119344563,
+        "temperature_slope": -0.008085966323380529
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.09646802541524387,
+          0.10027496860236981
+        ],
+        "vib_peak": [
+          0.22139972298418445,
+          0.2940120845725304
+        ],
+        "crest_factor": [
+          2.2327022552013482,
+          2.9951841406239734
+        ],
+        "dominant_frequency": [
+          32.0,
+          32.0
+        ],
+        "low_band_energy": [
+          0.008048652876888034,
+          0.008867151704471622
+        ],
+        "high_band_energy": [
+          0.0008270838860537771,
+          0.001210984614781988
+        ],
+        "current_rms": [
+          1.1017859886839108,
+          1.1056791374912533
+        ],
+        "current_mean": [
+          1.099418459136029,
+          1.103305711584755
+        ],
+        "temperature": [
+          29.40725119344563,
+          30.13691925321267
+        ],
+        "temperature_slope": [
+          -0.008085966323380529,
+          0.005771262350166317
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "bearing_wear_000",
+      "fault": "bearing_wear",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.09547569270000078,
+        "vib_peak": 0.22477541601690504,
+        "crest_factor": 2.354268501860298,
+        "dominant_frequency": 28.0,
+        "low_band_energy": 0.008020458353643642,
+        "high_band_energy": 0.0006880030828165213,
+        "current_rms": 1.2166086637281357,
+        "current_mean": 1.214569226722466,
+        "temperature": 31.672227896257624,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.23310334742098676,
+        "vib_peak": 1.0179505415863617,
+        "crest_factor": 4.366949479056316,
+        "dominant_frequency": 28.0,
+        "low_band_energy": 0.015551217426392556,
+        "high_band_energy": 0.03580501134916713,
+        "current_rms": 1.570976303298021,
+        "current_mean": 1.5695010615122402,
+        "temperature": 40.15765209601204,
+        "temperature_slope": 0.01752846830520672
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.09547569270000078,
+          0.23310334742098676
+        ],
+        "vib_peak": [
+          0.22477541601690504,
+          1.1451738814945835
+        ],
+        "crest_factor": [
+          2.354268501860298,
+          5.757023394596279
+        ],
+        "dominant_frequency": [
+          28.0,
+          28.0
+        ],
+        "low_band_energy": [
+          0.008020458353643642,
+          0.015551217426392556
+        ],
+        "high_band_energy": [
+          0.0006880030828165213,
+          0.03580501134916713
+        ],
+        "current_rms": [
+          1.2166086637281357,
+          1.570976303298021
+        ],
+        "current_mean": [
+          1.214569226722466,
+          1.5695010615122402
+        ],
+        "temperature": [
+          31.672227896257624,
+          40.15765209601204
+        ],
+        "temperature_slope": [
+          -0.0015541024326450289,
+          0.018720735325495733
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "bearing_wear_001",
+      "fault": "bearing_wear",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.10234143539706539,
+        "vib_peak": 0.2515949880744124,
+        "crest_factor": 2.458388306732962,
+        "dominant_frequency": 30.0,
+        "low_band_energy": 0.009276354597153156,
+        "high_band_energy": 0.0009846484718098573,
+        "current_rms": 1.4074267242960812,
+        "current_mean": 1.4050213175535962,
+        "temperature": 37.970613853214864,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.27160114457581064,
+        "vib_peak": 1.2784075264662391,
+        "crest_factor": 4.706929819691551,
+        "dominant_frequency": 30.0,
+        "low_band_energy": 0.01689650649253614,
+        "high_band_energy": 0.05754531214303694,
+        "current_rms": 1.7333109583398785,
+        "current_mean": 1.731420394712044,
+        "temperature": 47.35249505716647,
+        "temperature_slope": 0.022127352829587464
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.10234143539706539,
+          0.27160114457581064
+        ],
+        "vib_peak": [
+          0.2515949880744124,
+          1.2784075264662391
+        ],
+        "crest_factor": [
+          2.444201074224241,
+          4.706929819691551
+        ],
+        "dominant_frequency": [
+          30.0,
+          30.0
+        ],
+        "low_band_energy": [
+          0.009276354597153156,
+          0.01689650649253614
+        ],
+        "high_band_energy": [
+          0.0009846484718098573,
+          0.05754531214303694
+        ],
+        "current_rms": [
+          1.4074267242960812,
+          1.7333109583398785
+        ],
+        "current_mean": [
+          1.4050213175535962,
+          1.731420394712044
+        ],
+        "temperature": [
+          37.941006004796115,
+          47.35249505716647
+        ],
+        "temperature_slope": [
+          -0.0004934641403124829,
+          0.0232538423176513
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "imbalance_000",
+      "fault": "imbalance",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.08592554764484653,
+        "vib_peak": 0.20924171493846902,
+        "crest_factor": 2.4351513685233814,
+        "dominant_frequency": 31.0,
+        "low_band_energy": 0.00646061481318348,
+        "high_band_energy": 0.0006336773836877253,
+        "current_rms": 1.0895234521804529,
+        "current_mean": 1.0876079989311132,
+        "temperature": 32.35289309559056,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.38108980592241976,
+        "vib_peak": 0.6616435324369629,
+        "crest_factor": 1.736187959254037,
+        "dominant_frequency": 31.0,
+        "low_band_energy": 0.14378134475237328,
+        "high_band_energy": 0.0006238628281223447,
+        "current_rms": 1.3340673354304158,
+        "current_mean": 1.33249161465291,
+        "temperature": 35.83158046668784,
+        "temperature_slope": 0.012007560403103431
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.08592554764484653,
+          0.38108980592241976
+        ],
+        "vib_peak": [
+          0.20924171493846902,
+          0.6616435324369629
+        ],
+        "crest_factor": [
+          1.7323421759838513,
+          2.4351513685233814
+        ],
+        "dominant_frequency": [
+          31.0,
+          31.0
+        ],
+        "low_band_energy": [
+          0.00646061481318348,
+          0.14378134475237328
+        ],
+        "high_band_energy": [
+          0.0005241314774381547,
+          0.0006632746504154578
+        ],
+        "current_rms": [
+          1.0895234521804529,
+          1.3340673354304158
+        ],
+        "current_mean": [
+          1.0876079989311132,
+          1.33249161465291
+        ],
+        "temperature": [
+          32.08029248632657,
+          35.83158046668784
+        ],
+        "temperature_slope": [
+          -0.003311254465706881,
+          0.012007560403103431
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "imbalance_001",
+      "fault": "imbalance",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.11405045507142496,
+        "vib_peak": 0.257183130578857,
+        "crest_factor": 2.2549943392842593,
+        "dominant_frequency": 28.0,
+        "low_band_energy": 0.011953050195755002,
+        "high_band_energy": 0.0006955245051845598,
+        "current_rms": 1.4084472657078249,
+        "current_mean": 1.4064006289557418,
+        "temperature": 38.17982338605233,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.5167719209168716,
+        "vib_peak": 0.9524845364393175,
+        "crest_factor": 1.8431429764012566,
+        "dominant_frequency": 28.0,
+        "low_band_energy": 0.2632988435457273,
+        "high_band_energy": 0.000648540103701597,
+        "current_rms": 1.667298602032231,
+        "current_mean": 1.6654702520821798,
+        "temperature": 43.12572111549628,
+        "temperature_slope": 0.015430685855606186
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.11405045507142496,
+          0.5167719209168716
+        ],
+        "vib_peak": [
+          0.257183130578857,
+          0.9524845364393175
+        ],
+        "crest_factor": [
+          1.6163404997068385,
+          2.2549943392842593
+        ],
+        "dominant_frequency": [
+          28.0,
+          28.0
+        ],
+        "low_band_energy": [
+          0.011953050195755002,
+          0.2632988435457273
+        ],
+        "high_band_energy": [
+          0.000562111989640118,
+          0.0007349711255354929
+        ],
+        "current_rms": [
+          1.4084472657078249,
+          1.667298602032231
+        ],
+        "current_mean": [
+          1.4064006289557418,
+          1.6654702520821798
+        ],
+        "temperature": [
+          38.17982338605233,
+          43.12572111549628
+        ],
+        "temperature_slope": [
+          0.0,
+          0.015430685855606186
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "misalignment_000",
+      "fault": "misalignment",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.09765140860552766,
+        "vib_peak": 0.2224639873031798,
+        "crest_factor": 2.27814417098523,
+        "dominant_frequency": 29.0,
+        "low_band_energy": 0.008636296836556845,
+        "high_band_energy": 0.0006176826923435221,
+        "current_rms": 1.135968953396398,
+        "current_mean": 1.1340269750857792,
+        "temperature": 35.38438668212362,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.35467336404236305,
+        "vib_peak": 0.7035941940864623,
+        "crest_factor": 1.983780755530385,
+        "dominant_frequency": 58.0,
+        "low_band_energy": 0.1241277767636516,
+        "high_band_energy": 0.0005611734165296159,
+        "current_rms": 1.5801885600496874,
+        "current_mean": 1.578882174952438,
+        "temperature": 41.192674948923504,
+        "temperature_slope": 0.013301716303552999
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.09765140860552766,
+          0.35467336404236305
+        ],
+        "vib_peak": [
+          0.2224639873031798,
+          0.8811147185848421
+        ],
+        "crest_factor": [
+          1.983780755530385,
+          2.89730881006392
+        ],
+        "dominant_frequency": [
+          29.0,
+          58.0
+        ],
+        "low_band_energy": [
+          0.008636296836556845,
+          0.1241277767636516
+        ],
+        "high_band_energy": [
+          0.0005260408603220247,
+          0.0006622945276705041
+        ],
+        "current_rms": [
+          1.135968953396398,
+          1.5801885600496874
+        ],
+        "current_mean": [
+          1.1340269750857792,
+          1.578882174952438
+        ],
+        "temperature": [
+          35.28510252622651,
+          41.192674948923504
+        ],
+        "temperature_slope": [
+          -0.0016547359316184894,
+          0.01539031089202266
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    },
+    {
+      "run_id": "misalignment_001",
+      "fault": "misalignment",
+      "rows": 12,
+      "all_finite": true,
+      "first_row": {
+        "vib_rms": 0.10812231665359827,
+        "vib_peak": 0.2396550359240955,
+        "crest_factor": 2.21651776748274,
+        "dominant_frequency": 30.0,
+        "low_band_energy": 0.010976071134387325,
+        "high_band_energy": 0.0005899845468629818,
+        "current_rms": 1.4312198162707566,
+        "current_mean": 1.4291155732739427,
+        "temperature": 32.44799002247513,
+        "temperature_slope": 0.0
+      },
+      "last_row": {
+        "vib_rms": 0.41310129467082357,
+        "vib_peak": 0.9516995169091064,
+        "crest_factor": 2.3037921429596593,
+        "dominant_frequency": 61.0,
+        "low_band_energy": 0.16687182373743967,
+        "high_band_energy": 0.0005946766516030222,
+        "current_rms": 1.839188989005063,
+        "current_mean": 1.8376357591598371,
+        "temperature": 40.47025969090045,
+        "temperature_slope": 0.024493639490961408
+      },
+      "feature_ranges": {
+        "vib_rms": [
+          0.10812231665359827,
+          0.41310129467082357
+        ],
+        "vib_peak": [
+          0.2396550359240955,
+          0.9516995169091064
+        ],
+        "crest_factor": [
+          2.0053604188497536,
+          2.841797412603227
+        ],
+        "dominant_frequency": [
+          30.0,
+          61.0
+        ],
+        "low_band_energy": [
+          0.010976071134387325,
+          0.16687182373743967
+        ],
+        "high_band_energy": [
+          0.0005239180707544581,
+          0.0006786345564234604
+        ],
+        "current_rms": [
+          1.4312198162707566,
+          1.839188989005063
+        ],
+        "current_mean": [
+          1.4291155732739427,
+          1.8376357591598371
+        ],
+        "temperature": [
+          32.44799002247513,
+          40.47025969090045
+        ],
+        "temperature_slope": [
+          0.0,
+          0.024493639490961408
+        ]
+      },
+      "unavailable_slope_cycles": [
+        0
+      ]
+    }
+  ],
+  "total_rows": 96
+}

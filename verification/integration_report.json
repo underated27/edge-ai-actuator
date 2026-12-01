@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "scope": "Automated host integration; ESP32 build and interactive Wokwi execution are manual checks",
+  "model_sha256": "03c761c12cd3f459c95904c8663337056e562c4451a90c5c7aa8780b504aff9b",
+  "dataset_sha256": "c989f2b427dbea4b5a9e2ebfada2c5d3e600ba6d5e50609ddbe1a7cc8788476a",
+  "header_sha256": "53224a8392b10c1094578032a06d861d2ea1d934832756bb13e70c45e3256776",
+  "scenarios": [
+    {
+      "run_id": "healthy_000",
+      "annotation": "healthy",
+      "archive_sha256": "41dcb0afc800019eed79f1c6e4ae016d1c083e2968a9ac75a5af24615dd8b3a9",
+      "cycles": 100,
+      "final_prediction": "healthy",
+      "final_health": 96.81509242633275,
+      "final_risk": "LOW",
+      "final_rul": {
+        "cycles": null,
+        "predicted_failure_cycle": null,
+        "available": false,
+        "status": "FLAT_TREND",
+        "trend": "FLAT",
+        "slope_health_per_cycle": 0.005172488615919134,
+        "r_squared": 0.00040083416747171974,
+        "samples_used": 15
+      },
+      "dropout_recovery": "passed"
+    },
+    {
+      "run_id": "bearing_wear_000",
+      "annotation": "bearing_wear",
+      "archive_sha256": "21df0f5c9a4f7636bcf7f6cd4a352488b7f36bc5cf56d8f09b98e423352dccf2",
+      "cycles": 100,
+      "final_prediction": "bearing_wear",
+      "final_health": 36.70200229717941,
+      "final_risk": "HIGH",
+      "final_rul": {
+        "cycles": null,
+        "predicted_failure_cycle": null,
+        "available": false,
+        "status": "LOW_CONFIDENCE",
+        "trend": "DEGRADING",
+        "slope_health_per_cycle": -0.5746328793205837,
+        "r_squared": 0.10957440158918164,
+        "samples_used": 15
+      },
+      "dropout_recovery": "passed"
+    },
+    {
+      "run_id": "imbalance_000",
+      "annotation": "imbalance",
+      "archive_sha256": "163cc7aa160b72712100fe2337b4432566c2ef4827674b48acec392dbb81c611",
+      "cycles": 100,
+      "final_prediction": "imbalance",
+      "final_health": 26.84622869837323,
+      "final_risk": "HIGH",
+      "final_rul": {
+        "cycles": 26.849046569527303,
+        "predicted_failure_cycle": 125.8490465695273,
+        "available": true,
+        "status": "AVAILABLE",
+        "trend": "DEGRADING",
+        "slope_health_per_cycle": -0.26511684244801786,
+        "r_squared": 0.9842134436908916,
+        "samples_used": 15
+      },
+      "dropout_recovery": "passed"
+    },
+    {
+      "run_id": "misalignment_000",
+      "annotation": "misalignment",
+      "archive_sha256": "3b7e432e5561c7d37ad0dac58d27b9c28e789824970109fc4afa639e51a1a37f",
+      "cycles": 100,
+      "final_prediction": "misalignment",
+      "final_health": 47.248070150877,
+      "final_risk": "MEDIUM",
+      "final_rul": {
+        "cycles": 38.516212496752644,
+        "predicted_failure_cycle": 137.51621249675264,
+        "available": true,
+        "status": "AVAILABLE",
+        "trend": "DEGRADING",
+        "slope_health_per_cycle": -0.7036575679373381,
+        "r_squared": 0.9772108903122734,
+        "samples_used": 15
+      },
+      "dropout_recovery": "passed"
+    }
+  ],
+  "cpp_parity": {
+    "rows": 400,
+    "class_mismatches": 0,
+    "tree_leaf_mismatches": 0,
+    "max_probability_error": 0.0
+  },
+  "grouped_evaluation": {
+    "validation": {
+      "runs": 8,
+      "cycles": 800,
+      "accuracy": 0.95875
+    },
+    "test": {
+      "runs": 8,
+      "cycles": 800,
+      "accuracy": 0.925
+    }
+  }
+}

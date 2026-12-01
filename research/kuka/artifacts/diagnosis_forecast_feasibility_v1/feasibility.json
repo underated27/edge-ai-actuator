@@ -1,0 +1,16 @@
+{
+  "status": "not fitted to completion",
+  "reason": "One eligible later calibration window after gap and split purging; expanded the calibration calendar before obtaining any forecast test metrics.",
+  "eligible_examples": {
+    "early_healthy": {
+      "train": 108,
+      "calibration": 51,
+      "test": 44
+    },
+    "later_post_crash": {
+      "train": 225,
+      "calibration": 1,
+      "test": 72
+    }
+  }
+}

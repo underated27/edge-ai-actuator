@@ -1,0 +1,2479 @@
+{
+  "format_version": 1,
+  "kind": "actuator_random_forest",
+  "feature_columns": [
+    "vib_rms",
+    "vib_peak",
+    "crest_factor",
+    "dominant_frequency",
+    "low_band_energy",
+    "high_band_energy",
+    "current_rms",
+    "current_mean",
+    "temperature",
+    "temperature_slope",
+    "fusion_score"
+  ],
+  "fault_labels": [
+    "healthy",
+    "bearing_wear",
+    "imbalance",
+    "misalignment"
+  ],
+  "config": {
+    "simulation": {
+      "seed": 42,
+      "runs_per_condition": 12,
+      "cycles_per_run": 100,
+      "sample_rate_hz": 1000,
+      "window_seconds": 1.0,
+      "cycle_interval_seconds": 60.0,
+      "severity_exponent": 1.0
+    },
+    "signals": {
+      "shaft_frequency_hz": 30.0,
+      "shaft_variation_hz": 2.0,
+      "load_range": [
+        0.8,
+        1.2
+      ],
+      "ambient_c_range": [
+        22.0,
+        30.0
+      ],
+      "baseline_scale_range": [
+        0.85,
+        1.15
+      ],
+      "noise_scale_range": [
+        0.8,
+        1.3
+      ],
+      "vibration_fundamental": 0.12,
+      "vibration_second_harmonic": 0.02,
+      "vibration_noise_std": 0.035,
+      "current_baseline_a": 1.2,
+      "current_ripple_a": 0.08,
+      "current_noise_std_a": 0.04,
+      "temperature_noise_std_c": 0.15,
+      "temperature_rise_c": 8.0,
+      "thermal_time_constant_seconds": 240.0,
+      "bearing_highpass_hz": 180.0,
+      "bearing_resonance_hz": 320.0,
+      "impact_decay_seconds": 0.008,
+      "impact_rate_hz": 20.0
+    },
+    "faults": {
+      "healthy": {
+        "fundamental_gain": 0.0,
+        "harmonic_gain": 0.0,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.0,
+        "temperature_gain_c": 0.0
+      },
+      "bearing_wear": {
+        "fundamental_gain": 0.04,
+        "harmonic_gain": 0.02,
+        "broadband_gain": 0.22,
+        "impact_gain": 0.7,
+        "current_gain_a": 0.35,
+        "temperature_gain_c": 13.0
+      },
+      "imbalance": {
+        "fundamental_gain": 0.45,
+        "harmonic_gain": 0.03,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.24,
+        "temperature_gain_c": 7.0
+      },
+      "misalignment": {
+        "fundamental_gain": 0.13,
+        "harmonic_gain": 0.38,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.4,
+        "temperature_gain_c": 10.0
+      }
+    },
+    "corruption": {
+      "noise_probability": 0.0,
+      "noise_multiplier": 8.0,
+      "dropout_probability": 0.0
+    },
+    "processing": {
+      "vibration_filter": {
+        "order": 2,
+        "lowcut_hz": 5.0,
+        "highcut_hz": 450.0
+      },
+      "fft": {
+        "window": "hann",
+        "remove_mean": true
+      },
+      "features": {
+        "band_split_hz": 180.0,
+        "vibration_rms_floor": 1e-12
+      }
+    },
+    "fusion": {
+      "base_weights": {
+        "vibration": 0.5,
+        "current": 0.3,
+        "temperature": 0.2
+      },
+      "anomaly_ranges": {
+        "vib_rms": [
+          0.1,
+          0.4
+        ],
+        "high_band_energy": [
+          0.001,
+          0.04
+        ],
+        "current_rms": [
+          1.25,
+          1.8
+        ],
+        "temperature": [
+          35.0,
+          50.0
+        ],
+        "temperature_slope": [
+          0.002,
+          0.025
+        ]
+      },
+      "reliability": {
+        "vibration_noise_band_hz": [
+          80.0,
+          160.0
+        ],
+        "vibration_noise_limit": 0.07,
+        "current_noise_limit_a": 0.08,
+        "temperature_rate_limit_c_per_second": 0.05,
+        "vibration_valid_range": [
+          -10.0,
+          10.0
+        ],
+        "current_valid_range_a": [
+          -10.0,
+          10.0
+        ],
+        "temperature_valid_range_c": [
+          -40.0,
+          150.0
+        ]
+      }
+    },
+    "risk": {
+      "low_health_min": 70.0,
+      "medium_health_min": 40.0
+    },
+    "rul": {
+      "history_samples": 15,
+      "failure_health": 20.0
+    },
+    "model": {
+      "n_estimators": 30,
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "random_state": 42,
+      "split": {
+        "train_runs_per_class": 8,
+        "validation_runs_per_class": 2,
+        "test_runs_per_class": 2
+      }
+    }
+  },
+  "splits": {
+    "train": [
+      "bearing_wear_001",
+      "bearing_wear_002",
+      "bearing_wear_004",
+      "bearing_wear_005",
+      "bearing_wear_007",
+      "bearing_wear_008",
+      "bearing_wear_009",
+      "bearing_wear_011",
+      "healthy_000",
+      "healthy_002",
+      "healthy_003",
+      "healthy_005",
+      "healthy_006",
+      "healthy_007",
+      "healthy_009",
+      "healthy_011",
+      "imbalance_000",
+      "imbalance_004",
+      "imbalance_005",
+      "imbalance_007",
+      "imbalance_008",
+      "imbalance_009",
+      "imbalance_010",
+      "imbalance_011",
+      "misalignment_001",
+      "misalignment_002",
+      "misalignment_003",
+      "misalignment_004",
+      "misalignment_005",
+      "misalignment_006",
+      "misalignment_008",
+      "misalignment_010"
+    ],
+    "validation": [
+      "bearing_wear_006",
+      "bearing_wear_010",
+      "healthy_004",
+      "healthy_010",
+      "imbalance_002",
+      "imbalance_003",
+      "misalignment_000",
+      "misalignment_011"
+    ],
+    "test": [
+      "bearing_wear_000",
+      "bearing_wear_003",
+      "healthy_001",
+      "healthy_008",
+      "imbalance_001",
+      "imbalance_006",
+      "misalignment_007",
+      "misalignment_009"
+    ]
+  },
+  "coverage": {
+    "train": {
+      "total_rows": 3200,
+      "classifier_ready_rows": 3200,
+      "excluded_rows": 0,
+      "run_count": 32
+    },
+    "validation": {
+      "total_rows": 800,
+      "classifier_ready_rows": 800,
+      "excluded_rows": 0,
+      "run_count": 8
+    },
+    "test": {
+      "total_rows": 800,
+      "classifier_ready_rows": 800,
+      "excluded_rows": 0,
+      "run_count": 8
+    }
+  },
+  "source": {
+    "directory": "/Users/harris/Documents/EmbeddedSystemDesign/edge-ai-actuator/data/processed/default",
+    "features_npz_sha256": "c989f2b427dbea4b5a9e2ebfada2c5d3e600ba6d5e50609ddbe1a7cc8788476a",
+    "processed_manifest": {
+      "format_version": 1,
+      "kind": "actuator_feature_dataset",
+      "feature_columns": [
+        "vib_rms",
+        "vib_peak",
+        "crest_factor",
+        "dominant_frequency",
+        "low_band_energy",
+        "high_band_energy",
+        "current_rms",
+        "current_mean",
+        "temperature",
+        "temperature_slope",
+        "fusion_score"
+      ],
+      "sensor_columns": [
+        "vibration",
+        "current",
+        "temperature"
+      ],
+      "fault_labels": [
+        "healthy",
+        "bearing_wear",
+        "imbalance",
+        "misalignment"
+      ],
+      "config": {
+        "simulation": {
+          "seed": 42,
+          "runs_per_condition": 12,
+          "cycles_per_run": 100,
+          "sample_rate_hz": 1000,
+          "window_seconds": 1.0,
+          "cycle_interval_seconds": 60.0,
+          "severity_exponent": 1.0
+        },
+        "signals": {
+          "shaft_frequency_hz": 30.0,
+          "shaft_variation_hz": 2.0,
+          "load_range": [
+            0.8,
+            1.2
+          ],
+          "ambient_c_range": [
+            22.0,
+            30.0
+          ],
+          "baseline_scale_range": [
+            0.85,
+            1.15
+          ],
+          "noise_scale_range": [
+            0.8,
+            1.3
+          ],
+          "vibration_fundamental": 0.12,
+          "vibration_second_harmonic": 0.02,
+          "vibration_noise_std": 0.035,
+          "current_baseline_a": 1.2,
+          "current_ripple_a": 0.08,
+          "current_noise_std_a": 0.04,
+          "temperature_noise_std_c": 0.15,
+          "temperature_rise_c": 8.0,
+          "thermal_time_constant_seconds": 240.0,
+          "bearing_highpass_hz": 180.0,
+          "bearing_resonance_hz": 320.0,
+          "impact_decay_seconds": 0.008,
+          "impact_rate_hz": 20.0
+        },
+        "faults": {
+          "healthy": {
+            "fundamental_gain": 0.0,
+            "harmonic_gain": 0.0,
+            "broadband_gain": 0.0,
+            "impact_gain": 0.0,
+            "current_gain_a": 0.0,
+            "temperature_gain_c": 0.0
+          },
+          "bearing_wear": {
+            "fundamental_gain": 0.04,
+            "harmonic_gain": 0.02,
+            "broadband_gain": 0.22,
+            "impact_gain": 0.7,
+            "current_gain_a": 0.35,
+            "temperature_gain_c": 13.0
+          },
+          "imbalance": {
+            "fundamental_gain": 0.45,
+            "harmonic_gain": 0.03,
+            "broadband_gain": 0.0,
+            "impact_gain": 0.0,
+            "current_gain_a": 0.24,
+            "temperature_gain_c": 7.0
+          },
+          "misalignment": {
+            "fundamental_gain": 0.13,
+            "harmonic_gain": 0.38,
+            "broadband_gain": 0.0,
+            "impact_gain": 0.0,
+            "current_gain_a": 0.4,
+            "temperature_gain_c": 10.0
+          }
+        },
+        "corruption": {
+          "noise_probability": 0.0,
+          "noise_multiplier": 8.0,
+          "dropout_probability": 0.0
+        },
+        "processing": {
+          "vibration_filter": {
+            "order": 2,
+            "lowcut_hz": 5.0,
+            "highcut_hz": 450.0
+          },
+          "fft": {
+            "window": "hann",
+            "remove_mean": true
+          },
+          "features": {
+            "band_split_hz": 180.0,
+            "vibration_rms_floor": 1e-12
+          }
+        },
+        "fusion": {
+          "base_weights": {
+            "vibration": 0.5,
+            "current": 0.3,
+            "temperature": 0.2
+          },
+          "anomaly_ranges": {
+            "vib_rms": [
+              0.1,
+              0.4
+            ],
+            "high_band_energy": [
+              0.001,
+              0.04
+            ],
+            "current_rms": [
+              1.25,
+              1.8
+            ],
+            "temperature": [
+              35.0,
+              50.0
+            ],
+            "temperature_slope": [
+              0.002,
+              0.025
+            ]
+          },
+          "reliability": {
+            "vibration_noise_band_hz": [
+              80.0,
+              160.0
+            ],
+            "vibration_noise_limit": 0.07,
+            "current_noise_limit_a": 0.08,
+            "temperature_rate_limit_c_per_second": 0.05,
+            "vibration_valid_range": [
+              -10.0,
+              10.0
+            ],
+            "current_valid_range_a": [
+              -10.0,
+              10.0
+            ],
+            "temperature_valid_range_c": [
+              -40.0,
+              150.0
+            ]
+          }
+        },
+        "risk": {
+          "low_health_min": 70.0,
+          "medium_health_min": 40.0
+        },
+        "rul": {
+          "history_samples": 15,
+          "failure_health": 20.0
+        },
+        "model": {
+          "n_estimators": 30,
+          "max_depth": 6,
+          "min_samples_leaf": 2,
+          "random_state": 42
+        }
+      },
+      "source": {
+        "directory": "/Users/harris/Documents/EmbeddedSystemDesign/edge-ai-actuator/data/raw/default",
+        "manifest_sha256": "f5a597fd54bd80cacef45973639a0a26e9d746e9019924c84608f3ea41c4126f",
+        "manifest": {
+          "format_version": 1,
+          "config": {
+            "simulation": {
+              "seed": 42,
+              "runs_per_condition": 12,
+              "cycles_per_run": 100,
+              "sample_rate_hz": 1000,
+              "window_seconds": 1.0,
+              "cycle_interval_seconds": 60.0,
+              "severity_exponent": 1.0
+            },
+            "signals": {
+              "shaft_frequency_hz": 30.0,
+              "shaft_variation_hz": 2.0,
+              "load_range": [
+                0.8,
+                1.2
+              ],
+              "ambient_c_range": [
+                22.0,
+                30.0
+              ],
+              "baseline_scale_range": [
+                0.85,
+                1.15
+              ],
+              "noise_scale_range": [
+                0.8,
+                1.3
+              ],
+              "vibration_fundamental": 0.12,
+              "vibration_second_harmonic": 0.02,
+              "vibration_noise_std": 0.035,
+              "current_baseline_a": 1.2,
+              "current_ripple_a": 0.08,
+              "current_noise_std_a": 0.04,
+              "temperature_noise_std_c": 0.15,
+              "temperature_rise_c": 8.0,
+              "thermal_time_constant_seconds": 240.0,
+              "bearing_highpass_hz": 180.0,
+              "bearing_resonance_hz": 320.0,
+              "impact_decay_seconds": 0.008,
+              "impact_rate_hz": 20.0
+            },
+            "faults": {
+              "healthy": {
+                "fundamental_gain": 0.0,
+                "harmonic_gain": 0.0,
+                "broadband_gain": 0.0,
+                "impact_gain": 0.0,
+                "current_gain_a": 0.0,
+                "temperature_gain_c": 0.0
+              },
+              "bearing_wear": {
+                "fundamental_gain": 0.04,
+                "harmonic_gain": 0.02,
+                "broadband_gain": 0.22,
+                "impact_gain": 0.7,
+                "current_gain_a": 0.35,
+                "temperature_gain_c": 13.0
+              },
+              "imbalance": {
+                "fundamental_gain": 0.45,
+                "harmonic_gain": 0.03,
+                "broadband_gain": 0.0,
+                "impact_gain": 0.0,
+                "current_gain_a": 0.24,
+                "temperature_gain_c": 7.0
+              },
+              "misalignment": {
+                "fundamental_gain": 0.13,
+                "harmonic_gain": 0.38,
+                "broadband_gain": 0.0,
+                "impact_gain": 0.0,
+                "current_gain_a": 0.4,
+                "temperature_gain_c": 10.0
+              }
+            },
+            "corruption": {
+              "noise_probability": 0.0,
+              "noise_multiplier": 8.0,
+              "dropout_probability": 0.0
+            },
+            "processing": {
+              "vibration_filter": {
+                "order": 2,
+                "lowcut_hz": 5.0,
+                "highcut_hz": 450.0
+              },
+              "fft": {
+                "window": "hann",
+                "remove_mean": true
+              },
+              "features": {
+                "band_split_hz": 180.0,
+                "vibration_rms_floor": 1e-12
+              }
+            },
+            "fusion": {
+              "base_weights": {
+                "vibration": 0.5,
+                "current": 0.3,
+                "temperature": 0.2
+              },
+              "anomaly_ranges": {
+                "vib_rms": [
+                  0.1,
+                  0.4
+                ],
+                "high_band_energy": [
+                  0.001,
+                  0.04
+                ],
+                "current_rms": [
+                  1.25,
+                  1.8
+                ],
+                "temperature": [
+                  35.0,
+                  50.0
+                ],
+                "temperature_slope": [
+                  0.002,
+                  0.025
+                ]
+              },
+              "reliability": {
+                "vibration_noise_band_hz": [
+                  80.0,
+                  160.0
+                ],
+                "vibration_noise_limit": 0.07,
+                "current_noise_limit_a": 0.08,
+                "temperature_rate_limit_c_per_second": 0.05,
+                "vibration_valid_range": [
+                  -10.0,
+                  10.0
+                ],
+                "current_valid_range_a": [
+                  -10.0,
+                  10.0
+                ],
+                "temperature_valid_range_c": [
+                  -40.0,
+                  150.0
+                ]
+              }
+            },
+            "risk": {
+              "low_health_min": 70.0,
+              "medium_health_min": 40.0
+            },
+            "rul": {
+              "history_samples": 15,
+              "failure_health": 20.0
+            },
+            "model": {
+              "n_estimators": 30,
+              "max_depth": 6,
+              "min_samples_leaf": 2,
+              "random_state": 42
+            }
+          },
+          "units": {
+            "vibration": "arbitrary amplitude",
+            "current": "A",
+            "temperature": "degC",
+            "elapsed_seconds": "s",
+            "cycle": "cycle"
+          },
+          "sensor_arrays": [
+            "vibration",
+            "current",
+            "temperature"
+          ],
+          "annotation_arrays": [
+            "cycle",
+            "elapsed_seconds",
+            "severity"
+          ],
+          "runs": [
+            {
+              "run_id": "healthy_000",
+              "fault": "healthy",
+              "seed": 16138347438539916964,
+              "archive": "healthy_000.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.728361847060697,
+                "load": 1.0679250065307997,
+                "ambient_c": 27.463419048359775,
+                "baseline_scale": 1.013080936428553,
+                "noise_scale": 1.0994598513831149,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_001",
+              "fault": "healthy",
+              "seed": 134183728835869882,
+              "archive": "healthy_001.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.652036466644407,
+                "load": 0.9176557279229918,
+                "ambient_c": 22.493787288050175,
+                "baseline_scale": 1.12167161381782,
+                "noise_scale": 1.2326168752034103,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_002",
+              "fault": "healthy",
+              "seed": 11601846009883706861,
+              "archive": "healthy_002.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.0869256511869,
+                "load": 1.0124093773032938,
+                "ambient_c": 23.9666881609127,
+                "baseline_scale": 1.0105026562694734,
+                "noise_scale": 0.9930649662723268,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_003",
+              "fault": "healthy",
+              "seed": 3747978530954135749,
+              "archive": "healthy_003.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.10609955401742,
+                "load": 1.1709718378393177,
+                "ambient_c": 28.54194606871929,
+                "baseline_scale": 0.9298885456213206,
+                "noise_scale": 1.157316446626295,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_004",
+              "fault": "healthy",
+              "seed": 9900477637622965334,
+              "archive": "healthy_004.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.77377588246303,
+                "load": 0.9048419984063384,
+                "ambient_c": 24.824226260996824,
+                "baseline_scale": 1.0363127634691967,
+                "noise_scale": 0.9663885540103163,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_005",
+              "fault": "healthy",
+              "seed": 661281422688282993,
+              "archive": "healthy_005.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.193329335586014,
+                "load": 1.1717272666345004,
+                "ambient_c": 28.746005031488785,
+                "baseline_scale": 1.0800121486376415,
+                "noise_scale": 0.9912532518006331,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_006",
+              "fault": "healthy",
+              "seed": 3011106312394044631,
+              "archive": "healthy_006.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.11911374280062,
+                "load": 0.9437823829456293,
+                "ambient_c": 27.823245538586765,
+                "baseline_scale": 1.1180920446715639,
+                "noise_scale": 0.9629245123428127,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_007",
+              "fault": "healthy",
+              "seed": 16176970332176372554,
+              "archive": "healthy_007.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.281165171463076,
+                "load": 1.1920805696684498,
+                "ambient_c": 23.21909767849781,
+                "baseline_scale": 1.0234355134591655,
+                "noise_scale": 0.9618092791879417,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_008",
+              "fault": "healthy",
+              "seed": 165503670820534583,
+              "archive": "healthy_008.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.25546028440842,
+                "load": 1.0919653753184548,
+                "ambient_c": 26.708003419635777,
+                "baseline_scale": 1.0080855483374356,
+                "noise_scale": 0.8964241717032577,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_009",
+              "fault": "healthy",
+              "seed": 6134032994440706937,
+              "archive": "healthy_009.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.181769594311742,
+                "load": 0.8947218245170205,
+                "ambient_c": 27.579941866857652,
+                "baseline_scale": 1.1437766566491259,
+                "noise_scale": 1.0249018869782625,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_010",
+              "fault": "healthy",
+              "seed": 8557154790156791364,
+              "archive": "healthy_010.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.408012590233945,
+                "load": 1.0873873298170615,
+                "ambient_c": 25.00903005150063,
+                "baseline_scale": 1.0758933716382963,
+                "noise_scale": 0.9388634348302206,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "healthy_011",
+              "fault": "healthy",
+              "seed": 15761794694688799660,
+              "archive": "healthy_011.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.78962755761313,
+                "load": 0.8789143146486504,
+                "ambient_c": 26.441665722339653,
+                "baseline_scale": 0.9035144763088765,
+                "noise_scale": 0.9154995056014905,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_000",
+              "fault": "bearing_wear",
+              "seed": 6904272788004776631,
+              "archive": "bearing_wear_000.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.50103159100852,
+                "load": 0.9107211546075001,
+                "ambient_c": 29.040932466712572,
+                "baseline_scale": 1.0454679271621075,
+                "noise_scale": 1.1509401274474422,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_001",
+              "fault": "bearing_wear",
+              "seed": 15366845319173785212,
+              "archive": "bearing_wear_001.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.21472090192644,
+                "load": 1.0400706769863106,
+                "ambient_c": 23.260080351073547,
+                "baseline_scale": 0.9270406113198931,
+                "noise_scale": 0.8640341403512248,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_002",
+              "fault": "bearing_wear",
+              "seed": 3944094060050347669,
+              "archive": "bearing_wear_002.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.085244520647215,
+                "load": 0.9353152997415436,
+                "ambient_c": 26.101639927660187,
+                "baseline_scale": 1.0550262148185585,
+                "noise_scale": 0.9442242129249601,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_003",
+              "fault": "bearing_wear",
+              "seed": 4910985839736976611,
+              "archive": "bearing_wear_003.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.361541604144158,
+                "load": 1.194200863512574,
+                "ambient_c": 25.054896337331225,
+                "baseline_scale": 1.0858004782587984,
+                "noise_scale": 1.1706752711238544,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_004",
+              "fault": "bearing_wear",
+              "seed": 7382187975121682178,
+              "archive": "bearing_wear_004.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.558385314408525,
+                "load": 1.0249151051819114,
+                "ambient_c": 25.783684749005566,
+                "baseline_scale": 0.9890690618840993,
+                "noise_scale": 1.0914863044994836,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_005",
+              "fault": "bearing_wear",
+              "seed": 14914064762432281306,
+              "archive": "bearing_wear_005.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.19973618341357,
+                "load": 0.8236556457388078,
+                "ambient_c": 27.736159528800513,
+                "baseline_scale": 1.1335958874301215,
+                "noise_scale": 1.0384416422491671,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_006",
+              "fault": "bearing_wear",
+              "seed": 887972120279483394,
+              "archive": "bearing_wear_006.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.228684246812318,
+                "load": 0.9985206341949107,
+                "ambient_c": 26.3822476127472,
+                "baseline_scale": 1.0824087248455334,
+                "noise_scale": 1.1676977867219414,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_007",
+              "fault": "bearing_wear",
+              "seed": 17249871241661817592,
+              "archive": "bearing_wear_007.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.108601092052602,
+                "load": 1.0476216181548916,
+                "ambient_c": 29.592215486736812,
+                "baseline_scale": 0.9429157565879953,
+                "noise_scale": 1.2234972867937646,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_008",
+              "fault": "bearing_wear",
+              "seed": 6639346594566526656,
+              "archive": "bearing_wear_008.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.196147897821966,
+                "load": 0.891353358407275,
+                "ambient_c": 27.83529492336063,
+                "baseline_scale": 0.8853337111177227,
+                "noise_scale": 0.8434004047837662,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_009",
+              "fault": "bearing_wear",
+              "seed": 14479908252768734644,
+              "archive": "bearing_wear_009.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.484200794432624,
+                "load": 1.1621950586227743,
+                "ambient_c": 22.41603613326111,
+                "baseline_scale": 1.0798964647369862,
+                "noise_scale": 0.9731972840208659,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_010",
+              "fault": "bearing_wear",
+              "seed": 8332385848961909500,
+              "archive": "bearing_wear_010.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.44185585359823,
+                "load": 1.1666063206782586,
+                "ambient_c": 23.187868260798524,
+                "baseline_scale": 0.9430450643401532,
+                "noise_scale": 1.0908953506343588,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "bearing_wear_011",
+              "fault": "bearing_wear",
+              "seed": 11544385897665067792,
+              "archive": "bearing_wear_011.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.21619454799758,
+                "load": 0.8414806547161714,
+                "ambient_c": 27.429759787189575,
+                "baseline_scale": 1.1364817013664836,
+                "noise_scale": 1.295165111546893,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_000",
+              "fault": "imbalance",
+              "seed": 16483755130181817399,
+              "archive": "imbalance_000.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.41764301685513,
+                "load": 1.0707610685473634,
+                "ambient_c": 23.93908525583003,
+                "baseline_scale": 1.1104585019210935,
+                "noise_scale": 0.8194357492577078,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_001",
+              "fault": "imbalance",
+              "seed": 10320830462067393971,
+              "archive": "imbalance_001.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.703108290115257,
+                "load": 0.9673232667480995,
+                "ambient_c": 22.252262227510077,
+                "baseline_scale": 1.029172760428553,
+                "noise_scale": 1.0076328577811409,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_002",
+              "fault": "imbalance",
+              "seed": 10564583945368948482,
+              "archive": "imbalance_002.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.077992580081208,
+                "load": 1.0466045795714787,
+                "ambient_c": 27.401117331051136,
+                "baseline_scale": 1.136118738497411,
+                "noise_scale": 1.24356476843472,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_003",
+              "fault": "imbalance",
+              "seed": 14727834586995636575,
+              "archive": "imbalance_003.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.705764632136436,
+                "load": 0.9310023866046194,
+                "ambient_c": 24.81400126456385,
+                "baseline_scale": 1.0550904105336805,
+                "noise_scale": 1.1528702184120998,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_004",
+              "fault": "imbalance",
+              "seed": 1361557078846039686,
+              "archive": "imbalance_004.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.093310416950132,
+                "load": 1.0050290443322085,
+                "ambient_c": 29.850323893659862,
+                "baseline_scale": 1.0011903240488458,
+                "noise_scale": 1.0869560138856862,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_005",
+              "fault": "imbalance",
+              "seed": 11485569215656238371,
+              "archive": "imbalance_005.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.20094612177119,
+                "load": 1.1590207117622036,
+                "ambient_c": 28.924886143566425,
+                "baseline_scale": 0.8912952390509783,
+                "noise_scale": 1.0941108126651744,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_006",
+              "fault": "imbalance",
+              "seed": 13727499832938359109,
+              "archive": "imbalance_006.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.09278325672559,
+                "load": 1.121534959314383,
+                "ambient_c": 22.585584241927,
+                "baseline_scale": 1.0172183499775023,
+                "noise_scale": 1.0434932939385613,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_007",
+              "fault": "imbalance",
+              "seed": 5755519714733469488,
+              "archive": "imbalance_007.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.36417890779724,
+                "load": 1.098846557165531,
+                "ambient_c": 28.947118109782927,
+                "baseline_scale": 0.9458367696711988,
+                "noise_scale": 1.2093604812180512,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_008",
+              "fault": "imbalance",
+              "seed": 12121078070112635355,
+              "archive": "imbalance_008.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.666206649734374,
+                "load": 1.0677919820829118,
+                "ambient_c": 24.91141112328752,
+                "baseline_scale": 1.0510241368079927,
+                "noise_scale": 1.1644297439117013,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_009",
+              "fault": "imbalance",
+              "seed": 10214120191105317125,
+              "archive": "imbalance_009.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.842601372953098,
+                "load": 1.1898812161467303,
+                "ambient_c": 22.457528382766775,
+                "baseline_scale": 1.1095147840007988,
+                "noise_scale": 1.2229319833474355,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_010",
+              "fault": "imbalance",
+              "seed": 6374636865934056671,
+              "archive": "imbalance_010.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.36921839830791,
+                "load": 1.1529848734957777,
+                "ambient_c": 23.370525897152692,
+                "baseline_scale": 1.128238654991049,
+                "noise_scale": 0.9117965609368757,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "imbalance_011",
+              "fault": "imbalance",
+              "seed": 12291399318600491330,
+              "archive": "imbalance_011.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.74505814072616,
+                "load": 1.1699578692051256,
+                "ambient_c": 23.02937057335734,
+                "baseline_scale": 0.8836826517700977,
+                "noise_scale": 1.26143938844061,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_000",
+              "fault": "misalignment",
+              "seed": 16758790526315136135,
+              "archive": "misalignment_000.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.32594795705465,
+                "load": 0.9485769132574875,
+                "ambient_c": 23.02016448431353,
+                "baseline_scale": 0.9256240455704511,
+                "noise_scale": 1.2660500552811325,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_001",
+              "fault": "misalignment",
+              "seed": 9661225989050969177,
+              "archive": "misalignment_001.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.588471482584065,
+                "load": 1.180655094429818,
+                "ambient_c": 26.920403487397504,
+                "baseline_scale": 0.9363635642222213,
+                "noise_scale": 1.191638523627901,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_002",
+              "fault": "misalignment",
+              "seed": 4120423217232278781,
+              "archive": "misalignment_002.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.263477951604848,
+                "load": 0.8140534070770944,
+                "ambient_c": 22.314556789566787,
+                "baseline_scale": 1.0872640755593739,
+                "noise_scale": 0.9434854843912389,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_003",
+              "fault": "misalignment",
+              "seed": 15743747290321209665,
+              "archive": "misalignment_003.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.409975180791058,
+                "load": 0.9031553518859521,
+                "ambient_c": 28.35861373165904,
+                "baseline_scale": 0.955344668493903,
+                "noise_scale": 1.2948455112881598,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_004",
+              "fault": "misalignment",
+              "seed": 1612484353003588041,
+              "archive": "misalignment_004.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.88409851054199,
+                "load": 0.8666290199513009,
+                "ambient_c": 26.84842894981396,
+                "baseline_scale": 0.9385280124694838,
+                "noise_scale": 1.2811600386013098,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_005",
+              "fault": "misalignment",
+              "seed": 969220194277378542,
+              "archive": "misalignment_005.npz",
+              "metadata": {
+                "shaft_frequency_hz": 29.967802741107754,
+                "load": 1.1944668092358404,
+                "ambient_c": 28.035290600663416,
+                "baseline_scale": 0.9674405755240005,
+                "noise_scale": 0.9059394302539218,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_006",
+              "fault": "misalignment",
+              "seed": 2025229744828249246,
+              "archive": "misalignment_006.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.297354234071662,
+                "load": 1.1223624324866734,
+                "ambient_c": 28.0437144128722,
+                "baseline_scale": 0.8826220052727219,
+                "noise_scale": 0.9323189881964005,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_007",
+              "fault": "misalignment",
+              "seed": 7146834657017478863,
+              "archive": "misalignment_007.npz",
+              "metadata": {
+                "shaft_frequency_hz": 28.314615013564953,
+                "load": 1.1440382278661632,
+                "ambient_c": 24.77124567722035,
+                "baseline_scale": 1.085374352365815,
+                "noise_scale": 0.8505086209448367,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_008",
+              "fault": "misalignment",
+              "seed": 14304658353005650596,
+              "archive": "misalignment_008.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.388878232163435,
+                "load": 1.0418777439498481,
+                "ambient_c": 22.14473649909506,
+                "baseline_scale": 0.9286319161199218,
+                "noise_scale": 1.2189558086358478,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_009",
+              "fault": "misalignment",
+              "seed": 5783215543118420333,
+              "archive": "misalignment_009.npz",
+              "metadata": {
+                "shaft_frequency_hz": 31.32327398982941,
+                "load": 0.9087554957710859,
+                "ambient_c": 25.26912311785779,
+                "baseline_scale": 1.0986162235818087,
+                "noise_scale": 0.8236541134643647,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_010",
+              "fault": "misalignment",
+              "seed": 15210085865689617203,
+              "archive": "misalignment_010.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.60242439224317,
+                "load": 0.8212382855051037,
+                "ambient_c": 22.023991364786443,
+                "baseline_scale": 1.024256845796582,
+                "noise_scale": 1.2156669723118265,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            },
+            {
+              "run_id": "misalignment_011",
+              "fault": "misalignment",
+              "seed": 6540254546265347218,
+              "archive": "misalignment_011.npz",
+              "metadata": {
+                "shaft_frequency_hz": 30.407810214882677,
+                "load": 1.171672782166141,
+                "ambient_c": 28.7343424250349,
+                "baseline_scale": 0.9457455562620151,
+                "noise_scale": 0.9227080580424241,
+                "corruption": {
+                  "vibration": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "current": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  },
+                  "temperature": {
+                    "noisy_cycles": [],
+                    "dropout_cycles": []
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "versions": {
+        "python": "3.12.4",
+        "numpy": "2.5.2",
+        "scipy": "1.18.1",
+        "PyYAML": "6.0.3"
+      },
+      "runs": [
+        {
+          "run_id": "healthy_000",
+          "fault": "healthy",
+          "seed": 16138347438539916964,
+          "archive": "healthy_000.npz",
+          "sha256": "41dcb0afc800019eed79f1c6e4ae016d1c083e2968a9ac75a5af24615dd8b3a9",
+          "row_start": 0,
+          "row_stop": 100,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_001",
+          "fault": "healthy",
+          "seed": 134183728835869882,
+          "archive": "healthy_001.npz",
+          "sha256": "eac3483f198b63e9e0786898fae64c436ddead67f55ca0acf7e3d933d331c25b",
+          "row_start": 100,
+          "row_stop": 200,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_002",
+          "fault": "healthy",
+          "seed": 11601846009883706861,
+          "archive": "healthy_002.npz",
+          "sha256": "f6563e8b18c017276a1991332492d7ed1227ca5c2a6e134654a3f24f9358e370",
+          "row_start": 200,
+          "row_stop": 300,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_003",
+          "fault": "healthy",
+          "seed": 3747978530954135749,
+          "archive": "healthy_003.npz",
+          "sha256": "0196227ac0a45ecf395710fd1c7ef98c9991ee8b48b7d8a775ddcebad9b3d672",
+          "row_start": 300,
+          "row_stop": 400,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_004",
+          "fault": "healthy",
+          "seed": 9900477637622965334,
+          "archive": "healthy_004.npz",
+          "sha256": "443ef3017060a0270317e178b30bb4e506b88b847d10cb2cc5b895309bb4f74d",
+          "row_start": 400,
+          "row_stop": 500,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_005",
+          "fault": "healthy",
+          "seed": 661281422688282993,
+          "archive": "healthy_005.npz",
+          "sha256": "e13e35dcb528d42d6dad16d0556a1ed0d6cec3237fb8d478796b290360c3fab8",
+          "row_start": 500,
+          "row_stop": 600,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_006",
+          "fault": "healthy",
+          "seed": 3011106312394044631,
+          "archive": "healthy_006.npz",
+          "sha256": "24716e8cfdac7168cdbbe826348e754b2a3836eafa2a37041988faa778b2d1c5",
+          "row_start": 600,
+          "row_stop": 700,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_007",
+          "fault": "healthy",
+          "seed": 16176970332176372554,
+          "archive": "healthy_007.npz",
+          "sha256": "d7668ea95564686fe0b869d7552820d74eda028e76ba57b938bf91fd811a7d1a",
+          "row_start": 700,
+          "row_stop": 800,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_008",
+          "fault": "healthy",
+          "seed": 165503670820534583,
+          "archive": "healthy_008.npz",
+          "sha256": "43e9c10579f69eb1105e72bc4f2c1d7122e3604ec91c242fa6a2493f7310e312",
+          "row_start": 800,
+          "row_stop": 900,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_009",
+          "fault": "healthy",
+          "seed": 6134032994440706937,
+          "archive": "healthy_009.npz",
+          "sha256": "ea0aef3196da75c19c0af5331a221598e689ea9a7f9a1818b1a6691f4115a3cf",
+          "row_start": 900,
+          "row_stop": 1000,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_010",
+          "fault": "healthy",
+          "seed": 8557154790156791364,
+          "archive": "healthy_010.npz",
+          "sha256": "eedac045030caf029575c68ff0c136c41baeae0d6211635ad255231eba32452e",
+          "row_start": 1000,
+          "row_stop": 1100,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "healthy_011",
+          "fault": "healthy",
+          "seed": 15761794694688799660,
+          "archive": "healthy_011.npz",
+          "sha256": "8ccb8827fc069fe7dc03e445a905c6d52c2962b32ebf389aae54f9cce2815a4c",
+          "row_start": 1100,
+          "row_stop": 1200,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_000",
+          "fault": "bearing_wear",
+          "seed": 6904272788004776631,
+          "archive": "bearing_wear_000.npz",
+          "sha256": "21df0f5c9a4f7636bcf7f6cd4a352488b7f36bc5cf56d8f09b98e423352dccf2",
+          "row_start": 1200,
+          "row_stop": 1300,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_001",
+          "fault": "bearing_wear",
+          "seed": 15366845319173785212,
+          "archive": "bearing_wear_001.npz",
+          "sha256": "2bc35358e506c157ee55bda00be4a555e47181f6fbc9a9940b0fc0f359bcdd96",
+          "row_start": 1300,
+          "row_stop": 1400,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_002",
+          "fault": "bearing_wear",
+          "seed": 3944094060050347669,
+          "archive": "bearing_wear_002.npz",
+          "sha256": "0068017f682e1003c7e856363488539ed6b2fabbd1a96bc9b615fb1859eb28f0",
+          "row_start": 1400,
+          "row_stop": 1500,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_003",
+          "fault": "bearing_wear",
+          "seed": 4910985839736976611,
+          "archive": "bearing_wear_003.npz",
+          "sha256": "272ca4623f506f5621e59186b94626be578737dc7c2b712f839b6065c99b8e62",
+          "row_start": 1500,
+          "row_stop": 1600,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_004",
+          "fault": "bearing_wear",
+          "seed": 7382187975121682178,
+          "archive": "bearing_wear_004.npz",
+          "sha256": "24e430dfe0809c26cc3fb8e5d364a880613ff638db9efe2c15d7a70b487ecd87",
+          "row_start": 1600,
+          "row_stop": 1700,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_005",
+          "fault": "bearing_wear",
+          "seed": 14914064762432281306,
+          "archive": "bearing_wear_005.npz",
+          "sha256": "5f94eab2472e354342a37904f7b3a8131ac62cc35a7914f908594a158d5f49de",
+          "row_start": 1700,
+          "row_stop": 1800,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_006",
+          "fault": "bearing_wear",
+          "seed": 887972120279483394,
+          "archive": "bearing_wear_006.npz",
+          "sha256": "ad9bdc41ee277bd920c4adbadb102368ae3e25cb04a62eed0b32d46bf1b8fa98",
+          "row_start": 1800,
+          "row_stop": 1900,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_007",
+          "fault": "bearing_wear",
+          "seed": 17249871241661817592,
+          "archive": "bearing_wear_007.npz",
+          "sha256": "c50c1cd8e47fb0e56491ff53e2eaa94102cd35028ec5dc92a35c9f389a454ed9",
+          "row_start": 1900,
+          "row_stop": 2000,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_008",
+          "fault": "bearing_wear",
+          "seed": 6639346594566526656,
+          "archive": "bearing_wear_008.npz",
+          "sha256": "4eab721d487c77613602d0226dafaf552b007fa2ddfebb713da82f6ba4609c0f",
+          "row_start": 2000,
+          "row_stop": 2100,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_009",
+          "fault": "bearing_wear",
+          "seed": 14479908252768734644,
+          "archive": "bearing_wear_009.npz",
+          "sha256": "84cdf7b49e6d29540da5cb3bdfdb2b6f786bb4147087de725cdc2b363cb92d1b",
+          "row_start": 2100,
+          "row_stop": 2200,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_010",
+          "fault": "bearing_wear",
+          "seed": 8332385848961909500,
+          "archive": "bearing_wear_010.npz",
+          "sha256": "291855dbf0e7b1437026948054c0ff47c97338dbdecf143a58da777ea246cfbd",
+          "row_start": 2200,
+          "row_stop": 2300,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "bearing_wear_011",
+          "fault": "bearing_wear",
+          "seed": 11544385897665067792,
+          "archive": "bearing_wear_011.npz",
+          "sha256": "b5f30202fce36919614feff6327cf716da6bd58c1f82ad003a003b015a4697ab",
+          "row_start": 2300,
+          "row_stop": 2400,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_000",
+          "fault": "imbalance",
+          "seed": 16483755130181817399,
+          "archive": "imbalance_000.npz",
+          "sha256": "163cc7aa160b72712100fe2337b4432566c2ef4827674b48acec392dbb81c611",
+          "row_start": 2400,
+          "row_stop": 2500,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_001",
+          "fault": "imbalance",
+          "seed": 10320830462067393971,
+          "archive": "imbalance_001.npz",
+          "sha256": "3bb225687f00d3354de18b730ce27811b8b5764d627977e7372c1831e2c0f49e",
+          "row_start": 2500,
+          "row_stop": 2600,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_002",
+          "fault": "imbalance",
+          "seed": 10564583945368948482,
+          "archive": "imbalance_002.npz",
+          "sha256": "ceafe78af08720c3a88331f1f7d1b10ece0f6497cc6c3bac08c3208c1f04f13f",
+          "row_start": 2600,
+          "row_stop": 2700,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_003",
+          "fault": "imbalance",
+          "seed": 14727834586995636575,
+          "archive": "imbalance_003.npz",
+          "sha256": "28d204a2f1448903f4a33d59731ef5cc8de71930c25f775d464dc1d0f39817b6",
+          "row_start": 2700,
+          "row_stop": 2800,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_004",
+          "fault": "imbalance",
+          "seed": 1361557078846039686,
+          "archive": "imbalance_004.npz",
+          "sha256": "240a29e80d2455c5c6066a5b05b812eeef8f52b0ed57477cecec99fb6e8f7b02",
+          "row_start": 2800,
+          "row_stop": 2900,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_005",
+          "fault": "imbalance",
+          "seed": 11485569215656238371,
+          "archive": "imbalance_005.npz",
+          "sha256": "49353710f8c1257fd6eae7d248c7672b04de43ffc5053a069b3e840fe458c744",
+          "row_start": 2900,
+          "row_stop": 3000,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_006",
+          "fault": "imbalance",
+          "seed": 13727499832938359109,
+          "archive": "imbalance_006.npz",
+          "sha256": "f50b40541b6ebe01319413432ad89c5265d1c4be0254dea3a7ee18095c332f58",
+          "row_start": 3000,
+          "row_stop": 3100,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_007",
+          "fault": "imbalance",
+          "seed": 5755519714733469488,
+          "archive": "imbalance_007.npz",
+          "sha256": "d09c16aec4df39fa73a474b810861e8216d085d5ab17c73939423602a734fca4",
+          "row_start": 3100,
+          "row_stop": 3200,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_008",
+          "fault": "imbalance",
+          "seed": 12121078070112635355,
+          "archive": "imbalance_008.npz",
+          "sha256": "611d613b348e11d33449f7161cf739ace16d9abeb9d8d3b323a4d127aca40bad",
+          "row_start": 3200,
+          "row_stop": 3300,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_009",
+          "fault": "imbalance",
+          "seed": 10214120191105317125,
+          "archive": "imbalance_009.npz",
+          "sha256": "a725dbda957a61f2d268dffc75ea2870d727d45abc086ae080c0d8f62b954c75",
+          "row_start": 3300,
+          "row_stop": 3400,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_010",
+          "fault": "imbalance",
+          "seed": 6374636865934056671,
+          "archive": "imbalance_010.npz",
+          "sha256": "9eb28526fc816ad2274e80387913b8da41c0c3c33701910d09f760a0f749a79b",
+          "row_start": 3400,
+          "row_stop": 3500,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "imbalance_011",
+          "fault": "imbalance",
+          "seed": 12291399318600491330,
+          "archive": "imbalance_011.npz",
+          "sha256": "4b86e5107edea0c863147766a5b12ed7976fef98d88151217e08cc94835315e2",
+          "row_start": 3500,
+          "row_stop": 3600,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_000",
+          "fault": "misalignment",
+          "seed": 16758790526315136135,
+          "archive": "misalignment_000.npz",
+          "sha256": "3b7e432e5561c7d37ad0dac58d27b9c28e789824970109fc4afa639e51a1a37f",
+          "row_start": 3600,
+          "row_stop": 3700,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_001",
+          "fault": "misalignment",
+          "seed": 9661225989050969177,
+          "archive": "misalignment_001.npz",
+          "sha256": "ab5faeb0946feca5571b9d39740794c3920e16d0ecde3171fa3d0b6581dd3632",
+          "row_start": 3700,
+          "row_stop": 3800,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_002",
+          "fault": "misalignment",
+          "seed": 4120423217232278781,
+          "archive": "misalignment_002.npz",
+          "sha256": "7ff70ed8db7d8c61a5557672d7b470056a7d6b67ff0f2aaf67b6e661885644cc",
+          "row_start": 3800,
+          "row_stop": 3900,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_003",
+          "fault": "misalignment",
+          "seed": 15743747290321209665,
+          "archive": "misalignment_003.npz",
+          "sha256": "df28cfd5f5f5047ebd5645ee2fc3bb053b3fff9bc7406cb4d8091d391be3a9df",
+          "row_start": 3900,
+          "row_stop": 4000,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_004",
+          "fault": "misalignment",
+          "seed": 1612484353003588041,
+          "archive": "misalignment_004.npz",
+          "sha256": "3074d30829a87e24358c2a2588a929468fff8acff10ba10f37660c1127b1edf2",
+          "row_start": 4000,
+          "row_stop": 4100,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_005",
+          "fault": "misalignment",
+          "seed": 969220194277378542,
+          "archive": "misalignment_005.npz",
+          "sha256": "a53f5c875d63f0c0f54365b135297d038d272bb5de7b106a14b5ba7b652d7840",
+          "row_start": 4100,
+          "row_stop": 4200,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_006",
+          "fault": "misalignment",
+          "seed": 2025229744828249246,
+          "archive": "misalignment_006.npz",
+          "sha256": "71c86e352bccc4085748db656666e7b1cbef824ba88e3aca97fc878533eb2c27",
+          "row_start": 4200,
+          "row_stop": 4300,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_007",
+          "fault": "misalignment",
+          "seed": 7146834657017478863,
+          "archive": "misalignment_007.npz",
+          "sha256": "67ca5d529c31774d78ec70778737a5326ee2df540f6aba0d0949361071b53066",
+          "row_start": 4300,
+          "row_stop": 4400,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_008",
+          "fault": "misalignment",
+          "seed": 14304658353005650596,
+          "archive": "misalignment_008.npz",
+          "sha256": "7375d6c334709ccbd7b39f830fcc92745ffb1f421b244335b8650a301e302b72",
+          "row_start": 4400,
+          "row_stop": 4500,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_009",
+          "fault": "misalignment",
+          "seed": 5783215543118420333,
+          "archive": "misalignment_009.npz",
+          "sha256": "938cbc2b4230d81120dd8b2dde295001556fe748f8efcdebbdfa998c2efcdb57",
+          "row_start": 4500,
+          "row_stop": 4600,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_010",
+          "fault": "misalignment",
+          "seed": 15210085865689617203,
+          "archive": "misalignment_010.npz",
+          "sha256": "d2368381d89fcb4a47608b580beaf14980271b807084d7d04a80fa651be0a2cf",
+          "row_start": 4600,
+          "row_stop": 4700,
+          "classification_ready_rows": 100
+        },
+        {
+          "run_id": "misalignment_011",
+          "fault": "misalignment",
+          "seed": 6540254546265347218,
+          "archive": "misalignment_011.npz",
+          "sha256": "620e8b18aba65bc18d61bac354e2b8e25839c08066f90a2e4f0b00f9c8980b5a",
+          "row_start": 4700,
+          "row_stop": 4800,
+          "classification_ready_rows": 100
+        }
+      ],
+      "row_count": 4800,
+      "classification_ready_rows": 4800,
+      "fusion_available_rows": 4800,
+      "class_counts": {
+        "healthy": {
+          "rows": 1200,
+          "classification_ready_rows": 1200,
+          "runs": 12
+        },
+        "bearing_wear": {
+          "rows": 1200,
+          "classification_ready_rows": 1200,
+          "runs": 12
+        },
+        "imbalance": {
+          "rows": 1200,
+          "classification_ready_rows": 1200,
+          "runs": 12
+        },
+        "misalignment": {
+          "rows": 1200,
+          "classification_ready_rows": 1200,
+          "runs": 12
+        }
+      },
+      "row_policy": "All source cycles retained, including incomplete and zero-severity rows; filter classification_ready explicitly for classifier use.",
+      "split_policy": "No split assigned. Group by run_id before fitting or evaluating any learned transform or model.",
+      "files": {
+        "features.npz": {
+          "sha256": "c989f2b427dbea4b5a9e2ebfada2c5d3e600ba6d5e50609ddbe1a7cc8788476a"
+        },
+        "features.csv": {
+          "sha256": "a400f5518a9430b24c312ae62350a4e6edf0dbfc80546ed441a493ec1d2a3b86"
+        }
+      }
+    }
+  },
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.2",
+    "scikit_learn": "1.9.0",
+    "joblib": "1.6.0"
+  },
+  "evaluation_policy": "Window-level validation and test metrics on classifier_ready rows only; complete runs are disjoint across partitions.",
+  "files": {
+    "model.joblib": {
+      "sha256": "1552f899c7bf08d16d018b0f9ed12511b435947d419bbf3adaffd3e5397fd543"
+    }
+  }
+}

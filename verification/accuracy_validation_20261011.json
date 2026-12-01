@@ -1,0 +1,466 @@
+{
+  "date": "2026-10-11",
+  "scope": "Re-evaluation without fitting; generated data only",
+  "dataset_sha256": "c989f2b427dbea4b5a9e2ebfada2c5d3e600ba6d5e50609ddbe1a7cc8788476a",
+  "models": {
+    "default": {
+      "feature_count": 11,
+      "model_sha256": "1552f899c7bf08d16d018b0f9ed12511b435947d419bbf3adaffd3e5397fd543",
+      "preprocessing": null,
+      "partitions": {
+        "validation": {
+          "row_count": 800,
+          "accuracy": 0.92125,
+          "per_class": {
+            "healthy": {
+              "precision": 0.8695652173913043,
+              "recall": 1.0,
+              "f1": 0.9302325581395349,
+              "support": 200
+            },
+            "bearing_wear": {
+              "precision": 1.0,
+              "recall": 0.905,
+              "f1": 0.9501312335958005,
+              "support": 200
+            },
+            "imbalance": {
+              "precision": 0.9939759036144579,
+              "recall": 0.825,
+              "f1": 0.9016393442622951,
+              "support": 200
+            },
+            "misalignment": {
+              "precision": 0.8565022421524664,
+              "recall": 0.955,
+              "f1": 0.9030732860520094,
+              "support": 200
+            }
+          },
+          "macro_average": {
+            "precision": 0.9300108407895571,
+            "recall": 0.92125,
+            "f1-score": 0.92126910551241
+          },
+          "weighted_average": {
+            "precision": 0.9300108407895571,
+            "recall": 0.92125,
+            "f1-score": 0.9212691055124099
+          },
+          "confusion_matrix": [
+            [
+              200,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              181,
+              1,
+              5
+            ],
+            [
+              8,
+              0,
+              165,
+              27
+            ],
+            [
+              9,
+              0,
+              0,
+              191
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "healthy",
+            "bearing_wear",
+            "imbalance",
+            "misalignment"
+          ],
+          "coverage": {
+            "total_rows": 800,
+            "classifier_ready_rows": 800,
+            "excluded_rows": 0,
+            "run_count": 8
+          }
+        },
+        "test": {
+          "row_count": 800,
+          "accuracy": 0.74,
+          "per_class": {
+            "healthy": {
+              "precision": 0.746268656716418,
+              "recall": 0.5,
+              "f1": 0.5988023952095808,
+              "support": 200
+            },
+            "bearing_wear": {
+              "precision": 1.0,
+              "recall": 0.915,
+              "f1": 0.9556135770234987,
+              "support": 200
+            },
+            "imbalance": {
+              "precision": 0.8038277511961722,
+              "recall": 0.84,
+              "f1": 0.8215158924205379,
+              "support": 200
+            },
+            "misalignment": {
+              "precision": 0.5145985401459854,
+              "recall": 0.705,
+              "f1": 0.5949367088607594,
+              "support": 200
+            }
+          },
+          "macro_average": {
+            "precision": 0.7661737370146438,
+            "recall": 0.74,
+            "f1-score": 0.7427171433785943
+          },
+          "weighted_average": {
+            "precision": 0.7661737370146439,
+            "recall": 0.74,
+            "f1-score": 0.7427171433785942
+          },
+          "confusion_matrix": [
+            [
+              100,
+              0,
+              0,
+              100
+            ],
+            [
+              6,
+              183,
+              1,
+              10
+            ],
+            [
+              9,
+              0,
+              168,
+              23
+            ],
+            [
+              19,
+              0,
+              40,
+              141
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "healthy",
+            "bearing_wear",
+            "imbalance",
+            "misalignment"
+          ],
+          "coverage": {
+            "total_rows": 800,
+            "classifier_ready_rows": 800,
+            "excluded_rows": 0,
+            "run_count": 8
+          }
+        }
+      }
+    },
+    "commissioned": {
+      "feature_count": 19,
+      "model_sha256": "03c761c12cd3f459c95904c8663337056e562c4451a90c5c7aa8780b504aff9b",
+      "preprocessing": {
+        "kind": "healthy_baseline_v1",
+        "denominator_floor": 1e-09,
+        "raw_feature_columns": [
+          "vib_rms",
+          "vib_peak",
+          "crest_factor",
+          "dominant_frequency",
+          "low_band_energy",
+          "high_band_energy",
+          "current_rms",
+          "current_mean",
+          "temperature",
+          "temperature_slope",
+          "fusion_score"
+        ],
+        "reference_policy": "Explicit known-healthy reference per actuator; never infer health from the first arbitrary observation."
+      },
+      "partitions": {
+        "validation": {
+          "row_count": 800,
+          "accuracy": 0.95875,
+          "per_class": {
+            "healthy": {
+              "precision": 0.9656862745098039,
+              "recall": 0.985,
+              "f1": 0.9752475247524752,
+              "support": 200
+            },
+            "bearing_wear": {
+              "precision": 0.9800995024875622,
+              "recall": 0.985,
+              "f1": 0.9825436408977556,
+              "support": 200
+            },
+            "imbalance": {
+              "precision": 0.972972972972973,
+              "recall": 0.9,
+              "f1": 0.935064935064935,
+              "support": 200
+            },
+            "misalignment": {
+              "precision": 0.919047619047619,
+              "recall": 0.965,
+              "f1": 0.9414634146341463,
+              "support": 200
+            }
+          },
+          "macro_average": {
+            "precision": 0.9594515922544895,
+            "recall": 0.95875,
+            "f1-score": 0.958579878837328
+          },
+          "weighted_average": {
+            "precision": 0.9594515922544895,
+            "recall": 0.95875,
+            "f1-score": 0.9585798788373281
+          },
+          "confusion_matrix": [
+            [
+              197,
+              2,
+              1,
+              0
+            ],
+            [
+              3,
+              197,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              180,
+              17
+            ],
+            [
+              2,
+              1,
+              4,
+              193
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "healthy",
+            "bearing_wear",
+            "imbalance",
+            "misalignment"
+          ],
+          "coverage": {
+            "total_rows": 800,
+            "classifier_ready_rows": 800,
+            "excluded_rows": 0,
+            "run_count": 8
+          }
+        },
+        "test": {
+          "row_count": 800,
+          "accuracy": 0.925,
+          "per_class": {
+            "healthy": {
+              "precision": 0.9466019417475728,
+              "recall": 0.975,
+              "f1": 0.9605911330049262,
+              "support": 200
+            },
+            "bearing_wear": {
+              "precision": 0.9642857142857143,
+              "recall": 0.945,
+              "f1": 0.9545454545454546,
+              "support": 200
+            },
+            "imbalance": {
+              "precision": 0.8513513513513513,
+              "recall": 0.945,
+              "f1": 0.8957345971563981,
+              "support": 200
+            },
+            "misalignment": {
+              "precision": 0.9488636363636364,
+              "recall": 0.835,
+              "f1": 0.8882978723404256,
+              "support": 200
+            }
+          },
+          "macro_average": {
+            "precision": 0.9277756609370686,
+            "recall": 0.9249999999999999,
+            "f1-score": 0.9247922642618012
+          },
+          "weighted_average": {
+            "precision": 0.9277756609370686,
+            "recall": 0.925,
+            "f1-score": 0.9247922642618011
+          },
+          "confusion_matrix": [
+            [
+              195,
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              189,
+              5,
+              2
+            ],
+            [
+              4,
+              0,
+              189,
+              7
+            ],
+            [
+              3,
+              2,
+              28,
+              167
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "healthy",
+            "bearing_wear",
+            "imbalance",
+            "misalignment"
+          ],
+          "coverage": {
+            "total_rows": 800,
+            "classifier_ready_rows": 800,
+            "excluded_rows": 0,
+            "run_count": 8
+          }
+        }
+      }
+    }
+  },
+  "additional_simulator_runs": {
+    "seed": 20261012,
+    "runs": 16,
+    "cycles": 1600,
+    "scope": "Additional same-simulator runs; not real-hardware accuracy or an external dataset.",
+    "reference_policy": "Explicit complete zero-severity first window per simulated run.",
+    "labels": [
+      "healthy",
+      "bearing_wear",
+      "imbalance",
+      "misalignment"
+    ],
+    "original": {
+      "model_sha256": "1552f899c7bf08d16d018b0f9ed12511b435947d419bbf3adaffd3e5397fd543",
+      "accuracy": 0.8,
+      "confusion_matrix": [
+        [
+          341,
+          39,
+          0,
+          20
+        ],
+        [
+          21,
+          367,
+          0,
+          12
+        ],
+        [
+          25,
+          34,
+          275,
+          66
+        ],
+        [
+          26,
+          0,
+          77,
+          297
+        ]
+      ],
+      "per_run_accuracy": {
+        "fresh_bearing_wear_0": 0.99,
+        "fresh_bearing_wear_1": 0.87,
+        "fresh_bearing_wear_2": 0.89,
+        "fresh_bearing_wear_3": 0.92,
+        "fresh_healthy_0": 1.0,
+        "fresh_healthy_1": 0.58,
+        "fresh_healthy_2": 1.0,
+        "fresh_healthy_3": 0.83,
+        "fresh_imbalance_0": 0.72,
+        "fresh_imbalance_1": 0.66,
+        "fresh_imbalance_2": 0.79,
+        "fresh_imbalance_3": 0.58,
+        "fresh_misalignment_0": 0.93,
+        "fresh_misalignment_1": 0.68,
+        "fresh_misalignment_2": 0.72,
+        "fresh_misalignment_3": 0.64
+      }
+    },
+    "commissioned": {
+      "model_sha256": "03c761c12cd3f459c95904c8663337056e562c4451a90c5c7aa8780b504aff9b",
+      "accuracy": 0.88,
+      "confusion_matrix": [
+        [
+          392,
+          7,
+          1,
+          0
+        ],
+        [
+          5,
+          387,
+          2,
+          6
+        ],
+        [
+          4,
+          1,
+          265,
+          130
+        ],
+        [
+          8,
+          6,
+          22,
+          364
+        ]
+      ],
+      "per_run_accuracy": {
+        "fresh_bearing_wear_0": 0.99,
+        "fresh_bearing_wear_1": 0.97,
+        "fresh_bearing_wear_2": 0.96,
+        "fresh_bearing_wear_3": 0.95,
+        "fresh_healthy_0": 1.0,
+        "fresh_healthy_1": 0.93,
+        "fresh_healthy_2": 1.0,
+        "fresh_healthy_3": 0.99,
+        "fresh_imbalance_0": 0.65,
+        "fresh_imbalance_1": 0.62,
+        "fresh_imbalance_2": 0.84,
+        "fresh_imbalance_3": 0.54,
+        "fresh_misalignment_0": 0.95,
+        "fresh_misalignment_1": 0.83,
+        "fresh_misalignment_2": 0.93,
+        "fresh_misalignment_3": 0.93
+      }
+    }
+  },
+  "software_validation": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 292,
+    "failed": 0,
+    "elapsed_seconds": 85.99,
+    "deployed_cpp_header_matches_commissioned_model": true
+  }
+}

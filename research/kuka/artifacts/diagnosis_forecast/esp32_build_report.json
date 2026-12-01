@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "Recorded-feature diagnostic and condition-forecast replay; not flashed or physically validated.",
+  "ram_used_bytes": 21464,
+  "ram_capacity_bytes": 327680,
+  "flash_used_bytes": 300653,
+  "flash_capacity_bytes": 1310720,
+  "header_sha256": "34bd081487e973b05b2caea3ac1dd521138f847269340caeec677364c4a7b5a9",
+  "firmware_bin_sha256": "4dcf1f64fd1e184e1007159408e1468b9c4ac6b7e3f3b5358086b212e94ffec0"
+}

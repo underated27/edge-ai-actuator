@@ -1,0 +1,24 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.ino text eol=lf
+*.h text eol=lf
+*.yml text eol=lf
+# Dataset manifests hash exact CSV bytes; preserve existing CRLF/LF on checkout.
+*.csv -text
+*.csv whitespace=-trailing-space,-blank-at-eof,cr-at-eol
+verification/dataset_review_20261025/source_README.txt -text
+verification/dataset_review_20261025/source_README.txt -whitespace
+*.npz binary
+*.joblib binary
+*.pdf binary
+*.xlsx binary
+*.docx binary
+*.pptx binary
+*.png binary
+*.jpg binary
+embedded/model.h linguist-generated=true
+hardware/live_motor/embedded/model.h linguist-generated=true
+examples/arduino/Edge_AI_Actuator_Live/model.h linguist-generated=true
+research/kuka/artifacts/*.h linguist-generated=true
+research/kuka/artifacts/diagnosis_forecast/*.h linguist-generated=true

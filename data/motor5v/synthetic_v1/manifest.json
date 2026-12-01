@@ -1,0 +1,1500 @@
+{
+  "format_version": 1,
+  "kind": "motor5v_three_sensor_windows",
+  "data_origin": "synthetic",
+  "settings": {
+    "seed": 20261029,
+    "nominal_supply_v": 5.0,
+    "normal_rpm_range": [
+      90.0,
+      400.0
+    ],
+    "maximum_rpm": 500.0,
+    "measured_normal_current_a": null,
+    "virtual_motor_profiles": 8,
+    "repeats_per_condition": 3,
+    "seconds_per_run": 120,
+    "sample_rate_hz": 100,
+    "current_zero_v": 1.25,
+    "adc_volts_per_amp": 0.0925,
+    "normal_mean_current_a": [
+      0.12,
+      0.35
+    ],
+    "normal_vibration_amplitude_m_s2": [
+      0.08,
+      0.25
+    ],
+    "vibration_tone_hz": [
+      10.0,
+      35.0
+    ],
+    "ambient_temperature_c": [
+      24.0,
+      32.0
+    ],
+    "normal_temperature_rise_c": [
+      3.0,
+      8.0
+    ],
+    "current_adc_noise_v": [
+      0.0015,
+      0.004
+    ],
+    "acceleration_noise_m_s2": [
+      0.015,
+      0.045
+    ],
+    "temperature_noise_c": 0.08,
+    "gravity_filter_alpha": 0.02,
+    "acceleration_quantization_m_s2": 0.0392266,
+    "temperature_quantization_c": 0.0625,
+    "assumption_notice": "User supplied nominal 5 V, normal 90-400 RPM, maximum 500 RPM and sensor models/pins. Actual running current, vibration amplitudes and noise are unknown; generated behaviour remains uncalibrated. RPM is simulated metadata, not measured by these sensors. No lifetime/failure measurements exist."
+  },
+  "conditions": [
+    "stopped",
+    "normal_running",
+    "increased_load",
+    "increased_vibration",
+    "warmer_operation"
+  ],
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1"
+  },
+  "model_feature_columns": [
+    "vibration_rms_m_s2",
+    "current_magnitude_a",
+    "temperature_c"
+  ],
+  "split_policy": "Disjoint virtual motor profiles; no profile or run crosses partitions. All repetitions and conditions from a profile share its partition.",
+  "label_policy": "Assumed operating conditions, not diagnosed mechanical fault causes. Transitions and startup are retained but excluded from training arrays.",
+  "rul_policy": "No physical failure events or RUL targets exist; blanks are intentional.",
+  "sensor_units": {
+    "acceleration": "m/s2",
+    "vibration_rms": "m/s2",
+    "current": "A",
+    "temperature": "degC"
+  },
+  "profiles": [
+    {
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "current_polarity": 1,
+      "normal_current_a": 0.23364037129922846,
+      "amplitude_m_s2": 0.11213220273027195,
+      "tone_hz": 29.33098189994504,
+      "ambient_c": 26.743610757028982,
+      "normal_rise_c": 5.166714348452504,
+      "adc_noise_v": 0.0028597969899471975,
+      "accel_noise_m_s2": 0.015300812873692754,
+      "gravity_m_s2": [
+        -3.3701579772862615,
+        -1.7353170319044415,
+        -9.044395736002274
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "current_polarity": 1,
+      "normal_current_a": 0.15464264726919247,
+      "amplitude_m_s2": 0.21267125299837333,
+      "tone_hz": 33.080572881722425,
+      "ambient_c": 27.819972079746236,
+      "normal_rise_c": 3.1200484932210233,
+      "adc_noise_v": 0.0026061892339002244,
+      "accel_noise_m_s2": 0.040648923856686815,
+      "gravity_m_s2": [
+        -5.685115131572182,
+        -4.525588086161217,
+        -6.585507014472358
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "current_polarity": -1,
+      "normal_current_a": 0.13405347797056952,
+      "amplitude_m_s2": 0.24819538207251127,
+      "tone_hz": 15.321585376426496,
+      "ambient_c": 31.33144426935711,
+      "normal_rise_c": 3.5802341721843436,
+      "adc_noise_v": 0.0018190070981496148,
+      "accel_noise_m_s2": 0.019008139691177692,
+      "gravity_m_s2": [
+        -7.114711718568028,
+        -4.587551673046885,
+        -4.95031625568463
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "current_polarity": 1,
+      "normal_current_a": 0.2051895180677289,
+      "amplitude_m_s2": 0.22405662130829396,
+      "tone_hz": 30.121505472043758,
+      "ambient_c": 25.79637745207055,
+      "normal_rise_c": 3.345279175350566,
+      "adc_noise_v": 0.0018198899179287062,
+      "accel_noise_m_s2": 0.02224544364804266,
+      "gravity_m_s2": [
+        -2.0755036285057686,
+        5.6480705708456025,
+        7.743511331257105
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "current_polarity": -1,
+      "normal_current_a": 0.14401067297425527,
+      "amplitude_m_s2": 0.17360888213244607,
+      "tone_hz": 11.38419971785953,
+      "ambient_c": 26.598927962841127,
+      "normal_rise_c": 5.325133752366853,
+      "adc_noise_v": 0.003750604445252945,
+      "accel_noise_m_s2": 0.03656606418796366,
+      "gravity_m_s2": [
+        9.575368561342897,
+        -2.083871465736311,
+        0.37440733330964027
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "current_polarity": -1,
+      "normal_current_a": 0.14243258494388242,
+      "amplitude_m_s2": 0.08586062842806412,
+      "tone_hz": 26.09826285684762,
+      "ambient_c": 31.94222788898621,
+      "normal_rise_c": 6.141459455403252,
+      "adc_noise_v": 0.0019386915987687084,
+      "accel_noise_m_s2": 0.04393243390442349,
+      "gravity_m_s2": [
+        4.6643797157233555,
+        7.19074879986473,
+        4.765194412329099
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "current_polarity": -1,
+      "normal_current_a": 0.14025433759836184,
+      "amplitude_m_s2": 0.09768920329652582,
+      "tone_hz": 30.935968777770764,
+      "ambient_c": 30.497084056541073,
+      "normal_rise_c": 5.555646952129782,
+      "adc_noise_v": 0.002189128973351336,
+      "accel_noise_m_s2": 0.04098116536718464,
+      "gravity_m_s2": [
+        6.922675055518714,
+        1.706496035722349,
+        -6.7331141070282525
+      ]
+    },
+    {
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "current_polarity": 1,
+      "normal_current_a": 0.24189212966211052,
+      "amplitude_m_s2": 0.11629089093996345,
+      "tone_hz": 15.188132767734203,
+      "ambient_c": 30.60249380417882,
+      "normal_rise_c": 3.3165070746119003,
+      "adc_noise_v": 0.0019320750537195638,
+      "accel_noise_m_s2": 0.0276288064829628,
+      "gravity_m_s2": [
+        3.404234673360505,
+        -8.62175908685438,
+        -3.2010686902086305
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "virtual_motor_00_stopped_00",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 5479557811996900160,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_00_stopped_00.npz",
+      "sha256": "eec63224111d26dc661d03299ca734df748b0119837d16bee740ac014054ce71"
+    },
+    {
+      "run_id": "virtual_motor_00_stopped_01",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 5586423904453814359,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_00_stopped_01.npz",
+      "sha256": "a5f2426f9e65e17f9f14256cfcae30e70c5c86b34963d5f7a5c1e114b4bc1250"
+    },
+    {
+      "run_id": "virtual_motor_00_stopped_02",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 1456569682977629294,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_00_stopped_02.npz",
+      "sha256": "796fac6f685d7ed273ef6d1416fac8f2ade7edc63795fe6cdb70fa34ca725682"
+    },
+    {
+      "run_id": "virtual_motor_00_normal_running_00",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 4376036454513349191,
+      "simulated_rpm": 264.29755782454896,
+      "archive": "raw/virtual_motor_00_normal_running_00.npz",
+      "sha256": "4559559959f3271bbca5e5596c231789860117a2553909378a72e8ce4219612f"
+    },
+    {
+      "run_id": "virtual_motor_00_normal_running_01",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 6813992488083934908,
+      "simulated_rpm": 242.05530659342423,
+      "archive": "raw/virtual_motor_00_normal_running_01.npz",
+      "sha256": "5abc76eae2a87721c26c8171740fb2004de277b1e02e959ec795c6e45e3bfc0b"
+    },
+    {
+      "run_id": "virtual_motor_00_normal_running_02",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 7087950973434762171,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_00_normal_running_02.npz",
+      "sha256": "0c5550c8c92ca04836bdebc45de13f29b9848aaca8d84ac99c1d15b2e4a8d56e"
+    },
+    {
+      "run_id": "virtual_motor_00_increased_load_00",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 4031640770948047167,
+      "simulated_rpm": 129.13581030597695,
+      "archive": "raw/virtual_motor_00_increased_load_00.npz",
+      "sha256": "78b06be2b5c5d7daac44da0a9025bed74c93050598f16cdb560a734e51df28ec"
+    },
+    {
+      "run_id": "virtual_motor_00_increased_load_01",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 80851125144480266,
+      "simulated_rpm": 361.41159374602177,
+      "archive": "raw/virtual_motor_00_increased_load_01.npz",
+      "sha256": "e941c6d0f14314751ec94be471dc0c591b3f80f3dbeb94619b3e456735fd980b"
+    },
+    {
+      "run_id": "virtual_motor_00_increased_load_02",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 1673311759910985031,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_00_increased_load_02.npz",
+      "sha256": "fde38e4149d74b87ba62f21d91518758cdd4201f8eb5fb61e885adeaa9f6f45c"
+    },
+    {
+      "run_id": "virtual_motor_00_increased_vibration_00",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 8670736449599886740,
+      "simulated_rpm": 218.5906989071176,
+      "archive": "raw/virtual_motor_00_increased_vibration_00.npz",
+      "sha256": "3a6aacfb3a58b4e57a5a78f6ef05278c059b1dc113f9a776872c580aef68d7f0"
+    },
+    {
+      "run_id": "virtual_motor_00_increased_vibration_01",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 4938959184720725848,
+      "simulated_rpm": 151.60717495655337,
+      "archive": "raw/virtual_motor_00_increased_vibration_01.npz",
+      "sha256": "340ea3286b4af7226f020823055142340c78ffd29a03f4cc719e1891bb6ce325"
+    },
+    {
+      "run_id": "virtual_motor_00_increased_vibration_02",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 1292438923130430788,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_00_increased_vibration_02.npz",
+      "sha256": "dc708b69f29d65e50748d7a066537269bdc9a36232b248e457f57dcb167b2047"
+    },
+    {
+      "run_id": "virtual_motor_00_warmer_operation_00",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 1204560912800197700,
+      "simulated_rpm": 240.89033846323196,
+      "archive": "raw/virtual_motor_00_warmer_operation_00.npz",
+      "sha256": "3fb94b4a259d21a87917e99b53a415562ee0b47e51154f49c7e92deefa64b9d8"
+    },
+    {
+      "run_id": "virtual_motor_00_warmer_operation_01",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 8297693518354109353,
+      "simulated_rpm": 190.5912245285176,
+      "archive": "raw/virtual_motor_00_warmer_operation_01.npz",
+      "sha256": "bea88dfc8f488af3a9fe46eea3d2a6914b7ca2075f83682ee74329170a6c61fa"
+    },
+    {
+      "run_id": "virtual_motor_00_warmer_operation_02",
+      "motor_id": "virtual_motor_00",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 2049728847832886455,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_00_warmer_operation_02.npz",
+      "sha256": "f469b64c1da2c8f426380c8a219398030708379d54f8f707d31497a5bf921b25"
+    },
+    {
+      "run_id": "virtual_motor_01_stopped_00",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 2462553640508384958,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_01_stopped_00.npz",
+      "sha256": "e49c29d48077de82c599aceb8d94bcbb11f48cd258f74736cd20df475dfe4f08"
+    },
+    {
+      "run_id": "virtual_motor_01_stopped_01",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 7589352299688311163,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_01_stopped_01.npz",
+      "sha256": "a182eaf4fe66654fe7c726f03631138fc6d6f185ffba823ff219b24b66b74a10"
+    },
+    {
+      "run_id": "virtual_motor_01_stopped_02",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 3510383649345238943,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_01_stopped_02.npz",
+      "sha256": "c644f358a96d86b77f45f6d4ee84928888b63a78b1677779e8f673903eea73a4"
+    },
+    {
+      "run_id": "virtual_motor_01_normal_running_00",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 2020747599995912726,
+      "simulated_rpm": 330.4459585735641,
+      "archive": "raw/virtual_motor_01_normal_running_00.npz",
+      "sha256": "409883b1363a82a8a5975b2911f34f9da756dd31ca839850074c9c0afb6eeac6"
+    },
+    {
+      "run_id": "virtual_motor_01_normal_running_01",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 7584940269502025623,
+      "simulated_rpm": 281.7021159544741,
+      "archive": "raw/virtual_motor_01_normal_running_01.npz",
+      "sha256": "7613f38f18a928d194c943d49a650bfe913af214c97f1ea45c6bea830715cc0b"
+    },
+    {
+      "run_id": "virtual_motor_01_normal_running_02",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 807283791658832281,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_01_normal_running_02.npz",
+      "sha256": "60e03df693729fe67d89ea98a592e52a2a85a94c6679ddb9c34e016c7075acfe"
+    },
+    {
+      "run_id": "virtual_motor_01_increased_load_00",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 864284179146197809,
+      "simulated_rpm": 304.5715581992592,
+      "archive": "raw/virtual_motor_01_increased_load_00.npz",
+      "sha256": "6b52985f748bd3d4185e401bcb10e48fa8229d6513c5b8f71621c6470b7cfe17"
+    },
+    {
+      "run_id": "virtual_motor_01_increased_load_01",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 1382218427594033814,
+      "simulated_rpm": 250.67083913142852,
+      "archive": "raw/virtual_motor_01_increased_load_01.npz",
+      "sha256": "efd932b76281633c4fc4026f2b40aeaa283a24bc31dbcfe7bc22170f911910ce"
+    },
+    {
+      "run_id": "virtual_motor_01_increased_load_02",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 9023617605147573696,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_01_increased_load_02.npz",
+      "sha256": "cfd8fd7b7c5f717edec214218fc6c98a735cb51018c0eec2a70d5799f49473aa"
+    },
+    {
+      "run_id": "virtual_motor_01_increased_vibration_00",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 1511648094213161695,
+      "simulated_rpm": 312.74246219892194,
+      "archive": "raw/virtual_motor_01_increased_vibration_00.npz",
+      "sha256": "59d4a36a7c355c1bebd840ead4d8e2b1cfa7b9a012a9048ba0d295a717ab8fa9"
+    },
+    {
+      "run_id": "virtual_motor_01_increased_vibration_01",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 8240667133150619227,
+      "simulated_rpm": 220.65074576997483,
+      "archive": "raw/virtual_motor_01_increased_vibration_01.npz",
+      "sha256": "beccffa27c1b517db784a9bfea5d7a2fecfa60236de65274850c97fffedf8507"
+    },
+    {
+      "run_id": "virtual_motor_01_increased_vibration_02",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 2084795255380561724,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_01_increased_vibration_02.npz",
+      "sha256": "b9efebb275d460deafe72a8c76c4a81756f14afb1d104439d1ac3f377875740b"
+    },
+    {
+      "run_id": "virtual_motor_01_warmer_operation_00",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 8050911443563300673,
+      "simulated_rpm": 297.62503491214284,
+      "archive": "raw/virtual_motor_01_warmer_operation_00.npz",
+      "sha256": "8e2ae875f8dd7043429467a26a03d4abb8a5f9abf3643832017603f398f97cae"
+    },
+    {
+      "run_id": "virtual_motor_01_warmer_operation_01",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 6436861746071667356,
+      "simulated_rpm": 183.47945802065456,
+      "archive": "raw/virtual_motor_01_warmer_operation_01.npz",
+      "sha256": "0f7a5dafcf9a39407d7e6d31a0bf901244acf227a03a085f7d91f4ece4504653"
+    },
+    {
+      "run_id": "virtual_motor_01_warmer_operation_02",
+      "motor_id": "virtual_motor_01",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 598755918754848571,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_01_warmer_operation_02.npz",
+      "sha256": "756e09e5e8568ff923fe9fd29dfdfe37c666f2b7a1591e390eba5fb582b89d1b"
+    },
+    {
+      "run_id": "virtual_motor_02_stopped_00",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 1562579659939482823,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_02_stopped_00.npz",
+      "sha256": "58c0e0872c7c1d72c6fe191d0893213c8c10cf01ac8d05a4f8ece429e87d294c"
+    },
+    {
+      "run_id": "virtual_motor_02_stopped_01",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 1226224321159966555,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_02_stopped_01.npz",
+      "sha256": "01a76f6586be5d84b7c8c9aa60bf532a207c0e4755365d6b5ca3da1230430b48"
+    },
+    {
+      "run_id": "virtual_motor_02_stopped_02",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 20702657947693085,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_02_stopped_02.npz",
+      "sha256": "241880b09474ce62bb1908c3297737cbb807f7a48e72d0d712acf18d65c9b5e4"
+    },
+    {
+      "run_id": "virtual_motor_02_normal_running_00",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 2498431131463378468,
+      "simulated_rpm": 264.2267187942825,
+      "archive": "raw/virtual_motor_02_normal_running_00.npz",
+      "sha256": "f03bc21269f9b1d5e52a71848aca26cb6bf7d1f8fbb3ec9dd20f211fc6fdc3b4"
+    },
+    {
+      "run_id": "virtual_motor_02_normal_running_01",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 5496585003296310871,
+      "simulated_rpm": 110.30433851846358,
+      "archive": "raw/virtual_motor_02_normal_running_01.npz",
+      "sha256": "2fde97d3785c5aa3dad84ab23b25d797f979a47d560a68c8cdad8168808140e1"
+    },
+    {
+      "run_id": "virtual_motor_02_normal_running_02",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 1653966530851418393,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_02_normal_running_02.npz",
+      "sha256": "0ab61907a8ab7d51069aaa2e815bb44751ce2dfd11b15542d489c97e80a39130"
+    },
+    {
+      "run_id": "virtual_motor_02_increased_load_00",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 2932529529067136774,
+      "simulated_rpm": 242.44307988873163,
+      "archive": "raw/virtual_motor_02_increased_load_00.npz",
+      "sha256": "ea08086d25b60e1365c7624d81b368d68c1dd08044c165fe389c56e9e3017e21"
+    },
+    {
+      "run_id": "virtual_motor_02_increased_load_01",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 1114514555131644230,
+      "simulated_rpm": 331.44243616680296,
+      "archive": "raw/virtual_motor_02_increased_load_01.npz",
+      "sha256": "d3fcfa8ba2f65a46e8fb6e3db54dba5dfb99682ea25890dd60cb693e51ad4beb"
+    },
+    {
+      "run_id": "virtual_motor_02_increased_load_02",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 8511863575572995060,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_02_increased_load_02.npz",
+      "sha256": "1af08a116f53803c27d5aa8f63a0818b917bfad6bec010b91a80f65f66121954"
+    },
+    {
+      "run_id": "virtual_motor_02_increased_vibration_00",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 1935548996892106569,
+      "simulated_rpm": 354.24651703648163,
+      "archive": "raw/virtual_motor_02_increased_vibration_00.npz",
+      "sha256": "562a4a4ed0d5597dd2d0f6338bc722ec48f3e78738097e94cb1d855dab1954da"
+    },
+    {
+      "run_id": "virtual_motor_02_increased_vibration_01",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 893055917336730523,
+      "simulated_rpm": 316.71071256646303,
+      "archive": "raw/virtual_motor_02_increased_vibration_01.npz",
+      "sha256": "5670309d8840f2866c9b9f7140f04b2b2cee074130b983c5882dbbe49f16e218"
+    },
+    {
+      "run_id": "virtual_motor_02_increased_vibration_02",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 1883771229951640255,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_02_increased_vibration_02.npz",
+      "sha256": "9a55a878a6695372498a382c867b47ad527c446cfd5ff0f485dedcc49c93c03d"
+    },
+    {
+      "run_id": "virtual_motor_02_warmer_operation_00",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 1194362912048133068,
+      "simulated_rpm": 94.03236714535667,
+      "archive": "raw/virtual_motor_02_warmer_operation_00.npz",
+      "sha256": "a12971101454d104cf75c54306cf26bbcc6c4f97210f0f6575ab073544e8adb7"
+    },
+    {
+      "run_id": "virtual_motor_02_warmer_operation_01",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 5061209299644961863,
+      "simulated_rpm": 325.2247626417738,
+      "archive": "raw/virtual_motor_02_warmer_operation_01.npz",
+      "sha256": "ef6603b9e00bc39aaf606bab3a18931dd1e701f231ca5367dbdce43038c76f63"
+    },
+    {
+      "run_id": "virtual_motor_02_warmer_operation_02",
+      "motor_id": "virtual_motor_02",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 3489407149179911420,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_02_warmer_operation_02.npz",
+      "sha256": "567a0c98dd1706be1d28efaccb854c68fd1f527e81d99495d60682b32dd2ce90"
+    },
+    {
+      "run_id": "virtual_motor_03_stopped_00",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "stopped",
+      "seed": 3216508703254708187,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_03_stopped_00.npz",
+      "sha256": "046f42124dfe464e929b1575eb2382db74188df9b63fffc0ffc98cf8cb547e4f"
+    },
+    {
+      "run_id": "virtual_motor_03_stopped_01",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "stopped",
+      "seed": 3239184347533553228,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_03_stopped_01.npz",
+      "sha256": "59651ab0acf66f23fc29b083abeca69ae1c7174aac60eb83ba311c38033de335"
+    },
+    {
+      "run_id": "virtual_motor_03_stopped_02",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "stopped",
+      "seed": 3276902614514159024,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_03_stopped_02.npz",
+      "sha256": "e15fe9a7d20aebb8cbe577ff440ced892c792467b070de0014a413f51de90119"
+    },
+    {
+      "run_id": "virtual_motor_03_normal_running_00",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "normal_running",
+      "seed": 8470251113057950318,
+      "simulated_rpm": 185.17617033483629,
+      "archive": "raw/virtual_motor_03_normal_running_00.npz",
+      "sha256": "2753500da88a5c92fec9ccac6601dae7ec2ea5210a6db1ebe0cbf90761043991"
+    },
+    {
+      "run_id": "virtual_motor_03_normal_running_01",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "normal_running",
+      "seed": 2731208643974333311,
+      "simulated_rpm": 220.4051837741489,
+      "archive": "raw/virtual_motor_03_normal_running_01.npz",
+      "sha256": "2f3ab52fa462330a01672b2a10671f63096773516405c8da467d970aa740717c"
+    },
+    {
+      "run_id": "virtual_motor_03_normal_running_02",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "normal_running",
+      "seed": 5946950998326677910,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_03_normal_running_02.npz",
+      "sha256": "b0b51144935187e33ee7cf211e6fea8aa4d806b6b9378d3eafec4dda9e3cc7bc"
+    },
+    {
+      "run_id": "virtual_motor_03_increased_load_00",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "increased_load",
+      "seed": 8641694510681700341,
+      "simulated_rpm": 234.7847834274622,
+      "archive": "raw/virtual_motor_03_increased_load_00.npz",
+      "sha256": "fe854542641e541d47ac25e31d5a642dd3613c2021137b1d79c2f82aee367698"
+    },
+    {
+      "run_id": "virtual_motor_03_increased_load_01",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "increased_load",
+      "seed": 2114183118908063804,
+      "simulated_rpm": 229.6122121978069,
+      "archive": "raw/virtual_motor_03_increased_load_01.npz",
+      "sha256": "20afe4dee8840520bf50d162da8f9f5b39b2a007a7cccf9a54c9874ce85c17ee"
+    },
+    {
+      "run_id": "virtual_motor_03_increased_load_02",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "increased_load",
+      "seed": 8203864266032079479,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_03_increased_load_02.npz",
+      "sha256": "b2d02c97046ecb3e85114f4440b279202739741ada576a49c08e5b83883a7858"
+    },
+    {
+      "run_id": "virtual_motor_03_increased_vibration_00",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "increased_vibration",
+      "seed": 996155185774391837,
+      "simulated_rpm": 110.40075861391318,
+      "archive": "raw/virtual_motor_03_increased_vibration_00.npz",
+      "sha256": "4ec2551bab991e60c11112090d1ad66acf9274ee71aa1b37d07dcdc6e7d189f9"
+    },
+    {
+      "run_id": "virtual_motor_03_increased_vibration_01",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "increased_vibration",
+      "seed": 7569846173726626090,
+      "simulated_rpm": 199.3372207275026,
+      "archive": "raw/virtual_motor_03_increased_vibration_01.npz",
+      "sha256": "7366ce205154e8c96e34549e0f9ea91d16c6b74414716d10e0f33abc86d828e8"
+    },
+    {
+      "run_id": "virtual_motor_03_increased_vibration_02",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "increased_vibration",
+      "seed": 5178231691732826367,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_03_increased_vibration_02.npz",
+      "sha256": "d0ab1341a6747c64b77feccde94b7489d596be6d473243def0fd48032c25c7f7"
+    },
+    {
+      "run_id": "virtual_motor_03_warmer_operation_00",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "warmer_operation",
+      "seed": 3724420194268340397,
+      "simulated_rpm": 315.7400191055492,
+      "archive": "raw/virtual_motor_03_warmer_operation_00.npz",
+      "sha256": "37429b90946d09982933ebf097ef8b01361338763e6f9600f70cfdb3cc369e09"
+    },
+    {
+      "run_id": "virtual_motor_03_warmer_operation_01",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "warmer_operation",
+      "seed": 5666426391955720154,
+      "simulated_rpm": 94.88264963082774,
+      "archive": "raw/virtual_motor_03_warmer_operation_01.npz",
+      "sha256": "c39eb85a9740ec8df1110096878259c37d1ecf367e47637aa52e03f3ac634cf3"
+    },
+    {
+      "run_id": "virtual_motor_03_warmer_operation_02",
+      "motor_id": "virtual_motor_03",
+      "partition": "test",
+      "scenario": "warmer_operation",
+      "seed": 7422968304096027945,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_03_warmer_operation_02.npz",
+      "sha256": "7e23121319bc11c3bd4544231df833d459184d4fba9e10cabf54483d983fa066"
+    },
+    {
+      "run_id": "virtual_motor_04_stopped_00",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "stopped",
+      "seed": 8799405290171543582,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_04_stopped_00.npz",
+      "sha256": "2454efc8e28cb888f5d11f9cc4ec2545fc790a6e1b6c692ea787a7c6f463dc9f"
+    },
+    {
+      "run_id": "virtual_motor_04_stopped_01",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "stopped",
+      "seed": 3171556708906134799,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_04_stopped_01.npz",
+      "sha256": "1dcb2b4ed271600e90e2b5781acc36608a1704d27984811e0173797bf58cdc96"
+    },
+    {
+      "run_id": "virtual_motor_04_stopped_02",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "stopped",
+      "seed": 5921813767990324245,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_04_stopped_02.npz",
+      "sha256": "8b3002eac8aabcdadd2448998352e1b641761fc9da7b736ccdc4daeec7b167b3"
+    },
+    {
+      "run_id": "virtual_motor_04_normal_running_00",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "normal_running",
+      "seed": 4676219406139459808,
+      "simulated_rpm": 343.8473202806013,
+      "archive": "raw/virtual_motor_04_normal_running_00.npz",
+      "sha256": "ae776ef84208251cf89b886e8d4cc53b7524c2e56b0bb293845ef6662a9b2262"
+    },
+    {
+      "run_id": "virtual_motor_04_normal_running_01",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "normal_running",
+      "seed": 2373089753551723540,
+      "simulated_rpm": 253.78181823231168,
+      "archive": "raw/virtual_motor_04_normal_running_01.npz",
+      "sha256": "8650a697fcd5d81f27bb5327e5e262fbf25c7aaf86fb74a58eb418f78798be49"
+    },
+    {
+      "run_id": "virtual_motor_04_normal_running_02",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "normal_running",
+      "seed": 9100655763760413304,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_04_normal_running_02.npz",
+      "sha256": "c5d70c75fc30f71d0935fe229c49f57697d36a2c6fca59ba8db819701acf202d"
+    },
+    {
+      "run_id": "virtual_motor_04_increased_load_00",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "increased_load",
+      "seed": 199868045165327795,
+      "simulated_rpm": 208.1977719725868,
+      "archive": "raw/virtual_motor_04_increased_load_00.npz",
+      "sha256": "98956a4bd01ae6f7854d09aa9dbef627d44934648a31d4c79427ecdc1bb4788c"
+    },
+    {
+      "run_id": "virtual_motor_04_increased_load_01",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "increased_load",
+      "seed": 1955977995725228400,
+      "simulated_rpm": 207.1815945532588,
+      "archive": "raw/virtual_motor_04_increased_load_01.npz",
+      "sha256": "a935cf6dc5c74438ba916b8c016dcb29a9aad65429710822fc6f44e783ceba78"
+    },
+    {
+      "run_id": "virtual_motor_04_increased_load_02",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "increased_load",
+      "seed": 4460482004750753061,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_04_increased_load_02.npz",
+      "sha256": "02b5499e5a1b443acc36d580a903d9a50193ce6d75267b2a5058a2c1325f4021"
+    },
+    {
+      "run_id": "virtual_motor_04_increased_vibration_00",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "increased_vibration",
+      "seed": 4349139075588755395,
+      "simulated_rpm": 211.49392339477663,
+      "archive": "raw/virtual_motor_04_increased_vibration_00.npz",
+      "sha256": "e31cf62b830dec0e01ddc40bed17100a4045764b023bbdd3113ef72f981045ad"
+    },
+    {
+      "run_id": "virtual_motor_04_increased_vibration_01",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "increased_vibration",
+      "seed": 1730525442079842692,
+      "simulated_rpm": 387.14915102218646,
+      "archive": "raw/virtual_motor_04_increased_vibration_01.npz",
+      "sha256": "1e1927ac4faefb3b18962340043c227ef1dbce224684164c3e7e1edb9a58d821"
+    },
+    {
+      "run_id": "virtual_motor_04_increased_vibration_02",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "increased_vibration",
+      "seed": 6649774490039940640,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_04_increased_vibration_02.npz",
+      "sha256": "017069d57f47728727fea5d46d9ec87873f150630ab832276de7ba65a88790c0"
+    },
+    {
+      "run_id": "virtual_motor_04_warmer_operation_00",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "warmer_operation",
+      "seed": 3643077177514949882,
+      "simulated_rpm": 171.37468830116552,
+      "archive": "raw/virtual_motor_04_warmer_operation_00.npz",
+      "sha256": "00586d65c5d8553823b49223cb56ed4b41a119d529689fa49026798378041c36"
+    },
+    {
+      "run_id": "virtual_motor_04_warmer_operation_01",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "warmer_operation",
+      "seed": 789438188337838264,
+      "simulated_rpm": 245.02249227303747,
+      "archive": "raw/virtual_motor_04_warmer_operation_01.npz",
+      "sha256": "803c615d0093096e440d3561939d0120f3f085dd811377b4414dd193c339ce6b"
+    },
+    {
+      "run_id": "virtual_motor_04_warmer_operation_02",
+      "motor_id": "virtual_motor_04",
+      "partition": "test",
+      "scenario": "warmer_operation",
+      "seed": 2991378716355326134,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_04_warmer_operation_02.npz",
+      "sha256": "928a52e74f9fbc67f1127bbb9142e61f3d7d750c85a3e9d065453fa1d14c4a5b"
+    },
+    {
+      "run_id": "virtual_motor_05_stopped_00",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "stopped",
+      "seed": 8313546218656926368,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_05_stopped_00.npz",
+      "sha256": "712347a4359bcd1a1c3a8e4a7d8374f16b3890c6c8688be92f89a70f871428a3"
+    },
+    {
+      "run_id": "virtual_motor_05_stopped_01",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "stopped",
+      "seed": 6023051921737267540,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_05_stopped_01.npz",
+      "sha256": "c57db2d7f742af96e41f360e4306840c9be403d3ab99db1097ee76fda6ae43df"
+    },
+    {
+      "run_id": "virtual_motor_05_stopped_02",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "stopped",
+      "seed": 2933995161915262351,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_05_stopped_02.npz",
+      "sha256": "7f6434e9652bf92265c948cee1ed5e22009b471c3609b0a6c29a0e192fff788d"
+    },
+    {
+      "run_id": "virtual_motor_05_normal_running_00",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "normal_running",
+      "seed": 1660213005428997058,
+      "simulated_rpm": 214.85744780515114,
+      "archive": "raw/virtual_motor_05_normal_running_00.npz",
+      "sha256": "d05e9d4d848fe2e611de993d1722fc43e3e84cf8ed803f154b5de750ba29b37b"
+    },
+    {
+      "run_id": "virtual_motor_05_normal_running_01",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "normal_running",
+      "seed": 8860032101710429828,
+      "simulated_rpm": 213.8736184348154,
+      "archive": "raw/virtual_motor_05_normal_running_01.npz",
+      "sha256": "4495e3a554e8490dc1e05a11aa66e962c0ebe9bcea89640c27f95dd4d971e85d"
+    },
+    {
+      "run_id": "virtual_motor_05_normal_running_02",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "normal_running",
+      "seed": 1356349756345486780,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_05_normal_running_02.npz",
+      "sha256": "bd8472def75474ffda14edd34aa639c08b87423a7a4da4eff4bf5baa9105daf1"
+    },
+    {
+      "run_id": "virtual_motor_05_increased_load_00",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "increased_load",
+      "seed": 1863055557852220558,
+      "simulated_rpm": 149.7662168708222,
+      "archive": "raw/virtual_motor_05_increased_load_00.npz",
+      "sha256": "60f945084386e8a8dd7d6f3981223242daa5a8ac5a2a8728b38b55efec6536b0"
+    },
+    {
+      "run_id": "virtual_motor_05_increased_load_01",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "increased_load",
+      "seed": 4764432630604212088,
+      "simulated_rpm": 189.28497350741435,
+      "archive": "raw/virtual_motor_05_increased_load_01.npz",
+      "sha256": "c419c353dce93e7e7f97d9d58d93ad3eb30edf6cf935efc50dad4c1b5b54a657"
+    },
+    {
+      "run_id": "virtual_motor_05_increased_load_02",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "increased_load",
+      "seed": 3662604606617650554,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_05_increased_load_02.npz",
+      "sha256": "ac24a53e9132c90be87ededde89712a3edae6efac5e825c58006093415f380c4"
+    },
+    {
+      "run_id": "virtual_motor_05_increased_vibration_00",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "increased_vibration",
+      "seed": 7120881653929753975,
+      "simulated_rpm": 378.73311614008236,
+      "archive": "raw/virtual_motor_05_increased_vibration_00.npz",
+      "sha256": "a7ef5c7d66aeeef4bcbe8811446e6c4766f2558a4cb229169731b91c75f83419"
+    },
+    {
+      "run_id": "virtual_motor_05_increased_vibration_01",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "increased_vibration",
+      "seed": 7731636024365791917,
+      "simulated_rpm": 136.9923176175908,
+      "archive": "raw/virtual_motor_05_increased_vibration_01.npz",
+      "sha256": "70413ab7e2dcc1225d7b790aa3f27379bf76f7beeffa0bc87013940e0c41b901"
+    },
+    {
+      "run_id": "virtual_motor_05_increased_vibration_02",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "increased_vibration",
+      "seed": 5978079080587529589,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_05_increased_vibration_02.npz",
+      "sha256": "264f21330a5da07a013a6d7dc3b34f8218328b22e57b85d7ccd8c90e2d242de1"
+    },
+    {
+      "run_id": "virtual_motor_05_warmer_operation_00",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "warmer_operation",
+      "seed": 5899335888200141565,
+      "simulated_rpm": 240.02197277801355,
+      "archive": "raw/virtual_motor_05_warmer_operation_00.npz",
+      "sha256": "062eb4a450da7a80450bed6b77dbdabb889f97bee129d305f881efb5b58d5681"
+    },
+    {
+      "run_id": "virtual_motor_05_warmer_operation_01",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "warmer_operation",
+      "seed": 3758585982180152485,
+      "simulated_rpm": 99.18774779314545,
+      "archive": "raw/virtual_motor_05_warmer_operation_01.npz",
+      "sha256": "64ad7f3b61a21d555a5ea12136bd5197d82c3608342a80b055fa7d482a4dfc57"
+    },
+    {
+      "run_id": "virtual_motor_05_warmer_operation_02",
+      "motor_id": "virtual_motor_05",
+      "partition": "validation",
+      "scenario": "warmer_operation",
+      "seed": 5218088139534133643,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_05_warmer_operation_02.npz",
+      "sha256": "073de4cc924c01735f30652472dfaf7c5089de1f52038198723cdd1cc89f5ec1"
+    },
+    {
+      "run_id": "virtual_motor_06_stopped_00",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 8762033169969367027,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_06_stopped_00.npz",
+      "sha256": "da83b70ff34efc44430edf428c1afed5b19c955437c4656a314d2a6ea2e6ae74"
+    },
+    {
+      "run_id": "virtual_motor_06_stopped_01",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 2278361255090864242,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_06_stopped_01.npz",
+      "sha256": "c2d1a2c79a6492ed35c2f8584c6eb4e4ef6119777658b8c530c3dca811970c15"
+    },
+    {
+      "run_id": "virtual_motor_06_stopped_02",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 7089859952418632783,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_06_stopped_02.npz",
+      "sha256": "b330fdfba95a880f45f495966598febb28d24e9721a783606bd751f54cc6e467"
+    },
+    {
+      "run_id": "virtual_motor_06_normal_running_00",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 8712063674696965923,
+      "simulated_rpm": 316.75149645841316,
+      "archive": "raw/virtual_motor_06_normal_running_00.npz",
+      "sha256": "6199dbf9316b6a67917a71afff1575575e74b2d768c8ea7d0fa6b64f08cfcb42"
+    },
+    {
+      "run_id": "virtual_motor_06_normal_running_01",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 7109013618125183369,
+      "simulated_rpm": 126.6301230751462,
+      "archive": "raw/virtual_motor_06_normal_running_01.npz",
+      "sha256": "8ab3f2016c298c28a4b12aebd78784a8a8f7c86d3bafe49555cb3e1b7d54c1cb"
+    },
+    {
+      "run_id": "virtual_motor_06_normal_running_02",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 59499174934697549,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_06_normal_running_02.npz",
+      "sha256": "8d696e4220ad7965d6c2f591ae2195f62bb5e50ab42f8950f1a8dac29602a6d2"
+    },
+    {
+      "run_id": "virtual_motor_06_increased_load_00",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 2995136756331277496,
+      "simulated_rpm": 330.9805260587604,
+      "archive": "raw/virtual_motor_06_increased_load_00.npz",
+      "sha256": "5858ea56740c64b329c582eb2971ac08014e90120fe8850dc9664a631d85b3cd"
+    },
+    {
+      "run_id": "virtual_motor_06_increased_load_01",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 2839716297340892111,
+      "simulated_rpm": 320.3237786209699,
+      "archive": "raw/virtual_motor_06_increased_load_01.npz",
+      "sha256": "32452945d6ec60c7ceba92cd007b16703bc4d651d7d08b0a1169e2e11cae7409"
+    },
+    {
+      "run_id": "virtual_motor_06_increased_load_02",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 4978712026221051641,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_06_increased_load_02.npz",
+      "sha256": "7f687366448d94b49f2b2061e6b4b8cc74583337348432285c065652e27f5fad"
+    },
+    {
+      "run_id": "virtual_motor_06_increased_vibration_00",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 5707238924169955324,
+      "simulated_rpm": 377.09226476722597,
+      "archive": "raw/virtual_motor_06_increased_vibration_00.npz",
+      "sha256": "386df4e84334fee8d2bcfc752e516046157ff679d4fa13b8da3066543631d923"
+    },
+    {
+      "run_id": "virtual_motor_06_increased_vibration_01",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 5162226750522468711,
+      "simulated_rpm": 303.2420377110641,
+      "archive": "raw/virtual_motor_06_increased_vibration_01.npz",
+      "sha256": "e812732eb31289b7f0583fec8f8176c0a43e17c145761862483d9c216d5f52e6"
+    },
+    {
+      "run_id": "virtual_motor_06_increased_vibration_02",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 500306556413817040,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_06_increased_vibration_02.npz",
+      "sha256": "b74dca9445db6fdc8149395066359b285df5214003c00895ae3f164aadadb4c0"
+    },
+    {
+      "run_id": "virtual_motor_06_warmer_operation_00",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 9091243214194013179,
+      "simulated_rpm": 194.32375300593174,
+      "archive": "raw/virtual_motor_06_warmer_operation_00.npz",
+      "sha256": "84b37c47cc4441941d38aaf8088e9df228cd0a3aab00cc043221e555d6c9d3d1"
+    },
+    {
+      "run_id": "virtual_motor_06_warmer_operation_01",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 3758851838671340620,
+      "simulated_rpm": 390.9259626043987,
+      "archive": "raw/virtual_motor_06_warmer_operation_01.npz",
+      "sha256": "3743eee9aa7e9900cf5256fcd51f1a372148275fd167a688f1471db37e9e64ae"
+    },
+    {
+      "run_id": "virtual_motor_06_warmer_operation_02",
+      "motor_id": "virtual_motor_06",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 2651080549255132524,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_06_warmer_operation_02.npz",
+      "sha256": "5bad97a84afce9fca9ae1b1a9b7c2a319ab17875386b43dd11b05ad82a7343f2"
+    },
+    {
+      "run_id": "virtual_motor_07_stopped_00",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 8548497731245920240,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_07_stopped_00.npz",
+      "sha256": "506f20f0b28538c8eda6d34819a516c55cfbe9bb37f4f69046db822b078491d3"
+    },
+    {
+      "run_id": "virtual_motor_07_stopped_01",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 3027385619947193961,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_07_stopped_01.npz",
+      "sha256": "effb76126b5c561d5303fd82965a6cabd1d982ab7100b377a1eee51d341480b0"
+    },
+    {
+      "run_id": "virtual_motor_07_stopped_02",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "stopped",
+      "seed": 2454686543566620913,
+      "simulated_rpm": 0.0,
+      "archive": "raw/virtual_motor_07_stopped_02.npz",
+      "sha256": "e86b22c9b3e12de8dd4f635ecf632c432695ca25c63e1d936adae7e78d6a5e38"
+    },
+    {
+      "run_id": "virtual_motor_07_normal_running_00",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 6230960557013573181,
+      "simulated_rpm": 227.98819999594915,
+      "archive": "raw/virtual_motor_07_normal_running_00.npz",
+      "sha256": "1b081280d3a6d393a7bec60a18761c8a454536d3ce33246eb4b64be5f6accda7"
+    },
+    {
+      "run_id": "virtual_motor_07_normal_running_01",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 460686848116547111,
+      "simulated_rpm": 171.02580514976486,
+      "archive": "raw/virtual_motor_07_normal_running_01.npz",
+      "sha256": "a18f67523b8d6fdaf09fab383be674ecdb9a3bb0e8fb172f8c9eef25cd520a99"
+    },
+    {
+      "run_id": "virtual_motor_07_normal_running_02",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "normal_running",
+      "seed": 141025073039267292,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_07_normal_running_02.npz",
+      "sha256": "dcafb4a0ec89c9326a51ca87fbc4e3b4af1210b0fa1a262c57e43cabde344f0c"
+    },
+    {
+      "run_id": "virtual_motor_07_increased_load_00",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 8295431808334765712,
+      "simulated_rpm": 212.43318246565224,
+      "archive": "raw/virtual_motor_07_increased_load_00.npz",
+      "sha256": "510efb23a31c70014edb0ad465feb9eb56d64ff6aeaded5379156a511ebf0d56"
+    },
+    {
+      "run_id": "virtual_motor_07_increased_load_01",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 29571520982624316,
+      "simulated_rpm": 377.7887322882036,
+      "archive": "raw/virtual_motor_07_increased_load_01.npz",
+      "sha256": "cc2e568b6dca40808b6dc8d0239586fc4f33a8b082278023ededfe19afe05cd1"
+    },
+    {
+      "run_id": "virtual_motor_07_increased_load_02",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "increased_load",
+      "seed": 681690732492105352,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_07_increased_load_02.npz",
+      "sha256": "8332eac688043f63db9e2e2ce0ba054660c48559658df94c5256b28042aa13b4"
+    },
+    {
+      "run_id": "virtual_motor_07_increased_vibration_00",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 8530216568330160356,
+      "simulated_rpm": 160.6354831382279,
+      "archive": "raw/virtual_motor_07_increased_vibration_00.npz",
+      "sha256": "a18f6ef6ef3f27219c10e60e8d5dd1c01ca909cf38d72742da7e3770ea75be72"
+    },
+    {
+      "run_id": "virtual_motor_07_increased_vibration_01",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 1866593798678783535,
+      "simulated_rpm": 110.65189098240454,
+      "archive": "raw/virtual_motor_07_increased_vibration_01.npz",
+      "sha256": "4951810ec96c315db7c6c24fc339a2658390a99d43834b81bc3505b74e55643e"
+    },
+    {
+      "run_id": "virtual_motor_07_increased_vibration_02",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "increased_vibration",
+      "seed": 2714141111342447470,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_07_increased_vibration_02.npz",
+      "sha256": "e9cff8f04ab663f8381106953638c30b19835de28a71b8d92de03a00c3ae68de"
+    },
+    {
+      "run_id": "virtual_motor_07_warmer_operation_00",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 2101113580009580015,
+      "simulated_rpm": 382.3778872824842,
+      "archive": "raw/virtual_motor_07_warmer_operation_00.npz",
+      "sha256": "51bb1363f52fef15fc4053602e7484e6e2c812429ae4362b81813bc736d90584"
+    },
+    {
+      "run_id": "virtual_motor_07_warmer_operation_01",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 4255002411648222887,
+      "simulated_rpm": 397.7669008935234,
+      "archive": "raw/virtual_motor_07_warmer_operation_01.npz",
+      "sha256": "4c82b4a7cefc6a5853c1df93c791882f3f3ef6a5d7ee644a8a82aa39a83aed2d"
+    },
+    {
+      "run_id": "virtual_motor_07_warmer_operation_02",
+      "motor_id": "virtual_motor_07",
+      "partition": "train",
+      "scenario": "warmer_operation",
+      "seed": 7787550721335820423,
+      "simulated_rpm": 500.0,
+      "archive": "raw/virtual_motor_07_warmer_operation_02.npz",
+      "sha256": "3e41988da967df16f4e34e310a096266f1a119e11659d3c9163575c8ba8081a7"
+    }
+  ],
+  "files": {
+    "windows.csv": {
+      "sha256": "cb0185e1779b26140f5ba5058d493d0d73694d3b2d8f4d77b38ead5b1069fd58"
+    },
+    "train.npz": {
+      "sha256": "1c355e3e9be676e0d23b9027d659bb291958df76a2d401ec7f26d072c6af2e75"
+    },
+    "validation.npz": {
+      "sha256": "86dd729796abf128ac27186ab1993dd17ae4f6adae77e93f74d58c7e36c31cbc"
+    },
+    "test.npz": {
+      "sha256": "5c9ed90de250955be3df0736d5dde1b735694a35fce1a5f6c0d962bbbf0e82b1"
+    },
+    "README.md": {
+      "sha256": "0b9e7cfbbaf923bb308d6dbf466eedcc695d6787c5051af5b6fe81305c1b7df6"
+    }
+  },
+  "summary": {
+    "run_count": 120,
+    "window_count": 14400,
+    "raw_sample_instants": 1440000,
+    "training_eligible_windows": 13013,
+    "labels_all_windows": {
+      "stopped": 2880,
+      "normal_running": 3600,
+      "transition": 1027,
+      "increased_load": 2400,
+      "increased_vibration": 2400,
+      "warmer_operation": 2093
+    },
+    "partitions": {
+      "train": {
+        "eligible_windows": 8130,
+        "run_count": 75,
+        "profiles": [
+          "virtual_motor_00",
+          "virtual_motor_01",
+          "virtual_motor_02",
+          "virtual_motor_06",
+          "virtual_motor_07"
+        ],
+        "labels": {
+          "stopped": 1755,
+          "normal_running": 2070,
+          "increased_load": 1500,
+          "increased_vibration": 1500,
+          "warmer_operation": 1305
+        }
+      },
+      "validation": {
+        "eligible_windows": 1647,
+        "run_count": 15,
+        "profiles": [
+          "virtual_motor_05"
+        ],
+        "labels": {
+          "stopped": 351,
+          "normal_running": 414,
+          "increased_load": 300,
+          "increased_vibration": 300,
+          "warmer_operation": 282
+        }
+      },
+      "test": {
+        "eligible_windows": 3236,
+        "run_count": 30,
+        "profiles": [
+          "virtual_motor_03",
+          "virtual_motor_04"
+        ],
+        "labels": {
+          "stopped": 702,
+          "normal_running": 828,
+          "increased_load": 600,
+          "increased_vibration": 600,
+          "warmer_operation": 506
+        }
+      }
+    }
+  }
+}

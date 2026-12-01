@@ -1,0 +1,242 @@
+{
+  "format_version": 1,
+  "feature_columns": [
+    "vib_rms",
+    "vib_peak",
+    "crest_factor",
+    "dominant_frequency",
+    "low_band_energy",
+    "high_band_energy",
+    "current_rms",
+    "current_mean",
+    "temperature",
+    "temperature_slope",
+    "fusion_score",
+    "vib_rms_relative_to_baseline",
+    "vib_peak_relative_to_baseline",
+    "low_band_energy_relative_to_baseline",
+    "high_band_energy_relative_to_baseline",
+    "current_rms_relative_to_baseline",
+    "current_mean_relative_to_baseline",
+    "temperature_change",
+    "high_band_fraction"
+  ],
+  "fault_labels": [
+    "healthy",
+    "bearing_wear",
+    "imbalance",
+    "misalignment"
+  ],
+  "preprocessing": {
+    "kind": "healthy_baseline_v1",
+    "denominator_floor": 1e-09,
+    "raw_feature_columns": [
+      "vib_rms",
+      "vib_peak",
+      "crest_factor",
+      "dominant_frequency",
+      "low_band_energy",
+      "high_band_energy",
+      "current_rms",
+      "current_mean",
+      "temperature",
+      "temperature_slope",
+      "fusion_score"
+    ],
+    "reference_policy": "Explicit known-healthy reference per actuator; never infer health from the first arbitrary observation."
+  },
+  "internal_classes": [
+    "bearing_wear",
+    "healthy",
+    "imbalance",
+    "misalignment"
+  ],
+  "tree_count": 30,
+  "node_count": 1438,
+  "model_sha256": "03c761c12cd3f459c95904c8663337056e562c4451a90c5c7aa8780b504aff9b",
+  "dataset_sha256": "c989f2b427dbea4b5a9e2ebfada2c5d3e600ba6d5e50609ddbe1a7cc8788476a",
+  "header_sha256": "53224a8392b10c1094578032a06d861d2ea1d934832756bb13e70c45e3256776",
+  "firmware_config_sha256": "db7647f5ab8043b79447c169fc824dd996818647c5239c8471323b33e573b333",
+  "config": {
+    "simulation": {
+      "seed": 42,
+      "runs_per_condition": 12,
+      "cycles_per_run": 100,
+      "sample_rate_hz": 1000,
+      "window_seconds": 1.0,
+      "cycle_interval_seconds": 60.0,
+      "severity_exponent": 1.0
+    },
+    "signals": {
+      "shaft_frequency_hz": 30.0,
+      "shaft_variation_hz": 2.0,
+      "load_range": [
+        0.8,
+        1.2
+      ],
+      "ambient_c_range": [
+        22.0,
+        30.0
+      ],
+      "baseline_scale_range": [
+        0.85,
+        1.15
+      ],
+      "noise_scale_range": [
+        0.8,
+        1.3
+      ],
+      "vibration_fundamental": 0.12,
+      "vibration_second_harmonic": 0.02,
+      "vibration_noise_std": 0.035,
+      "current_baseline_a": 1.2,
+      "current_ripple_a": 0.08,
+      "current_noise_std_a": 0.04,
+      "temperature_noise_std_c": 0.15,
+      "temperature_rise_c": 8.0,
+      "thermal_time_constant_seconds": 240.0,
+      "bearing_highpass_hz": 180.0,
+      "bearing_resonance_hz": 320.0,
+      "impact_decay_seconds": 0.008,
+      "impact_rate_hz": 20.0
+    },
+    "faults": {
+      "healthy": {
+        "fundamental_gain": 0.0,
+        "harmonic_gain": 0.0,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.0,
+        "temperature_gain_c": 0.0
+      },
+      "bearing_wear": {
+        "fundamental_gain": 0.04,
+        "harmonic_gain": 0.02,
+        "broadband_gain": 0.22,
+        "impact_gain": 0.7,
+        "current_gain_a": 0.35,
+        "temperature_gain_c": 13.0
+      },
+      "imbalance": {
+        "fundamental_gain": 0.45,
+        "harmonic_gain": 0.03,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.24,
+        "temperature_gain_c": 7.0
+      },
+      "misalignment": {
+        "fundamental_gain": 0.13,
+        "harmonic_gain": 0.38,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.4,
+        "temperature_gain_c": 10.0
+      }
+    },
+    "corruption": {
+      "noise_probability": 0.0,
+      "noise_multiplier": 8.0,
+      "dropout_probability": 0.0
+    },
+    "processing": {
+      "vibration_filter": {
+        "order": 2,
+        "lowcut_hz": 5.0,
+        "highcut_hz": 450.0
+      },
+      "fft": {
+        "window": "hann",
+        "remove_mean": true
+      },
+      "features": {
+        "band_split_hz": 180.0,
+        "vibration_rms_floor": 1e-12
+      }
+    },
+    "fusion": {
+      "base_weights": {
+        "vibration": 0.5,
+        "current": 0.3,
+        "temperature": 0.2
+      },
+      "anomaly_ranges": {
+        "vib_rms": [
+          0.1,
+          0.4
+        ],
+        "high_band_energy": [
+          0.001,
+          0.04
+        ],
+        "current_rms": [
+          1.25,
+          1.8
+        ],
+        "temperature": [
+          35.0,
+          50.0
+        ],
+        "temperature_slope": [
+          0.002,
+          0.025
+        ]
+      },
+      "reliability": {
+        "vibration_noise_band_hz": [
+          80.0,
+          160.0
+        ],
+        "vibration_noise_limit": 0.07,
+        "current_noise_limit_a": 0.08,
+        "temperature_rate_limit_c_per_second": 0.05,
+        "vibration_valid_range": [
+          -10.0,
+          10.0
+        ],
+        "current_valid_range_a": [
+          -10.0,
+          10.0
+        ],
+        "temperature_valid_range_c": [
+          -40.0,
+          150.0
+        ]
+      }
+    },
+    "risk": {
+      "low_health_min": 70.0,
+      "medium_health_min": 40.0
+    },
+    "rul": {
+      "history_samples": 15,
+      "failure_health": 20.0,
+      "minimum_samples": 5,
+      "minimum_degradation_per_cycle": 0.05,
+      "minimum_r_squared": 0.25
+    },
+    "model": {
+      "n_estimators": 30,
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "random_state": 42,
+      "split": {
+        "train_runs_per_class": 8,
+        "validation_runs_per_class": 2,
+        "test_runs_per_class": 2
+      }
+    }
+  },
+  "training_versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.2",
+    "scikit_learn": "1.9.0",
+    "joblib": "1.6.0"
+  },
+  "host_compiler": "Apple clang version 15.0.0 (clang-1500.3.9.4)",
+  "host_layout": {
+    "model_table_bytes": 46572,
+    "node_bytes": 16
+  },
+  "numeric_contract": "float32 inputs; double64 thresholds, leaf probabilities and sequential accumulation; no fast-math"
+}

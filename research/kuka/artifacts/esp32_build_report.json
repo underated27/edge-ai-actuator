@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "target": "esp32dev",
+  "scope": "Feature-input replay only; no board flash, raw-DSP, hardware timing or energy validation.",
+  "ram_used_bytes": 21464,
+  "ram_capacity_bytes": 327680,
+  "flash_used_bytes": 300481,
+  "flash_capacity_bytes": 1310720,
+  "firmware_bin_sha256": "96afa1cf4093b7fc1ec67be8266cc65a646fc6bf4ba1dd7ceb83c2403021e16d",
+  "model_header_sha256": "5d5d2a941dd6a2d3774e09d3c52bf0ea189440ff107f0cbf5ef99b5405daba74"
+}

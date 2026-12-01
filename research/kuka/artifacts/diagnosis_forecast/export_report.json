@@ -1,0 +1,11 @@
+{
+  "routine_inputs": 790,
+  "diagnostic_status_mismatches": 0,
+  "max_condition_index_error": 0.0,
+  "forecast_inputs": 296,
+  "max_forecast_error": 8.881784197001252e-16,
+  "history_feature_cases": 2,
+  "header_sha256": "34bd081487e973b05b2caea3ac1dd521138f847269340caeec677364c4a7b5a9",
+  "system_model_sha256": "b8e9f7b6567a2ccbb75caf3c7e58b20fa8c1daf1bc6cdfd18849421740b42e16",
+  "scope": "Feature-input host parity and condition-index forecast. No raw DSP, physical fault cause or RUL validation."
+}

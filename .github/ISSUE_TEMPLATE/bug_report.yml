@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible software or firmware problem.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: dropdown
+    id: track
+    attributes:
+      label: Project track
+      options: [Python/dashboard, Wokwi demonstration, Live motor hardware, KUKA research, Documentation]
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps and actual output
+      description: Include the exact command, model/dataset version and expected behavior. Remove credentials and private logs.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python/library versions, compiler or PlatformIO target, and relevant hardware details.

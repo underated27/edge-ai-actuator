@@ -1,0 +1,659 @@
+{
+  "format_version": 1,
+  "kind": "actuator_feature_dataset",
+  "feature_columns": [
+    "vib_rms",
+    "vib_peak",
+    "crest_factor",
+    "dominant_frequency",
+    "low_band_energy",
+    "high_band_energy",
+    "current_rms",
+    "current_mean",
+    "temperature",
+    "temperature_slope",
+    "fusion_score"
+  ],
+  "sensor_columns": [
+    "vibration",
+    "current",
+    "temperature"
+  ],
+  "fault_labels": [
+    "healthy",
+    "bearing_wear",
+    "imbalance",
+    "misalignment"
+  ],
+  "config": {
+    "simulation": {
+      "seed": 42,
+      "runs_per_condition": 2,
+      "cycles_per_run": 12,
+      "sample_rate_hz": 1000,
+      "window_seconds": 1.0,
+      "cycle_interval_seconds": 60.0,
+      "severity_exponent": 1.0
+    },
+    "signals": {
+      "shaft_frequency_hz": 30.0,
+      "shaft_variation_hz": 2.0,
+      "load_range": [
+        0.8,
+        1.2
+      ],
+      "ambient_c_range": [
+        22.0,
+        30.0
+      ],
+      "baseline_scale_range": [
+        0.85,
+        1.15
+      ],
+      "noise_scale_range": [
+        0.8,
+        1.3
+      ],
+      "vibration_fundamental": 0.12,
+      "vibration_second_harmonic": 0.02,
+      "vibration_noise_std": 0.035,
+      "current_baseline_a": 1.2,
+      "current_ripple_a": 0.08,
+      "current_noise_std_a": 0.04,
+      "temperature_noise_std_c": 0.15,
+      "temperature_rise_c": 8.0,
+      "thermal_time_constant_seconds": 240.0,
+      "bearing_highpass_hz": 180.0,
+      "bearing_resonance_hz": 320.0,
+      "impact_decay_seconds": 0.008,
+      "impact_rate_hz": 20.0
+    },
+    "faults": {
+      "healthy": {
+        "fundamental_gain": 0.0,
+        "harmonic_gain": 0.0,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.0,
+        "temperature_gain_c": 0.0
+      },
+      "bearing_wear": {
+        "fundamental_gain": 0.04,
+        "harmonic_gain": 0.02,
+        "broadband_gain": 0.22,
+        "impact_gain": 0.7,
+        "current_gain_a": 0.35,
+        "temperature_gain_c": 13.0
+      },
+      "imbalance": {
+        "fundamental_gain": 0.45,
+        "harmonic_gain": 0.03,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.24,
+        "temperature_gain_c": 7.0
+      },
+      "misalignment": {
+        "fundamental_gain": 0.13,
+        "harmonic_gain": 0.38,
+        "broadband_gain": 0.0,
+        "impact_gain": 0.0,
+        "current_gain_a": 0.4,
+        "temperature_gain_c": 10.0
+      }
+    },
+    "corruption": {
+      "noise_probability": 0.0,
+      "noise_multiplier": 8.0,
+      "dropout_probability": 0.0
+    },
+    "fusion": {
+      "base_weights": {
+        "vibration": 0.5,
+        "current": 0.3,
+        "temperature": 0.2
+      },
+      "anomaly_ranges": {
+        "vib_rms": [
+          0.1,
+          0.4
+        ],
+        "high_band_energy": [
+          0.001,
+          0.04
+        ],
+        "current_rms": [
+          1.25,
+          1.8
+        ],
+        "temperature": [
+          35.0,
+          50.0
+        ],
+        "temperature_slope": [
+          0.002,
+          0.025
+        ]
+      },
+      "reliability": {
+        "vibration_noise_band_hz": [
+          80.0,
+          160.0
+        ],
+        "vibration_noise_limit": 0.07,
+        "current_noise_limit_a": 0.08,
+        "temperature_rate_limit_c_per_second": 0.05,
+        "vibration_valid_range": [
+          -10.0,
+          10.0
+        ],
+        "current_valid_range_a": [
+          -10.0,
+          10.0
+        ],
+        "temperature_valid_range_c": [
+          -40.0,
+          150.0
+        ]
+      }
+    },
+    "risk": {
+      "low_health_min": 70.0,
+      "medium_health_min": 40.0
+    },
+    "rul": {
+      "history_samples": 15,
+      "failure_health": 20.0
+    },
+    "model": {
+      "n_estimators": 30,
+      "max_depth": 6,
+      "min_samples_leaf": 2,
+      "random_state": 42
+    },
+    "processing": {
+      "vibration_filter": {
+        "order": 2,
+        "lowcut_hz": 5.0,
+        "highcut_hz": 450.0
+      },
+      "fft": {
+        "window": "hann",
+        "remove_mean": true
+      },
+      "features": {
+        "band_split_hz": 180.0,
+        "vibration_rms_floor": 1e-12
+      }
+    }
+  },
+  "source": {
+    "directory": "/Users/harris/Documents/EmbeddedSystemDesign/edge-ai-actuator/data/raw/smoke",
+    "manifest_sha256": "ef2098473d6cd12f125eb44c01c43d1a030cd86e8fb7b929d43746f136a927f9",
+    "manifest": {
+      "format_version": 1,
+      "config": {
+        "simulation": {
+          "seed": 42,
+          "runs_per_condition": 2,
+          "cycles_per_run": 12,
+          "sample_rate_hz": 1000,
+          "window_seconds": 1.0,
+          "cycle_interval_seconds": 60.0,
+          "severity_exponent": 1.0
+        },
+        "signals": {
+          "shaft_frequency_hz": 30.0,
+          "shaft_variation_hz": 2.0,
+          "load_range": [
+            0.8,
+            1.2
+          ],
+          "ambient_c_range": [
+            22.0,
+            30.0
+          ],
+          "baseline_scale_range": [
+            0.85,
+            1.15
+          ],
+          "noise_scale_range": [
+            0.8,
+            1.3
+          ],
+          "vibration_fundamental": 0.12,
+          "vibration_second_harmonic": 0.02,
+          "vibration_noise_std": 0.035,
+          "current_baseline_a": 1.2,
+          "current_ripple_a": 0.08,
+          "current_noise_std_a": 0.04,
+          "temperature_noise_std_c": 0.15,
+          "temperature_rise_c": 8.0,
+          "thermal_time_constant_seconds": 240.0,
+          "bearing_highpass_hz": 180.0,
+          "bearing_resonance_hz": 320.0,
+          "impact_decay_seconds": 0.008,
+          "impact_rate_hz": 20.0
+        },
+        "faults": {
+          "healthy": {
+            "fundamental_gain": 0.0,
+            "harmonic_gain": 0.0,
+            "broadband_gain": 0.0,
+            "impact_gain": 0.0,
+            "current_gain_a": 0.0,
+            "temperature_gain_c": 0.0
+          },
+          "bearing_wear": {
+            "fundamental_gain": 0.04,
+            "harmonic_gain": 0.02,
+            "broadband_gain": 0.22,
+            "impact_gain": 0.7,
+            "current_gain_a": 0.35,
+            "temperature_gain_c": 13.0
+          },
+          "imbalance": {
+            "fundamental_gain": 0.45,
+            "harmonic_gain": 0.03,
+            "broadband_gain": 0.0,
+            "impact_gain": 0.0,
+            "current_gain_a": 0.24,
+            "temperature_gain_c": 7.0
+          },
+          "misalignment": {
+            "fundamental_gain": 0.13,
+            "harmonic_gain": 0.38,
+            "broadband_gain": 0.0,
+            "impact_gain": 0.0,
+            "current_gain_a": 0.4,
+            "temperature_gain_c": 10.0
+          }
+        },
+        "corruption": {
+          "noise_probability": 0.0,
+          "noise_multiplier": 8.0,
+          "dropout_probability": 0.0
+        },
+        "fusion": {
+          "base_weights": {
+            "vibration": 0.5,
+            "current": 0.3,
+            "temperature": 0.2
+          }
+        },
+        "risk": {
+          "low_health_min": 70.0,
+          "medium_health_min": 40.0
+        },
+        "rul": {
+          "history_samples": 15,
+          "failure_health": 20.0
+        },
+        "model": {
+          "n_estimators": 30,
+          "max_depth": 6,
+          "min_samples_leaf": 2,
+          "random_state": 42
+        }
+      },
+      "units": {
+        "vibration": "arbitrary amplitude",
+        "current": "A",
+        "temperature": "degC",
+        "elapsed_seconds": "s",
+        "cycle": "cycle"
+      },
+      "sensor_arrays": [
+        "vibration",
+        "current",
+        "temperature"
+      ],
+      "annotation_arrays": [
+        "cycle",
+        "elapsed_seconds",
+        "severity"
+      ],
+      "runs": [
+        {
+          "run_id": "healthy_000",
+          "fault": "healthy",
+          "seed": 16138347438539916964,
+          "archive": "healthy_000.npz",
+          "metadata": {
+            "shaft_frequency_hz": 31.728361847060697,
+            "load": 1.0679250065307997,
+            "ambient_c": 27.463419048359775,
+            "baseline_scale": 1.013080936428553,
+            "noise_scale": 1.0994598513831149,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "healthy_001",
+          "fault": "healthy",
+          "seed": 134183728835869882,
+          "archive": "healthy_001.npz",
+          "metadata": {
+            "shaft_frequency_hz": 31.652036466644407,
+            "load": 0.9176557279229918,
+            "ambient_c": 22.493787288050175,
+            "baseline_scale": 1.12167161381782,
+            "noise_scale": 1.2326168752034103,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "bearing_wear_000",
+          "fault": "bearing_wear",
+          "seed": 11601846009883706861,
+          "archive": "bearing_wear_000.npz",
+          "metadata": {
+            "shaft_frequency_hz": 28.0869256511869,
+            "load": 1.0124093773032938,
+            "ambient_c": 23.9666881609127,
+            "baseline_scale": 1.0105026562694734,
+            "noise_scale": 0.9930649662723268,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "bearing_wear_001",
+          "fault": "bearing_wear",
+          "seed": 3747978530954135749,
+          "archive": "bearing_wear_001.npz",
+          "metadata": {
+            "shaft_frequency_hz": 30.10609955401742,
+            "load": 1.1709718378393177,
+            "ambient_c": 28.54194606871929,
+            "baseline_scale": 0.9298885456213206,
+            "noise_scale": 1.157316446626295,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "imbalance_000",
+          "fault": "imbalance",
+          "seed": 9900477637622965334,
+          "archive": "imbalance_000.npz",
+          "metadata": {
+            "shaft_frequency_hz": 30.77377588246303,
+            "load": 0.9048419984063384,
+            "ambient_c": 24.824226260996824,
+            "baseline_scale": 1.0363127634691967,
+            "noise_scale": 0.9663885540103163,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "imbalance_001",
+          "fault": "imbalance",
+          "seed": 661281422688282993,
+          "archive": "imbalance_001.npz",
+          "metadata": {
+            "shaft_frequency_hz": 28.193329335586014,
+            "load": 1.1717272666345004,
+            "ambient_c": 28.746005031488785,
+            "baseline_scale": 1.0800121486376415,
+            "noise_scale": 0.9912532518006331,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "misalignment_000",
+          "fault": "misalignment",
+          "seed": 3011106312394044631,
+          "archive": "misalignment_000.npz",
+          "metadata": {
+            "shaft_frequency_hz": 29.11911374280062,
+            "load": 0.9437823829456293,
+            "ambient_c": 27.823245538586765,
+            "baseline_scale": 1.1180920446715639,
+            "noise_scale": 0.9629245123428127,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        },
+        {
+          "run_id": "misalignment_001",
+          "fault": "misalignment",
+          "seed": 16176970332176372554,
+          "archive": "misalignment_001.npz",
+          "metadata": {
+            "shaft_frequency_hz": 30.281165171463076,
+            "load": 1.1920805696684498,
+            "ambient_c": 23.21909767849781,
+            "baseline_scale": 1.0234355134591655,
+            "noise_scale": 0.9618092791879417,
+            "corruption": {
+              "vibration": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "current": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              },
+              "temperature": {
+                "noisy_cycles": [],
+                "dropout_cycles": []
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "PyYAML": "6.0.3"
+  },
+  "runs": [
+    {
+      "run_id": "healthy_000",
+      "fault": "healthy",
+      "seed": 16138347438539916964,
+      "archive": "healthy_000.npz",
+      "sha256": "b195492794514a87fe5375ad8fe725f03831eabc1a1414169d2fedc39a60550d",
+      "row_start": 0,
+      "row_stop": 12,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "healthy_001",
+      "fault": "healthy",
+      "seed": 134183728835869882,
+      "archive": "healthy_001.npz",
+      "sha256": "1374ea245c8ded4346f36c9b5ea9bdfb90a2af878093de007e0e25fbd38fb669",
+      "row_start": 12,
+      "row_stop": 24,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "bearing_wear_000",
+      "fault": "bearing_wear",
+      "seed": 11601846009883706861,
+      "archive": "bearing_wear_000.npz",
+      "sha256": "79cfa125f7325751aaf3750ab3bb24e38bbef42ae9a55123f9d1ad97f1e83c66",
+      "row_start": 24,
+      "row_stop": 36,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "bearing_wear_001",
+      "fault": "bearing_wear",
+      "seed": 3747978530954135749,
+      "archive": "bearing_wear_001.npz",
+      "sha256": "5054bcd9e0ac848a38aafaba579a7ef56413aaa4c69755790f6a1116425cae99",
+      "row_start": 36,
+      "row_stop": 48,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "imbalance_000",
+      "fault": "imbalance",
+      "seed": 9900477637622965334,
+      "archive": "imbalance_000.npz",
+      "sha256": "2a7c430de8325f7d4c91504043d2f777daf205d319674de73c2311d85cdcd80a",
+      "row_start": 48,
+      "row_stop": 60,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "imbalance_001",
+      "fault": "imbalance",
+      "seed": 661281422688282993,
+      "archive": "imbalance_001.npz",
+      "sha256": "c2315a35460dd9d51dd81dde41308ebf5e984941b1b3ba454592d4799f17059d",
+      "row_start": 60,
+      "row_stop": 72,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "misalignment_000",
+      "fault": "misalignment",
+      "seed": 3011106312394044631,
+      "archive": "misalignment_000.npz",
+      "sha256": "f362256a66e3dda1f2d93f841a61f0777d7abd01db939c6dae2bcedf3cfe5adb",
+      "row_start": 72,
+      "row_stop": 84,
+      "classification_ready_rows": 12
+    },
+    {
+      "run_id": "misalignment_001",
+      "fault": "misalignment",
+      "seed": 16176970332176372554,
+      "archive": "misalignment_001.npz",
+      "sha256": "5ce96c63df3c56c048c0931f49d0ec084784c1ceac4675418e9bb1e0b9659128",
+      "row_start": 84,
+      "row_stop": 96,
+      "classification_ready_rows": 12
+    }
+  ],
+  "row_count": 96,
+  "classification_ready_rows": 96,
+  "fusion_available_rows": 96,
+  "class_counts": {
+    "healthy": {
+      "rows": 24,
+      "classification_ready_rows": 24,
+      "runs": 2
+    },
+    "bearing_wear": {
+      "rows": 24,
+      "classification_ready_rows": 24,
+      "runs": 2
+    },
+    "imbalance": {
+      "rows": 24,
+      "classification_ready_rows": 24,
+      "runs": 2
+    },
+    "misalignment": {
+      "rows": 24,
+      "classification_ready_rows": 24,
+      "runs": 2
+    }
+  },
+  "row_policy": "All source cycles retained, including incomplete and zero-severity rows; filter classification_ready explicitly for classifier use.",
+  "split_policy": "No split assigned. Group by run_id before fitting or evaluating any learned transform or model.",
+  "files": {
+    "features.npz": {
+      "sha256": "65d4f8cc32bb7af9b0c90960f53e343b64ec67a4d2341f3449d6b11ae9bc0662"
+    },
+    "features.csv": {
+      "sha256": "a2a04bfcb06c9902738d987be197be18be21b1aee0c2c4f046c9dd7cf9e8612d"
+    }
+  }
+}

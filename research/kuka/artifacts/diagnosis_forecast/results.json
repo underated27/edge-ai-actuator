@@ -1,0 +1,315 @@
+{
+  "project_title": "Edge AI Based Robotic Actuator Fault Diagnosis and Degradation Prediction",
+  "protocol": {
+    "version": 2,
+    "project_title": "Edge AI Based Robotic Actuator Fault Diagnosis and Degradation Prediction",
+    "scope": "Diagnosis of supported experimental states plus forecasting a derived condition indicator as a degradation proxy.",
+    "evaluation_status": "Development extension after the earlier pilot was inspected; not new independent or blind test evidence.",
+    "signal_rate_hz": 100,
+    "diagnostic_states": {
+      "0": "HEALTHY_REFERENCE_PHASE",
+      "1": "POST_CRASH_PHASE"
+    },
+    "unsupported_diagnoses": [
+      "bearing wear",
+      "imbalance",
+      "misalignment",
+      "oil leaking",
+      "oil partially drained",
+      "oil fully drained"
+    ],
+    "diagnostic_alpha": 0.1,
+    "diagnostic_rule": "Reuse the frozen binary forest; average class scores over six motions; class-specific calibration sets using the original healthy/event calibration partitions. Empty or multiple candidate sets are explicit unknown/ambiguous outputs. No exchangeability or calibrated probability guarantee is assumed.",
+    "condition_index": "Maximum across six motions of fixed 0.5/0.3/0.2 vibration/current/temperature fusion of robust feature deviations; range 0 to 50, not physical wear or health percent.",
+    "indicator_reference": "Only original healthy-training records in October 2022, all before 20 October 2022; the same reference is used for both forecast folds.",
+    "history_records": 5,
+    "maximum_gap_minutes": 180,
+    "forecast_horizon_minutes": 150,
+    "target_tolerance_minutes": 20,
+    "forecast_features": [
+      "last_index",
+      "history_mean",
+      "slope_times_horizon",
+      "history_std",
+      "last_gap_over_horizon",
+      "last_vibration_score",
+      "last_current_score",
+      "last_temperature_score"
+    ],
+    "forecast_models": [
+      "persistence",
+      "past_linear_trend",
+      "train_mean",
+      "ridge"
+    ],
+    "ridge_alpha": 10.0,
+    "minimum_training_examples": 20,
+    "minimum_calibration_examples": 3,
+    "prediction_intervals": "Not provided; sparse dependent calibration data do not establish reliable future coverage.",
+    "folds": [
+      {
+        "name": "early_healthy",
+        "train_end": "2022-10-19T23:59:59",
+        "calibration_end": "2022-10-22T23:59:59",
+        "test_end": "2022-10-25T23:59:59"
+      },
+      {
+        "name": "later_post_crash",
+        "train_end": "2023-06-27T23:59:59",
+        "calibration_end": "2023-06-29T23:59:59",
+        "test_end": "2023-10-31T23:59:59"
+      }
+    ],
+    "purging": "History, origin and target must all belong to the same partition; all consecutive history gaps must be at most 180 minutes. Inputs use only history up to the origin. The target is the closest future recording within 150 +/- 20 minutes, and its actual time is not an input.",
+    "physical_rul_status": "UNVALIDATED_NO_FAILURE_TARGET",
+    "deployment": "Recorded-feature replay only. Raw DSP, physical diagnosis, hardware timing and energy require separate validation."
+  },
+  "protocol_sha256": "fcc72c1db43267ad0dbc84a2023675a07b5bb1802bafae9cd156212812658d7d",
+  "source_features_sha256": "0aa1f06648d78f5e7dcfbda013d8f507ee2551ed25c26353be6a5aec70fa4c6c",
+  "source_model_sha256": "d0efda61c9c164385d23d808114af0207118cc1f85d36001e442920da9ad0c8d",
+  "implementation_sha256": {
+    "system.py": "404072c23f3d8f6c320a8e44691937824783768bdb4d44e4a0494cf03bf96482",
+    "diagnosis.py": "1aab7a9655069a95a72e016c5e652f8143e5c0e17f2b256452111f74a9fae721",
+    "forecast.py": "ab260b36ce21e0bfcb206d19ac9a4e1f3511d90c635360a875005d851e5a6d62"
+  },
+  "system_model_sha256": "b8e9f7b6567a2ccbb75caf3c7e58b20fa8c1daf1bc6cdfd18849421740b42e16",
+  "diagnosis": {
+    "records": 169,
+    "supported_state_coverage": 0.3668639053254438,
+    "singleton_correct_records": 62,
+    "singleton_wrong_records": 0,
+    "overall_correct_fraction_including_abstentions": 0.3668639053254438,
+    "accuracy_on_singletons": 1.0,
+    "candidate_set_contains_documented_state": 0.3668639053254438,
+    "status_counts": {
+      "SUPPORTED_STATE": 62,
+      "UNKNOWN_INPUT_STATE": 107,
+      "AMBIGUOUS_SUPPORTED_STATES": 0,
+      "SENSOR_INPUT_UNAVAILABLE": 0
+    },
+    "per_documented_state": {
+      "HEALTHY_REFERENCE_PHASE": {
+        "records": 55,
+        "correct_singletons": 48
+      },
+      "POST_CRASH_PHASE": {
+        "records": 114,
+        "correct_singletons": 14
+      }
+    },
+    "calibration_counts": [
+      63,
+      9
+    ],
+    "class_set_limits": [
+      0.01157407407407407,
+      0.04218193843193829
+    ]
+  },
+  "indicator_reference_records": 120,
+  "forecast_example_count": 306,
+  "forecast_folds": {
+    "early_healthy": {
+      "boundaries": {
+        "name": "early_healthy",
+        "train_end": "2022-10-19T23:59:59",
+        "calibration_end": "2022-10-22T23:59:59",
+        "test_end": "2022-10-25T23:59:59"
+      },
+      "counts": {
+        "train": 108,
+        "calibration": 51,
+        "test": 44
+      },
+      "metrics": {
+        "train": {
+          "persistence": {
+            "examples": 108,
+            "mae_condition_index_units": 0.098968824184824,
+            "rmse_condition_index_units": 0.15053050224306846,
+            "mean_error": 0.0051569750629035386
+          },
+          "past_linear_trend": {
+            "examples": 108,
+            "mae_condition_index_units": 0.13527999598894708,
+            "rmse_condition_index_units": 0.20180120685743239,
+            "mean_error": -0.011335836759614373
+          },
+          "train_mean": {
+            "examples": 108,
+            "mae_condition_index_units": 0.07528207166760541,
+            "rmse_condition_index_units": 0.10842606334023516,
+            "mean_error": -4.3175339846533866e-17
+          },
+          "ridge": {
+            "examples": 108,
+            "mae_condition_index_units": 0.06360423300444225,
+            "rmse_condition_index_units": 0.09869194320050302,
+            "mean_error": -3.0839528461809905e-17
+          }
+        },
+        "calibration": {
+          "persistence": {
+            "examples": 51,
+            "mae_condition_index_units": 0.06819741654705719,
+            "rmse_condition_index_units": 0.08464869554590299,
+            "mean_error": -0.007387411806030561
+          },
+          "past_linear_trend": {
+            "examples": 51,
+            "mae_condition_index_units": 0.07799327357936946,
+            "rmse_condition_index_units": 0.09901073782504977,
+            "mean_error": -0.001385092709469054
+          },
+          "train_mean": {
+            "examples": 51,
+            "mae_condition_index_units": 0.06173607698895831,
+            "rmse_condition_index_units": 0.07590744571374969,
+            "mean_error": -0.0004950645689646612
+          },
+          "ridge": {
+            "examples": 51,
+            "mae_condition_index_units": 0.9968267856755273,
+            "rmse_condition_index_units": 6.599935055375804,
+            "mean_error": 0.9019347968462267
+          }
+        },
+        "test": {
+          "persistence": {
+            "examples": 44,
+            "mae_condition_index_units": 0.053066119394247394,
+            "rmse_condition_index_units": 0.06021157172984323,
+            "mean_error": -0.001527269262350909
+          },
+          "past_linear_trend": {
+            "examples": 44,
+            "mae_condition_index_units": 0.06415505424168165,
+            "rmse_condition_index_units": 0.07674914936153689,
+            "mean_error": -0.0010615793285689403
+          },
+          "train_mean": {
+            "examples": 44,
+            "mae_condition_index_units": 0.053039997850423376,
+            "rmse_condition_index_units": 0.06312317669490616,
+            "mean_error": -0.021845591460012494
+          },
+          "ridge": {
+            "examples": 44,
+            "mae_condition_index_units": 0.0637707755666385,
+            "rmse_condition_index_units": 0.07649594300119898,
+            "mean_error": -0.041513239719203766
+          }
+        }
+      },
+      "training_last_target": "2022-10-19T23:11:14",
+      "test_first_history": "2022-10-23T01:12:26"
+    },
+    "later_post_crash": {
+      "boundaries": {
+        "name": "later_post_crash",
+        "train_end": "2023-06-27T23:59:59",
+        "calibration_end": "2023-06-29T23:59:59",
+        "test_end": "2023-10-31T23:59:59"
+      },
+      "counts": {
+        "train": 225,
+        "calibration": 9,
+        "test": 62
+      },
+      "metrics": {
+        "train": {
+          "persistence": {
+            "examples": 225,
+            "mae_condition_index_units": 0.07977214160647443,
+            "rmse_condition_index_units": 0.11785238745616408,
+            "mean_error": 0.0009032968946327297
+          },
+          "past_linear_trend": {
+            "examples": 225,
+            "mae_condition_index_units": 0.10402422409249361,
+            "rmse_condition_index_units": 0.15611022156366666,
+            "mean_error": -0.008737164984779154
+          },
+          "train_mean": {
+            "examples": 225,
+            "mae_condition_index_units": 0.20585362003217236,
+            "rmse_condition_index_units": 0.47276789180272666,
+            "mean_error": -9.473903143468003e-17
+          },
+          "ridge": {
+            "examples": 225,
+            "mae_condition_index_units": 0.06254189135531375,
+            "rmse_condition_index_units": 0.09033161501226684,
+            "mean_error": -8.536381478228981e-17
+          }
+        },
+        "calibration": {
+          "persistence": {
+            "examples": 9,
+            "mae_condition_index_units": 0.04612388578119445,
+            "rmse_condition_index_units": 0.061787850832861826,
+            "mean_error": -0.014872182873458447
+          },
+          "past_linear_trend": {
+            "examples": 9,
+            "mae_condition_index_units": 0.06100305612846392,
+            "rmse_condition_index_units": 0.0736865955592403,
+            "mean_error": -0.005032840358743012
+          },
+          "train_mean": {
+            "examples": 9,
+            "mae_condition_index_units": 2.226970830663903,
+            "rmse_condition_index_units": 2.2277793022693904,
+            "mean_error": -2.226970830663903
+          },
+          "ridge": {
+            "examples": 9,
+            "mae_condition_index_units": 0.05222202676520392,
+            "rmse_condition_index_units": 0.0723622015730474,
+            "mean_error": -0.05063224174927742
+          }
+        },
+        "test": {
+          "persistence": {
+            "examples": 62,
+            "mae_condition_index_units": 0.09624326587028191,
+            "rmse_condition_index_units": 0.12312800054450626,
+            "mean_error": -0.0031394584021672885
+          },
+          "past_linear_trend": {
+            "examples": 62,
+            "mae_condition_index_units": 0.10337137144807676,
+            "rmse_condition_index_units": 0.1360279466728856,
+            "mean_error": -0.0002246114138750006
+          },
+          "train_mean": {
+            "examples": 62,
+            "mae_condition_index_units": 2.5335108840928866,
+            "rmse_condition_index_units": 2.5363534251959434,
+            "mean_error": -2.5335108840928866
+          },
+          "ridge": {
+            "examples": 62,
+            "mae_condition_index_units": 0.15000425365929693,
+            "rmse_condition_index_units": 0.1773016754074328,
+            "mean_error": -0.14712173588691752
+          }
+        }
+      },
+      "training_last_target": "2023-06-27T22:52:40",
+      "test_first_history": "2023-06-30T02:10:39"
+    }
+  },
+  "latest_archived_forecast": {
+    "status": "INSUFFICIENT_USABLE_RECENT_HISTORY",
+    "physical_rul": null,
+    "physical_rul_status": "UNVALIDATED_NO_FAILURE_TARGET"
+  },
+  "limitations": [
+    "Documented experimental states are not confirmed mechanical root causes.",
+    "The condition index is a derived proxy, not a measured percentage of physical degradation.",
+    "The target time is a nearby recorded observation at 150 +/- 20 minutes; no future value or actual target delay is an input.",
+    "Forecast intervals and physical RUL are not validated.",
+    "Diagnosis uses the previously inspected retrospective split; forecast folds are temporally ordered but remain development evidence on one asset."
+  ]
+}

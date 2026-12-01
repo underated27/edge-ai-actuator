@@ -1,0 +1,34 @@
+{
+  "model": "conditioned_reliable_fusion",
+  "scope": "Host C++ parity on identical feature inputs. No raw-DSP, hardware latency, energy or physical fault validation.",
+  "variants": {
+    "10240": {
+      "fingerprints": 1975,
+      "motion_vectors": 11850,
+      "decision_mismatches": 0,
+      "max_score_error": 7.105427357601002e-15,
+      "header_sha256": "f10679892f1c9cae1d41179c2d4aadc17f89fb4c29be860321d1d49b75758e0c"
+    },
+    "3200": {
+      "fingerprints": 1975,
+      "motion_vectors": 11850,
+      "decision_mismatches": 0,
+      "max_score_error": 3.552713678800501e-15,
+      "header_sha256": "e047d0143c09fb01be469a73248abb19ebb933e1ed28c3faef2a524d4e9f7b22"
+    },
+    "100": {
+      "fingerprints": 1975,
+      "motion_vectors": 11850,
+      "decision_mismatches": 0,
+      "max_score_error": 3.552713678800501e-15,
+      "header_sha256": "5d5d2a941dd6a2d3774e09d3c52bf0ea189440ff107f0cbf5ef99b5405daba74"
+    }
+  },
+  "replay_record_ids": [
+    "F_25_Nov_2022_11_50_46",
+    "F_26_Nov_2022_12_30_17",
+    "F_01_Oct_2023_02_02_33",
+    "F_01_Oct_2023_04_29_07"
+  ],
+  "model_joblib_sha256": "d0efda61c9c164385d23d808114af0207118cc1f85d36001e442920da9ad0c8d"
+}

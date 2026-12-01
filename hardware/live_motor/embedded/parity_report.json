@@ -1,0 +1,23 @@
+{
+  "dataset": {
+    "rows": 4800,
+    "class_mismatches": 0,
+    "tree_leaf_mismatches": 0,
+    "max_probability_error": 0.0
+  },
+  "random": {
+    "rows": 1000,
+    "class_mismatches": 0,
+    "tree_leaf_mismatches": 0,
+    "max_probability_error": 0.0
+  },
+  "split_boundaries": {
+    "rows": 2112,
+    "class_mismatches": 0,
+    "tree_leaf_mismatches": 0,
+    "max_probability_error": 0.0
+  },
+  "split_nodes_checked": 704,
+  "invalid_rows_rejected": 3,
+  "scope": "Host C++11 classifier parity on identical float32 features, including per-tree paths. Not ESP32 hardware or raw-sensor feature parity."
+}

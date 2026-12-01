@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "seed": 42,
+  "runtime_precision": "Float32 feature input; float64 model arithmetic; alarm requires score > threshold + 1e-6.",
+  "source_doi": "10.15131/shef.data.27368490.v1",
+  "task": "Publisher healthy event phase versus documented later event phases; not root-cause fault classification or RUL.",
+  "modalities": [
+    "vibration",
+    "current",
+    "temperature"
+  ],
+  "acceleration_rates_hz": [
+    10240,
+    3200,
+    100
+  ],
+  "current_rate_policy": "Native approximately 1 kHz for the 10240/3200 variants; anti-aliased 100 Hz for the 100 Hz variant.",
+  "split_policy": "Chronological day blocks within each healthy recording month: first 60% training, next 20% calibration, remaining days healthy test. June abnormal days: first 60% supervised training, next 20% supervised calibration, remainder abnormal test. All October 2023 records are final temporal test. All motions and all rate variants of a fingerprint stay together.",
+  "minimum_healthy_high_rate_days": 12,
+  "calibration_false_alarm_target": 0.05,
+  "calibration_unit": "Maximum anomaly score across the six motions of a fingerprint; higher empirical 95th percentile of healthy calibration fingerprints.",
+  "conditioner": "Separate context per moving joint and speed; ridge correction of vibration/current versus joint3 and ambient temperature, fitted on healthy training only. Temperature remains an independent detector input.",
+  "baseline_models": [
+    "global_fusion",
+    "vibration",
+    "current",
+    "temperature",
+    "fixed_fusion",
+    "conditioned_fusion",
+    "conditioned_reliable_fusion",
+    "conditioned_reliable_without_control_xy",
+    "isolation_forest",
+    "random_forest"
+  ],
+  "speed_views": "Supplementary two-motion speed subsets, using the same six-motion routine threshold. Speeds are seen during training; this is not leave-one-speed-out generalization.",
+  "forest": {
+    "trees": 30,
+    "max_depth": 5,
+    "min_samples_leaf": 3
+  },
+  "isolation_forest": {
+    "trees": 50,
+    "max_samples": 256
+  },
+  "corruption_policy": "Deterministic feature-group dropouts/flatlines after extraction, with explicit quality flags; separately score unflagged feature noise. These are synthetic perturbations, not mechanical faults.",
+  "primary_reporting_unit": "Fingerprint, with supplementary motion scores and day-block confidence intervals.",
+  "limitations": [
+    "Single robot and one wear trajectory",
+    "Event phases are suggested annotations",
+    "Temperature and long-term temporal domain shifts remain",
+    "100 Hz resampling does not reproduce ADXL345 transfer function or a different motor",
+    "No hardware energy/latency or RUL claim without physical measurements"
+  ],
+  "selection_policy": "Fixed protocol; all models and bandwidth variants reported, including negative results. No test-driven model selection."
+}
